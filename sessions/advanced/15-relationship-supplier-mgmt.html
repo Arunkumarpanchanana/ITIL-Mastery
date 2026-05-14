@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Relationship &amp; Supplier Management — ITIL 4 Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/main.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/session.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/quiz.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+<div class="session-page-wrapper">
+  <aside id="session-sidebar"></aside>
+  <main>
+    <header class="session-header">
+      <div class="session-breadcrumb"><a href="/ITIL-Mastery/">Home</a><span class="sep">›</span><a href="/ITIL-Mastery/sections/advanced.html">Advanced</a><span class="sep">›</span><span>Session 15</span></div>
+      <h1 class="session-title">Relationship &amp; Supplier Management</h1>
+      <p class="session-tagline">Understand how ITIL 4 manages stakeholder relationships and supplier performance — including supplier categories, underpinning contracts, and make vs buy decisions.</p>
+      <div class="session-meta">
+        <span><i class="fas fa-clock"></i> 30 min</span>
+        <span><span class="badge badge-advanced"><i class="fas fa-trophy"></i> Advanced</span></span>
+        <span><i class="fas fa-flask"></i> Scenario Lab</span>
+        <span><i class="fas fa-check-circle"></i> 5 Quiz Questions</span>
+      </div>
+    </header>
+    <div class="tab-nav">
+      <button class="tab-btn active" data-tab="learn"><i class="fas fa-book-open"></i> Learn</button>
+      <button class="tab-btn" data-tab="lab"><i class="fas fa-flask"></i> Lab</button>
+      <button class="tab-btn" data-tab="quiz"><i class="fas fa-check-circle"></i> Quiz</button>
+    </div>
+
+    <div class="tab-panel learn-content" data-panel="learn">
+
+      <h2>Relationship Management</h2>
+      <p>The <strong>purpose of relationship management</strong> is to establish and nurture links between the organization and its stakeholders at strategic and tactical levels. It ensures that all parties have a shared understanding of the service relationship and that the organization understands stakeholders' needs and priorities.</p>
+
+      <h2>The Business Relationship Manager (BRM)</h2>
+      <p>The <strong>Business Relationship Manager</strong> (BRM) is the key role in relationship management. The BRM:</p>
+      <ul style="margin:0.75rem 0 0.75rem 1.5rem;line-height:2;">
+        <li>Acts as the primary link between IT and key business stakeholders</li>
+        <li>Understands business objectives, priorities, and pain points</li>
+        <li>Translates business needs into service requirements</li>
+        <li>Manages customer satisfaction and acts on feedback</li>
+        <li>Facilitates service review meetings</li>
+        <li>Identifies opportunities for new or improved services</li>
+      </ul>
+
+      <h2>Service Review Meetings</h2>
+      <p>Regular <strong>service review meetings</strong> are a key activity in relationship management. They typically cover:</p>
+      <ul style="margin:0.75rem 0 0.75rem 1.5rem;line-height:2;">
+        <li>Review of service performance against SLA targets</li>
+        <li>Discussion of major incidents since last review</li>
+        <li>Upcoming changes and planned maintenance</li>
+        <li>Customer feedback and satisfaction scores</li>
+        <li>Improvement opportunities and actions from previous meeting</li>
+        <li>New business requirements or changes in demand</li>
+      </ul>
+
+      <h2>Supplier Management</h2>
+      <p>The <strong>purpose of supplier management</strong> is to ensure that the organization's suppliers and their performance are managed appropriately to support the provision of seamless, quality products and services. This includes managing supplier relationships, performance, and contracts.</p>
+
+      <h2>Supplier Categories</h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Category</th><th>Relationship Level</th><th>Management Approach</th><th>Example</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Strategic</strong></td><td>Long-term partnership, high value, high risk</td><td>Active collaboration, joint planning, regular executive reviews</td><td>Cloud provider managing critical infrastructure</td></tr>
+            <tr><td><strong>Tactical</strong></td><td>Significant value, some dependency</td><td>Regular meetings, performance reviews, SLAs in place</td><td>Network equipment vendor</td></tr>
+            <tr><td><strong>Operational</strong></td><td>Day-to-day operational support</td><td>Managed through contracts, monitored via KPIs</td><td>Desktop support contractor</td></tr>
+            <tr><td><strong>Commodity</strong></td><td>Low value, easily replaceable</td><td>Automated, minimal management, price-driven</td><td>Office supply vendor, generic SaaS tools</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Underpinning Contracts (UCs)</h2>
+      <p>An <strong>Underpinning Contract</strong> is a legally binding agreement between a service provider and an external supplier that supports the delivery of a service to a customer. UCs must be:</p>
+      <ul style="margin:0.75rem 0 0.75rem 1.5rem;line-height:2;">
+        <li>Aligned to the SLA they support (if SLA promises 99.9% uptime, UC must exceed this)</li>
+        <li>Clear on service targets, penalties, and escalation procedures</li>
+        <li>Reviewed regularly to remain current</li>
+        <li>Include security and compliance requirements</li>
+      </ul>
+
+      <h2>Make vs Buy Decisions</h2>
+      <div class="compare-grid">
+        <div class="compare-card">
+          <h4><i class="fas fa-tools"></i> Make (Insource)</h4>
+          <p><strong>When to make:</strong> Core competency, competitive advantage, need full control, sensitive data, cost effective at scale.</p>
+          <p><em>Example: TechNova builds its own custom HR analytics engine — it's their differentiator.</em></p>
+        </div>
+        <div class="compare-card highlight-card">
+          <h4><i class="fas fa-shopping-cart"></i> Buy (Outsource)</h4>
+          <p><strong>When to buy:</strong> Commodity function, faster time-to-value, access to expertise, economies of scale, not core to business.</p>
+          <p><em>Example: TechNova buys Microsoft 365 for email — there's no competitive advantage in running their own email servers.</em></p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="tab-panel" data-panel="lab" style="display:none">
+      <div class="lab-intro">
+        <h2><i class="fas fa-flask"></i> Lab: Supplier Strategy at TechNova</h2>
+        <p>TechNova's CISO has raised concerns about supplier risk. TechNova uses 12 external suppliers for various IT services. You need to rationalize and improve supplier management.</p>
+      </div>
+      <div class="lab-steps">
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">1</span><h3>Categorize Suppliers</h3></div>
+          <p>Categorize each supplier (Strategic, Tactical, Operational, Commodity):</p>
+          <ul style="margin:0.5rem 0 0 1.5rem;line-height:2.5;">
+            <li>A: AWS — hosts TechNova's entire production environment → ___</li>
+            <li>B: Cisco — provides network hardware, renewed every 3 years → ___</li>
+            <li>C: Temporary IT staffing agency — provides desk support contractors → ___</li>
+            <li>D: Stationery supplier — provides printer paper → ___</li>
+          </ul>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">2</span><h3>Design a Supplier Review Cadence</h3></div>
+          <p><strong>Your task:</strong> Based on the supplier categories above, define how frequently each supplier should be reviewed and what the review should cover. Strategic suppliers deserve more attention than commodity ones.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">3</span><h3>Draft UC Requirements</h3></div>
+          <p>TechNova's SLA with its customers promises 99.9% uptime for their SaaS HR product. The product runs on AWS. TechNova's Underpinning Contract with AWS must support this.</p>
+          <p><strong>Your task:</strong> List 5 things that TechNova's contract with AWS should specify to underpin the 99.9% SLA commitment.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">4</span><h3>Make vs Buy Decision</h3></div>
+          <p>TechNova is deciding whether to: (a) build its own monitoring and alerting tool, or (b) buy Datadog (a SaaS monitoring platform). Their engineering team is busy with product development.</p>
+          <p><strong>Your task:</strong> Apply the make vs buy framework. What factors favor buying? Are there any factors favoring making? What would you recommend?</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">5</span><h3>BRM Role in Practice</h3></div>
+          <p>TechNova's HR Director (a key business stakeholder) is frustrated because IT keeps delivering things she didn't ask for and ignoring things she did ask for.</p>
+          <p><strong>Your task:</strong> How would a BRM address this situation? Write 3 specific actions the BRM should take in the next 30 days to improve the relationship.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="quiz" style="display:none">
+      <div id="quiz-container"></div>
+    </div>
+
+    <div class="session-nav-buttons">
+      <a href="/ITIL-Mastery/sessions/advanced/14-information-security.html" class="session-nav-btn" id="prev-session"><span class="nav-label">← Previous</span><span class="nav-title">Information Security</span></a>
+      <a href="/ITIL-Mastery/sessions/advanced/16-portfolio-financial-mgmt.html" class="session-nav-btn next" id="next-session"><span class="nav-label">Next →</span><span class="nav-title">Portfolio &amp; Financial Mgmt</span></a>
+    </div>
+  </main>
+  <aside id="toc-sidebar"><p style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:#57534e;margin-bottom:0.75rem;font-weight:600;">On This Page</p><nav id="toc"></nav></aside>
+</div>
+<div id="footer-placeholder"></div>
+<script src="/ITIL-Mastery/assets/js/progress.js"></script>
+<script src="/ITIL-Mastery/assets/js/quiz.js"></script>
+<script src="/ITIL-Mastery/assets/js/session.js"></script>
+<script src="/ITIL-Mastery/assets/js/main.js"></script>
+<script>
+window.SESSION_META = {
+  id: 'itil-15',
+  title: 'Relationship & Supplier Management',
+  section: 'advanced',
+  sessionNum: 15,
+  totalSessions: 18,
+  prevPath: '/ITIL-Mastery/sessions/advanced/14-information-security.html',
+  nextPath: '/ITIL-Mastery/sessions/advanced/16-portfolio-financial-mgmt.html',
+  quizData: [
+    {
+      id: 'q1',
+      type: 'mcq',
+      question: 'What is the PRIMARY purpose of relationship management in ITIL 4?',
+      options: [
+        { text: 'To manage supplier performance and contract compliance', correct: false },
+        { text: 'To establish and nurture links between the organization and its stakeholders', correct: true },
+        { text: 'To negotiate SLAs with external customers', correct: false },
+        { text: 'To manage the procurement process for IT services', correct: false }
+      ],
+      explanation: 'Relationship management establishes and nurtures links with stakeholders — ensuring shared understanding, managing satisfaction, and aligning IT with business needs. Supplier management is a separate (though related) practice.'
+    },
+    {
+      id: 'q2',
+      type: 'mcq',
+      question: 'TechNova\'s cloud provider (AWS) hosts 100% of TechNova\'s critical production systems. What supplier category is AWS?',
+      options: [
+        { text: 'Operational', correct: false },
+        { text: 'Commodity', correct: false },
+        { text: 'Tactical', correct: false },
+        { text: 'Strategic', correct: true }
+      ],
+      explanation: 'Strategic suppliers have high value and high risk — a long-term partnership is required. A cloud provider hosting all critical systems is the definition of a strategic supplier, requiring active collaboration and regular executive engagement.'
+    },
+    {
+      id: 'q3',
+      type: 'mcq',
+      question: 'An Underpinning Contract (UC) must be aligned with:',
+      options: [
+        { text: 'The organization\'s internal HR policies', correct: false },
+        { text: 'The SLA it supports — it should provide equal or better commitments', correct: true },
+        { text: 'The IT budget for the financial year', correct: false },
+        { text: 'The organization\'s marketing strategy', correct: false }
+      ],
+      explanation: 'A UC must support the SLA it underpins — if the SLA promises 99.9% availability to customers, the UC must commit to at least 99.9% (or better) from the supplier. Otherwise the SLA cannot be met.'
+    },
+    {
+      id: 'q4',
+      type: 'mcq',
+      question: 'Which factor would MOST favor a "make" (insource) decision for an IT capability?',
+      options: [
+        { text: 'The capability is a commodity available from many vendors', correct: false },
+        { text: 'The capability provides a unique competitive advantage', correct: true },
+        { text: 'The organization lacks skilled staff to build it', correct: false },
+        { text: 'Vendor solutions are cheaper than building in-house', correct: false }
+      ],
+      explanation: 'Making (insourcing) is favored when the capability is a core competency or competitive differentiator — where proprietary control adds unique value. Commodity capabilities are better candidates for buying.'
+    },
+    {
+      id: 'q5',
+      type: 'truefalse',
+      question: 'Commodity suppliers require the same level of management attention and frequency of review as strategic suppliers.',
+      correctAnswer: false,
+      explanation: 'False. Supplier management should be proportional to supplier importance. Commodity suppliers are easily replaceable and low value — they require minimal management (automated, price-driven). Strategic suppliers require intensive management with regular executive reviews.'
+    }
+  ]
+};
+</script>
+</body>
+</html>

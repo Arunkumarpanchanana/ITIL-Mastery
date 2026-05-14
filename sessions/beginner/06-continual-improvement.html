@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Continual Improvement — ITIL 4 Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/main.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/session.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/quiz.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+<div class="session-page-wrapper">
+  <aside id="session-sidebar"></aside>
+  <main>
+    <header class="session-header">
+      <div class="session-breadcrumb"><a href="/ITIL-Mastery/">Home</a><span class="sep">›</span><a href="/ITIL-Mastery/sections/beginner.html">Beginner</a><span class="sep">›</span><span>Session 06</span></div>
+      <h1 class="session-title">Continual Improvement</h1>
+      <p class="session-tagline">Master the 7-step Continual Improvement Model, understand the CI register, and learn how improvement applies at every organizational level.</p>
+      <div class="session-meta">
+        <span><i class="fas fa-clock"></i> 30 min</span>
+        <span><span class="badge badge-beginner"><i class="fas fa-seedling"></i> Beginner</span></span>
+        <span><i class="fas fa-flask"></i> Scenario Lab</span>
+        <span><i class="fas fa-check-circle"></i> 5 Quiz Questions</span>
+      </div>
+    </header>
+    <div class="tab-nav">
+      <button class="tab-btn active" data-tab="learn"><i class="fas fa-book-open"></i> Learn</button>
+      <button class="tab-btn" data-tab="lab"><i class="fas fa-flask"></i> Lab</button>
+      <button class="tab-btn" data-tab="quiz"><i class="fas fa-check-circle"></i> Quiz</button>
+    </div>
+
+    <div class="tab-panel learn-content" data-panel="learn">
+
+      <h2>What is Continual Improvement?</h2>
+      <p><strong>Continual Improvement</strong> (CI) is a recurring organizational activity that ensures the organization's performance continually meets stakeholders' expectations. In ITIL 4, CI is both:</p>
+      <ul style="margin:0.75rem 0 0.75rem 1.5rem;line-height:2;">
+        <li>A <strong>guiding principle</strong> (Progress Iteratively with Feedback)</li>
+        <li>A <strong>practice</strong> within the SVS</li>
+        <li>An <strong>SVS component</strong> that applies to everything</li>
+      </ul>
+      <p>CI applies at <strong>all levels</strong> of the organization — strategic (direction), tactical (coordination), and operational (day-to-day delivery).</p>
+
+      <div class="callout callout-info">
+        <i class="fas fa-lightbulb"></i>
+        <div><strong>Key distinction:</strong> CI is NOT just a project or a one-time initiative. It is an ongoing, embedded activity that should be happening continuously in every team and at every level of the organization, not just when something goes wrong.</div>
+      </div>
+
+      <h2>The 7-Step Continual Improvement Model</h2>
+      <p>The CI model provides a structured approach to improvement. The seven steps form a cycle — after step 7, you loop back to step 1 to keep improving:</p>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h4>What is the vision?</h4>
+            <p>Define the high-level direction: the business vision, mission, goals, and objectives. This step answers: "What are we trying to achieve?" Improvement must always connect back to organizational goals — not just IT goals.</p>
+            <p><em>TechNova: "Our vision is to be the most reliable HR software provider in the UK, with 99.9% uptime."</em></p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h4>Where are we now?</h4>
+            <p>Assess the current state honestly. Perform a baseline assessment — measure what you currently have and where you currently stand. This gives you a starting point for improvement.</p>
+            <p><em>TechNova: "Current uptime is 97.5%. We have 20 P1 incidents per month. CSAT is 3.2/5."</em></p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h4>Where do we want to be?</h4>
+            <p>Define measurable targets. The gap between step 2 and step 3 tells you the improvement needed. Set SMART objectives — Specific, Measurable, Achievable, Relevant, Time-bound.</p>
+            <p><em>TechNova: "We want 99.5% uptime, &lt;5 P1 incidents per month, and CSAT of 4.5/5 within 12 months."</em></p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h4>How do we get there?</h4>
+            <p>Define the improvement plan. Identify specific actions, resources, timelines, and responsibilities needed to close the gap between current state and target state. This is where you plan the improvement initiatives.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">5</div>
+          <div class="step-content">
+            <h4>Take action</h4>
+            <p>Execute the improvement plan. Implement changes iteratively (applying the guiding principle "Progress Iteratively with Feedback"). Monitor progress during execution.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">6</div>
+          <div class="step-content">
+            <h4>Did we get there?</h4>
+            <p>Measure the results. Compare the outcomes against the targets set in step 3. Were the SMART objectives achieved? This step requires objective measurement — not just feelings.</p>
+            <p><em>TechNova: "After 12 months: uptime is 99.4%, P1 incidents down to 7/month, CSAT is 4.2/5."</em></p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">7</div>
+          <div class="step-content">
+            <h4>How do we keep the momentum?</h4>
+            <p>Ensure improvements are sustained. Document lessons learned. Celebrate successes. Embed changes into standard operating procedures. Then loop back to step 1 — set a new vision for the next improvement cycle.</p>
+          </div>
+        </div>
+      </div>
+
+      <h2>The Continual Improvement Register (CIR)</h2>
+      <p>A <strong>Continual Improvement Register</strong> is a documented list of improvement opportunities and initiatives. Key characteristics:</p>
+      <ul style="margin:0.75rem 0 0.75rem 1.5rem;line-height:2;">
+        <li>Captures ALL improvement ideas — big and small</li>
+        <li>Maintained at multiple levels (team, department, organization)</li>
+        <li>Used to prioritize which improvements to pursue</li>
+        <li>Tracks progress of active improvement initiatives</li>
+        <li>Is NOT the same as the incident register or problem register</li>
+      </ul>
+
+      <h2>CI Levels: Strategic, Tactical, Operational</h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Level</th><th>Focus</th><th>Example</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Strategic</strong></td><td>Direction, vision, long-term goals</td><td>"Adopt cloud-first strategy to reduce costs by 30%"</td></tr>
+            <tr><td><strong>Tactical</strong></td><td>Coordinating improvement programs</td><td>"Implement new ITSM platform across all 10 offices"</td></tr>
+            <tr><td><strong>Operational</strong></td><td>Day-to-day improvement activities</td><td>"Reduce average incident resolution time from 4h to 2h"</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout-success">
+        <i class="fas fa-star"></i>
+        <div><strong>CI Model vs CI Practice:</strong> The CI Model is the 7-step framework for executing any improvement. The CI Practice is the broader organizational capability including roles, processes, tools, and culture that enable ongoing improvement. Both exist in ITIL 4 and they work together.</div>
+      </div>
+
+    </div>
+
+    <div class="tab-panel" data-panel="lab" style="display:none">
+      <div class="lab-intro">
+        <h2><i class="fas fa-flask"></i> Lab: Running a CI Cycle at TechNova</h2>
+        <p>TechNova's service desk is struggling. Users are complaining about slow response times. You have been asked to lead a CI initiative. Walk through the 7-step CI model.</p>
+      </div>
+      <div class="lab-steps">
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">1</span><h3>Steps 1–3: Vision, Current State, Target</h3></div>
+          <p>Given information: TechNova's business goal is "exceptional employee experience." Current CSAT: 2.8/5. Average response time: 4.2 hours. SLA target: 1 hour. Current SLA compliance: 44%.</p>
+          <p><strong>Your task:</strong> Write one sentence for each of the first three CI model steps applied to this service desk scenario.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">2</span><h3>Step 4: The Improvement Plan</h3></div>
+          <p>Root cause analysis shows: 40% of tickets are password resets (can be automated). 30% lack proper categorization (slowing assignment). 30% are complex issues requiring senior engineers.</p>
+          <p><strong>Your task:</strong> Write three specific improvement actions (one for each root cause) that make up the improvement plan. For each, note who is responsible and what the expected impact is.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">3</span><h3>Step 5: Take Action Iteratively</h3></div>
+          <p><strong>Your task:</strong> Apply the "Progress Iteratively with Feedback" guiding principle. Break the three improvement actions from Step 2 into two iterations. What goes in Iteration 1 (quick wins)? What goes in Iteration 2 (more complex changes)?</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">4</span><h3>Step 6: Measure Results</h3></div>
+          <p>After 3 months: CSAT is 3.9/5. Average response time: 1.8 hours. SLA compliance: 78%. Password reset calls: down 90%.</p>
+          <p><strong>Your task:</strong> Did TechNova achieve its target? Which metrics improved most? Which still need work? What would you log in the CI register for the next cycle?</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">5</span><h3>Step 7 &amp; Ongoing CI Register</h3></div>
+          <p><strong>Your task:</strong> Write three entries for TechNova's CI register based on what you've learned through this initiative. For each entry, include: improvement idea, expected benefit, priority (high/medium/low).</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="quiz" style="display:none">
+      <div id="quiz-container"></div>
+    </div>
+
+    <div class="session-nav-buttons">
+      <a href="/ITIL-Mastery/sessions/beginner/05-service-value-system.html" class="session-nav-btn" id="prev-session"><span class="nav-label">← Previous</span><span class="nav-title">Service Value System</span></a>
+      <a href="/ITIL-Mastery/sessions/intermediate/07-incident-problem-mgmt.html" class="session-nav-btn next" id="next-session"><span class="nav-label">Next →</span><span class="nav-title">Incident &amp; Problem Mgmt</span></a>
+    </div>
+  </main>
+  <aside id="toc-sidebar"><p style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:#57534e;margin-bottom:0.75rem;font-weight:600;">On This Page</p><nav id="toc"></nav></aside>
+</div>
+<div id="footer-placeholder"></div>
+<script src="/ITIL-Mastery/assets/js/progress.js"></script>
+<script src="/ITIL-Mastery/assets/js/quiz.js"></script>
+<script src="/ITIL-Mastery/assets/js/session.js"></script>
+<script src="/ITIL-Mastery/assets/js/main.js"></script>
+<script>
+window.SESSION_META = {
+  id: 'itil-06',
+  title: 'Continual Improvement',
+  section: 'beginner',
+  sessionNum: 6,
+  totalSessions: 18,
+  prevPath: '/ITIL-Mastery/sessions/beginner/05-service-value-system.html',
+  nextPath: '/ITIL-Mastery/sessions/intermediate/07-incident-problem-mgmt.html',
+  quizData: [
+    {
+      id: 'q1',
+      type: 'mcq',
+      question: 'What is the FIRST step in the ITIL 4 Continual Improvement Model?',
+      options: [
+        { text: 'Where are we now?', correct: false },
+        { text: 'What is the vision?', correct: true },
+        { text: 'How do we get there?', correct: false },
+        { text: 'Take action', correct: false }
+      ],
+      explanation: 'The first step is "What is the vision?" — establishing the high-level direction linked to business goals. Without a clear vision, you cannot measure whether improvement is heading in the right direction.'
+    },
+    {
+      id: 'q2',
+      type: 'mcq',
+      question: 'Step 2 of the CI Model ("Where are we now?") MOST directly requires which of the following?',
+      options: [
+        { text: 'Setting SMART improvement targets', correct: false },
+        { text: 'Performing a baseline assessment of current performance', correct: true },
+        { text: 'Executing the improvement plan', correct: false },
+        { text: 'Documenting the business vision', correct: false }
+      ],
+      explanation: 'Step 2 requires a baseline assessment — measuring the current state objectively so you know where you are starting from before defining where you want to go.'
+    },
+    {
+      id: 'q3',
+      type: 'mcq',
+      question: 'What is the purpose of a Continual Improvement Register (CIR)?',
+      options: [
+        { text: 'To track all open incidents and problems', correct: false },
+        { text: 'To document and prioritize improvement opportunities and initiatives', correct: true },
+        { text: 'To record all changes to IT services', correct: false },
+        { text: 'To maintain a log of user complaints', correct: false }
+      ],
+      explanation: 'The CIR captures all improvement ideas and initiatives, helps prioritize them, and tracks their progress. It is NOT an incident register, change log, or complaints log.'
+    },
+    {
+      id: 'q4',
+      type: 'mcq',
+      question: 'Continual Improvement in ITIL 4 applies to:',
+      options: [
+        { text: 'Only the service desk and operations teams', correct: false },
+        { text: 'Only service delivery, not service design', correct: false },
+        { text: 'All components of the SVS and all organizational levels', correct: true },
+        { text: 'Only when a major incident has occurred', correct: false }
+      ],
+      explanation: 'CI applies to ALL components of the SVS at ALL levels — strategic, tactical, and operational. It is an ongoing activity, not a reactive one triggered by incidents.'
+    },
+    {
+      id: 'q5',
+      type: 'truefalse',
+      question: 'The 7th step of the CI Model ("How do we keep the momentum?") means the improvement process is now complete and the organization can stop the CI cycle.',
+      correctAnswer: false,
+      explanation: 'False. Step 7 is about sustaining improvements and feeding back into a new cycle. The CI Model is a CYCLE — after step 7, you return to step 1 with a new vision. Improvement never ends.'
+    }
+  ]
+};
+</script>
+</body>
+</html>

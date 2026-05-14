@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio, Financial &amp; Workforce Management — ITIL 4 Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/main.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/session.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/quiz.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+<div class="session-page-wrapper">
+  <aside id="session-sidebar"></aside>
+  <main>
+    <header class="session-header">
+      <div class="session-breadcrumb"><a href="/ITIL-Mastery/">Home</a><span class="sep">›</span><a href="/ITIL-Mastery/sections/advanced.html">Advanced</a><span class="sep">›</span><span>Session 16</span></div>
+      <h1 class="session-title">Portfolio, Financial &amp; Workforce Management</h1>
+      <p class="session-tagline">Master the service portfolio lifecycle, IT financial management (budget/charging), the DIKW knowledge pyramid, and organizational change management.</p>
+      <div class="session-meta">
+        <span><i class="fas fa-clock"></i> 35 min</span>
+        <span><span class="badge badge-advanced"><i class="fas fa-trophy"></i> Advanced</span></span>
+        <span><i class="fas fa-flask"></i> Scenario Lab</span>
+        <span><i class="fas fa-check-circle"></i> 5 Quiz Questions</span>
+      </div>
+    </header>
+    <div class="tab-nav">
+      <button class="tab-btn active" data-tab="learn"><i class="fas fa-book-open"></i> Learn</button>
+      <button class="tab-btn" data-tab="lab"><i class="fas fa-flask"></i> Lab</button>
+      <button class="tab-btn" data-tab="quiz"><i class="fas fa-check-circle"></i> Quiz</button>
+    </div>
+
+    <div class="tab-panel learn-content" data-panel="learn">
+
+      <h2>Portfolio Management</h2>
+      <p>The <strong>purpose of portfolio management</strong> is to ensure the organization has the right mix of programs, projects, products, and services to achieve its strategic objectives. Portfolio management ensures IT investments align with business strategy and deliver maximum value.</p>
+
+      <h2>The Service Portfolio</h2>
+      <p>The <strong>service portfolio</strong> is a complete list of all services managed by the service provider. It has three sections:</p>
+      <div class="steps">
+        <div class="step"><div class="step-number">1</div><div class="step-content"><h4>Service Pipeline</h4><p>Services under consideration or in development — not yet available. Future investments being planned and designed. These are services the organization intends to deliver.</p></div></div>
+        <div class="step"><div class="step-number">2</div><div class="step-content"><h4>Service Catalogue</h4><p>Services currently available to customers. The "menu" of live services. May include a customer-facing view and a technical view. This is what customers can order today.</p></div></div>
+        <div class="step"><div class="step-number">3</div><div class="step-content"><h4>Retired Services</h4><p>Services that have been decommissioned. Still tracked for historical reference, contractual obligations, and compliance.</p></div></div>
+      </div>
+
+      <h2>Financial Management for IT Services</h2>
+      <p>The <strong>purpose of financial management for services</strong> is to support the organization's strategies and plans for service management by ensuring that IT finances are properly understood and managed.</p>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Activity</th><th>Purpose</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Budgeting</strong></td><td>Plan and allocate IT spending for the coming period. "How much will IT cost?"</td></tr>
+            <tr><td><strong>Accounting</strong></td><td>Track actual IT spending. "How much did IT actually cost?"</td></tr>
+            <tr><td><strong>Charging</strong></td><td>Recover IT costs from business units that consume services. "Who pays for what?"</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Cost Types</h2>
+      <div class="compare-grid">
+        <div class="compare-card">
+          <h4><i class="fas fa-building"></i> Capex vs Opex</h4>
+          <p><strong>Capex</strong> (Capital Expenditure): One-time investment in long-lived assets. Server purchase, software license, data center build.</p>
+          <p><strong>Opex</strong> (Operational Expenditure): Ongoing costs. Cloud subscription, staff salaries, maintenance contracts.</p>
+        </div>
+        <div class="compare-card">
+          <h4><i class="fas fa-arrows-alt"></i> Direct vs Indirect</h4>
+          <p><strong>Direct</strong>: Costs directly attributable to a specific service. "The database server that runs the HR application costs £X/month."</p>
+          <p><strong>Indirect</strong>: Shared costs allocated across multiple services. "The data center power bill allocated to each service proportionally."</p>
+        </div>
+      </div>
+
+      <h2>Knowledge Management: The DIKW Pyramid</h2>
+      <p>ITIL 4's knowledge management practice uses the <strong>DIKW pyramid</strong> to categorize information assets:</p>
+      <div class="steps">
+        <div class="step"><div class="step-number">D</div><div class="step-content"><h4>Data</h4><p>Raw facts and figures. No inherent meaning. "Incident volume: 523. Resolution time: 4.2h."</p></div></div>
+        <div class="step"><div class="step-number">I</div><div class="step-content"><h4>Information</h4><p>Data organized and presented in context. "Incident volume increased 30% this month."</p></div></div>
+        <div class="step"><div class="step-number">K</div><div class="step-content"><h4>Knowledge</h4><p>Information used to make decisions. "Password resets cause 60% of our incidents — we should automate them."</p></div></div>
+        <div class="step"><div class="step-number">W</div><div class="step-content"><h4>Wisdom</h4><p>Applied knowledge with experience. "Based on 3 years of data, we should automate before adding headcount."</p></div></div>
+      </div>
+
+      <h2>Workforce and Talent Management</h2>
+      <p>The purpose is to ensure the organization has the right people with the right skills and knowledge. Key activities:</p>
+      <ul style="margin:0.75rem 0 0.75rem 1.5rem;line-height:2;">
+        <li>Skills gap analysis: What skills exist vs what's needed</li>
+        <li>Recruitment and onboarding</li>
+        <li>Training and development</li>
+        <li>Succession planning</li>
+        <li>Performance management</li>
+      </ul>
+
+      <h2>Organizational Change Management (OCM)</h2>
+      <p>OCM (not to be confused with change control!) manages the <strong>people side of change</strong>. When implementing ITIL practices or new services, the technology is often the easy part — getting people to adopt new ways of working is harder. OCM ensures stakeholders understand, support, and adopt changes to deliver desired outcomes.</p>
+
+    </div>
+
+    <div class="tab-panel" data-panel="lab" style="display:none">
+      <div class="lab-intro">
+        <h2><i class="fas fa-flask"></i> Lab: Portfolio and Financial Review at TechNova</h2>
+        <p>TechNova's CTO wants a complete picture of IT's service portfolio and finances. She's preparing for a board presentation on IT's value to the business.</p>
+      </div>
+      <div class="lab-steps">
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">1</span><h3>Build the Service Portfolio</h3></div>
+          <p>TechNova's IT services: HR Application (live), CRM (live), Finance System (live), Mobile App (in development, Q3 launch), Legacy Payroll System (being decommissioned in 6 months), Internal IT Helpdesk (live).</p>
+          <p><strong>Your task:</strong> Categorize each service into Pipeline, Catalogue, or Retired. What other information should be in the service catalogue for each live service?</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">2</span><h3>Classify IT Costs</h3></div>
+          <p>TechNova's IT costs this year: £500k — AWS cloud hosting fees; £200k — new server purchase; £350k — IT staff salaries; £50k — ServiceNow annual license; £100k — data center power bill (shared across all services).</p>
+          <p><strong>Your task:</strong> Classify each cost as Capex or Opex, and as Direct or Indirect (assuming all relates to the HR Application service).</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">3</span><h3>Apply the DIKW Pyramid</h3></div>
+          <p>TechNova's service desk collects the following: raw ticket counts by category, a report showing trends in ticket volume, a root cause analysis showing that 45% of tickets come from poor user onboarding, and a recommendation to revamp onboarding based on 3 years of data.</p>
+          <p><strong>Your task:</strong> Map each item to the correct DIKW level (Data, Information, Knowledge, or Wisdom).</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">4</span><h3>Skills Gap Analysis</h3></div>
+          <p>TechNova is moving to a DevOps model but 70% of their operations team has no CI/CD knowledge. The development team lacks cloud skills. Security expertise is missing across both teams.</p>
+          <p><strong>Your task:</strong> Propose a workforce plan. For each gap, recommend: train existing staff, recruit, or outsource. Justify each decision using ITIL principles.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">5</span><h3>Organizational Change Management</h3></div>
+          <p>TechNova is implementing ITIL 4 practices company-wide. The operations team is resistant — they're used to "firefighting" and view ITIL as bureaucracy.</p>
+          <p><strong>Your task:</strong> Write 3 OCM actions to address this resistance. How do you win over resistant staff? Which guiding principles support your approach?</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="quiz" style="display:none">
+      <div id="quiz-container"></div>
+    </div>
+
+    <div class="session-nav-buttons">
+      <a href="/ITIL-Mastery/sessions/advanced/15-relationship-supplier-mgmt.html" class="session-nav-btn" id="prev-session"><span class="nav-label">← Previous</span><span class="nav-title">Relationship &amp; Supplier Mgmt</span></a>
+      <a href="/ITIL-Mastery/sessions/advanced/17-practices-deep-dive.html" class="session-nav-btn next" id="next-session"><span class="nav-label">Next →</span><span class="nav-title">Practices Deep Dive</span></a>
+    </div>
+  </main>
+  <aside id="toc-sidebar"><p style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:#57534e;margin-bottom:0.75rem;font-weight:600;">On This Page</p><nav id="toc"></nav></aside>
+</div>
+<div id="footer-placeholder"></div>
+<script src="/ITIL-Mastery/assets/js/progress.js"></script>
+<script src="/ITIL-Mastery/assets/js/quiz.js"></script>
+<script src="/ITIL-Mastery/assets/js/session.js"></script>
+<script src="/ITIL-Mastery/assets/js/main.js"></script>
+<script>
+window.SESSION_META = {
+  id: 'itil-16',
+  title: 'Portfolio, Financial & Workforce Management',
+  section: 'advanced',
+  sessionNum: 16,
+  totalSessions: 18,
+  prevPath: '/ITIL-Mastery/sessions/advanced/15-relationship-supplier-mgmt.html',
+  nextPath: '/ITIL-Mastery/sessions/advanced/17-practices-deep-dive.html',
+  quizData: [
+    {
+      id: 'q1',
+      type: 'mcq',
+      question: 'Which section of the service portfolio contains services that are currently under development and not yet available to customers?',
+      options: [
+        { text: 'Service Catalogue', correct: false },
+        { text: 'Service Pipeline', correct: true },
+        { text: 'Retired Services', correct: false },
+        { text: 'Service Register', correct: false }
+      ],
+      explanation: 'The service pipeline contains services under consideration or in development — not yet available for use. The service catalogue contains live, available services.'
+    },
+    {
+      id: 'q2',
+      type: 'mcq',
+      question: 'In the DIKW pyramid, which level represents organized data presented in context that provides meaning?',
+      options: [
+        { text: 'Data', correct: false },
+        { text: 'Information', correct: true },
+        { text: 'Knowledge', correct: false },
+        { text: 'Wisdom', correct: false }
+      ],
+      explanation: 'Information is data organized and presented in context — it has meaning. Data is raw facts. Knowledge is information used to make decisions. Wisdom is applied knowledge with experience.'
+    },
+    {
+      id: 'q3',
+      type: 'mcq',
+      question: 'TechNova pays £500k/year to AWS for cloud hosting. This is an example of:',
+      options: [
+        { text: 'Capex (Capital Expenditure)', correct: false },
+        { text: 'Opex (Operational Expenditure)', correct: true },
+        { text: 'Direct and Capex', correct: false },
+        { text: 'Indirect and Opex', correct: false }
+      ],
+      explanation: 'Ongoing subscription/service fees are Opex (Operational Expenditure). Capex is a one-time investment in long-lived assets (e.g., buying a server outright).'
+    },
+    {
+      id: 'q4',
+      type: 'mcq',
+      question: 'Organizational Change Management (OCM) in ITIL 4 is PRIMARILY concerned with:',
+      options: [
+        { text: 'Authorizing IT infrastructure changes', correct: false },
+        { text: 'Managing the people side of change — ensuring adoption and minimizing resistance', correct: true },
+        { text: 'Managing the change schedule and change advisory board', correct: false },
+        { text: 'Documenting all changes to IT configuration items', correct: false }
+      ],
+      explanation: 'OCM manages the HUMAN side of change — it helps stakeholders understand, accept, and adopt new ways of working. This is distinct from change control (which manages IT changes).'
+    },
+    {
+      id: 'q5',
+      type: 'truefalse',
+      question: 'The service catalogue and service portfolio are the same thing in ITIL 4.',
+      correctAnswer: false,
+      explanation: 'False. The service portfolio is broader — it includes the pipeline (future), catalogue (live), and retired services. The service catalogue is just one component of the portfolio — the currently available services.'
+    }
+  ]
+};
+</script>
+</body>
+</html>

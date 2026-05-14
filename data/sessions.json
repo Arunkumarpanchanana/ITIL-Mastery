@@ -1,0 +1,40 @@
+{
+  "sections": [
+    {
+      "id": "beginner",
+      "label": "📋 Beginner",
+      "sessions": [
+        { "id": "itil-01", "title": "What is ITIL 4?",                         "path": "/ITIL-Mastery/sessions/beginner/01-what-is-itil.html",              "duration": "25 min" },
+        { "id": "itil-02", "title": "Key Concepts of Service Management",       "path": "/ITIL-Mastery/sessions/beginner/02-key-concepts.html",              "duration": "30 min" },
+        { "id": "itil-03", "title": "The Four Dimensions of Service Management","path": "/ITIL-Mastery/sessions/beginner/03-four-dimensions.html",           "duration": "30 min" },
+        { "id": "itil-04", "title": "The 7 ITIL Guiding Principles",            "path": "/ITIL-Mastery/sessions/beginner/04-guiding-principles.html",        "duration": "35 min" },
+        { "id": "itil-05", "title": "The ITIL Service Value System (SVS)",      "path": "/ITIL-Mastery/sessions/beginner/05-service-value-system.html",      "duration": "35 min" },
+        { "id": "itil-06", "title": "Continual Improvement",                    "path": "/ITIL-Mastery/sessions/beginner/06-continual-improvement.html",     "duration": "30 min" }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "label": "⚙️ Intermediate",
+      "sessions": [
+        { "id": "itil-07", "title": "Incident & Problem Management",            "path": "/ITIL-Mastery/sessions/intermediate/07-incident-problem-mgmt.html", "duration": "35 min" },
+        { "id": "itil-08", "title": "Change Control",                           "path": "/ITIL-Mastery/sessions/intermediate/08-change-control.html",        "duration": "30 min" },
+        { "id": "itil-09", "title": "Service Desk",                             "path": "/ITIL-Mastery/sessions/intermediate/09-service-desk.html",          "duration": "30 min" },
+        { "id": "itil-10", "title": "Service Level Management",                 "path": "/ITIL-Mastery/sessions/intermediate/10-service-level-mgmt.html",    "duration": "30 min" },
+        { "id": "itil-11", "title": "Monitoring, Event & Release Management",   "path": "/ITIL-Mastery/sessions/intermediate/11-monitoring-release.html",    "duration": "35 min" },
+        { "id": "itil-12", "title": "IT Asset & Configuration Management",      "path": "/ITIL-Mastery/sessions/intermediate/12-asset-config-mgmt.html",     "duration": "35 min" }
+      ]
+    },
+    {
+      "id": "advanced",
+      "label": "🏆 Advanced",
+      "sessions": [
+        { "id": "itil-13", "title": "Service Design & Service Continuity",      "path": "/ITIL-Mastery/sessions/advanced/13-service-design-continuity.html", "duration": "35 min" },
+        { "id": "itil-14", "title": "Information Security & Risk Management",   "path": "/ITIL-Mastery/sessions/advanced/14-information-security.html",       "duration": "35 min" },
+        { "id": "itil-15", "title": "Relationship & Supplier Management",       "path": "/ITIL-Mastery/sessions/advanced/15-relationship-supplier-mgmt.html","duration": "30 min" },
+        { "id": "itil-16", "title": "Portfolio, Financial & Workforce Mgmt",    "path": "/ITIL-Mastery/sessions/advanced/16-portfolio-financial-mgmt.html",   "duration": "35 min" },
+        { "id": "itil-17", "title": "Practices Deep Dive",                      "path": "/ITIL-Mastery/sessions/advanced/17-practices-deep-dive.html",       "duration": "40 min" },
+        { "id": "itil-18", "title": "Exam Prep & Capstone",                     "path": "/ITIL-Mastery/sessions/advanced/18-exam-prep-capstone.html",        "duration": "60 min" }
+      ]
+    }
+  ]
+}

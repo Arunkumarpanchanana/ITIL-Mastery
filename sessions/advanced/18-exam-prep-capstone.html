@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Exam Prep &amp; Capstone — ITIL 4 Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/main.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/session.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/quiz.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+<div class="session-page-wrapper">
+  <aside id="session-sidebar"></aside>
+  <main>
+    <header class="session-header">
+      <div class="session-breadcrumb"><a href="/ITIL-Mastery/">Home</a><span class="sep">›</span><a href="/ITIL-Mastery/sections/advanced.html">Advanced</a><span class="sep">›</span><span>Session 18</span></div>
+      <h1 class="session-title">Exam Prep &amp; Capstone</h1>
+      <p class="session-tagline">Final preparation for the ITIL 4 Foundation exam — key terms cheat sheet, exam format, common traps, a full 10-question practice exam, and your ITIL certification journey ahead.</p>
+      <div class="session-meta">
+        <span><i class="fas fa-clock"></i> 60 min</span>
+        <span><span class="badge badge-advanced"><i class="fas fa-trophy"></i> Advanced</span></span>
+        <span><i class="fas fa-graduation-cap"></i> Capstone</span>
+        <span><i class="fas fa-check-circle"></i> 10 Quiz Questions</span>
+      </div>
+    </header>
+    <div class="tab-nav">
+      <button class="tab-btn active" data-tab="learn"><i class="fas fa-book-open"></i> Learn</button>
+      <button class="tab-btn" data-tab="lab"><i class="fas fa-flask"></i> Lab</button>
+      <button class="tab-btn" data-tab="quiz"><i class="fas fa-check-circle"></i> Quiz</button>
+    </div>
+
+    <div class="tab-panel learn-content" data-panel="learn">
+
+      <h2>About the ITIL 4 Foundation Exam</h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Attribute</th><th>Detail</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Questions</strong></td><td>40 multiple-choice questions</td></tr>
+            <tr><td><strong>Duration</strong></td><td>60 minutes</td></tr>
+            <tr><td><strong>Pass mark</strong></td><td>26/40 (65%)</td></tr>
+            <tr><td><strong>Format</strong></td><td>Closed book — no notes allowed</td></tr>
+            <tr><td><strong>Question type</strong></td><td>Single best answer (4 options)</td></tr>
+            <tr><td><strong>Delivery</strong></td><td>Online (proctored) or test center</td></tr>
+            <tr><td><strong>Certifying body</strong></td><td>PeopleCert (on behalf of AXELOS)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout-info">
+        <i class="fas fa-lightbulb"></i>
+        <div><strong>Strategy:</strong> 40 questions in 60 minutes = 90 seconds per question. Most questions take less than a minute. Flag difficult ones and return at the end. Never leave a question blank — you have a 25% chance even guessing.</div>
+      </div>
+
+      <h2>Key Terms Cheat Sheet</h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Term</th><th>Definition</th></tr></thead>
+          <tbody>
+            <tr><td>ITIL</td><td>IT Infrastructure Library — best practice ITSM framework by AXELOS</td></tr>
+            <tr><td>Value</td><td>Perceived benefits, usefulness, importance — defined by stakeholders</td></tr>
+            <tr><td>Service</td><td>Means of co-creating value by facilitating outcomes customers want</td></tr>
+            <tr><td>Utility</td><td>Fit for purpose — the service does what it needs to do</td></tr>
+            <tr><td>Warranty</td><td>Fit for use — the service performs reliably, securely, and with capacity</td></tr>
+            <tr><td>Outcome</td><td>Result for a stakeholder — the "so what?" beyond outputs</td></tr>
+            <tr><td>Output</td><td>Tangible or intangible deliverable of an activity</td></tr>
+            <tr><td>SVS</td><td>Service Value System — converts demand/opportunity into value</td></tr>
+            <tr><td>SVC</td><td>Service Value Chain — 6 activities: Plan, Improve, Engage, D&amp;T, O/B, D&amp;S</td></tr>
+            <tr><td>Four Dimensions</td><td>Organizations &amp; People; Info &amp; Tech; Partners &amp; Suppliers; Value Streams &amp; Processes</td></tr>
+            <tr><td>Incident</td><td>Unplanned interruption or quality reduction to a service</td></tr>
+            <tr><td>Problem</td><td>Cause (or potential cause) of one or more incidents</td></tr>
+            <tr><td>Known Error</td><td>Problem with documented root cause and available workaround</td></tr>
+            <tr><td>Change</td><td>Addition, modification, removal affecting services</td></tr>
+            <tr><td>CI</td><td>Configuration Item — any component needing management to deliver a service</td></tr>
+            <tr><td>CMDB</td><td>Configuration Management Database — stores CI info and relationships</td></tr>
+            <tr><td>SLA</td><td>Service Level Agreement — between provider and customer</td></tr>
+            <tr><td>OLA</td><td>Operational Level Agreement — between internal teams</td></tr>
+            <tr><td>UC</td><td>Underpinning Contract — with external supplier</td></tr>
+            <tr><td>RTO</td><td>Recovery Time Objective — max acceptable downtime after disaster</td></tr>
+            <tr><td>RPO</td><td>Recovery Point Objective — max acceptable data loss</td></tr>
+            <tr><td>CIA</td><td>Confidentiality, Integrity, Availability — security triad</td></tr>
+            <tr><td>DIKW</td><td>Data → Information → Knowledge → Wisdom pyramid</td></tr>
+            <tr><td>PESTLE</td><td>Political, Economic, Social, Technological, Legal, Environmental</td></tr>
+            <tr><td>Value stream</td><td>Specific combination of SVC activities for a use case</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Common Exam Traps</h2>
+
+      <div class="callout callout-warning">
+        <i class="fas fa-triangle-exclamation"></i>
+        <div>
+          <strong>Trap 1: Guiding Principles vs SVC Activities</strong><br/>
+          Guiding principles guide HOW you work. SVC activities are WHAT you do. "We should collaborate more" = guiding principle. "Engage with customers" = SVC activity.
+        </div>
+      </div>
+      <div class="callout callout-warning" style="margin-top:0.75rem;">
+        <i class="fas fa-triangle-exclamation"></i>
+        <div>
+          <strong>Trap 2: Incident vs Problem</strong><br/>
+          Incident = restore service NOW. Problem = find root cause. You can close an incident with a workaround. Problems are separate records.
+        </div>
+      </div>
+      <div class="callout callout-warning" style="margin-top:0.75rem;">
+        <i class="fas fa-triangle-exclamation"></i>
+        <div>
+          <strong>Trap 3: Utility AND Warranty</strong><br/>
+          A service needs BOTH. Even perfectly functional software fails if it's unavailable. Even perfectly available software fails if it doesn't do what's needed.
+        </div>
+      </div>
+      <div class="callout callout-warning" style="margin-top:0.75rem;">
+        <i class="fas fa-triangle-exclamation"></i>
+        <div>
+          <strong>Trap 4: Change types</strong><br/>
+          Emergency changes still need authorization (expedited). Standard changes are pre-authorized. Normal changes go through full assessment.
+        </div>
+      </div>
+      <div class="callout callout-warning" style="margin-top:0.75rem;">
+        <i class="fas fa-triangle-exclamation"></i>
+        <div>
+          <strong>Trap 5: Guiding Principles are recommendations, not rules</strong><br/>
+          Principles are UNIVERSAL RECOMMENDATIONS — not mandatory steps. Organizations apply them in context.
+        </div>
+      </div>
+
+      <h2>Axle Car Hire Case Study Summary</h2>
+      <p>Throughout ITIL 4 official materials, <strong>Axle Car Hire</strong> is used as a case study organization. Key facts:</p>
+      <ul style="margin:0.75rem 0 0.75rem 1.5rem;line-height:2;">
+        <li>Global car hire company with IT providing digital services (app, booking, fleet management)</li>
+        <li>IT co-creates value with the business — the app directly enables revenue</li>
+        <li>Went through an ITIL 4 adoption journey — applying all practices you've learned</li>
+        <li>Key challenges: incident response, service continuity, supplier management, CI/CD adoption</li>
+      </ul>
+
+      <h2>Your ITIL Journey: Next Certifications</h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Certification</th><th>Full Name</th><th>Focus</th></tr></thead>
+          <tbody>
+            <tr><td><strong>CDS</strong></td><td>Create, Deliver and Support</td><td>Designing and delivering digital services</td></tr>
+            <tr><td><strong>DSV</strong></td><td>Drive Stakeholder Value</td><td>Customer and supplier relationships, value realization</td></tr>
+            <tr><td><strong>HVIT</strong></td><td>High-Velocity IT</td><td>Agile, DevOps, digital transformation</td></tr>
+            <tr><td><strong>DPI</strong></td><td>Direct, Plan and Improve</td><td>Direction-setting, governance, improvement leadership</td></tr>
+            <tr><td><strong>DITS</strong></td><td>Digital &amp; IT Strategy</td><td>Strategic leadership, digital disruption, business agility</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+
+    <div class="tab-panel" data-panel="lab" style="display:none">
+      <div class="lab-intro">
+        <h2><i class="fas fa-flask"></i> Lab: Full TechNova ITIL 4 Capstone</h2>
+        <p>This is your final capstone lab. You are the ITIL Practice Lead at TechNova Solutions. You must demonstrate mastery of the entire ITIL 4 framework by applying it to a real business scenario.</p>
+      </div>
+      <div class="lab-steps">
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">1</span><h3>SVS and Four Dimensions Review</h3></div>
+          <p>TechNova is launching a new "AI-powered HR Assistant" service — an AI chatbot that answers HR questions. Map this service through the SVS. Identify at least one consideration for each of the four dimensions.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">2</span><h3>Practice Selection</h3></div>
+          <p>The AI HR Assistant will: respond to queries (incidents?), be updated weekly (releases), need monitoring, require user access management, and depend on an AI vendor.</p>
+          <p><strong>Your task:</strong> List 6 ITIL 4 practices needed to run this service effectively. For each, state one key activity it performs for the AI HR Assistant.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">3</span><h3>Guiding Principles in Action</h3></div>
+          <p>The project manager wants to launch the AI HR Assistant to all 800 employees on Day 1, fully featured, with no prior testing with users.</p>
+          <p><strong>Your task:</strong> Apply 3 guiding principles to challenge this approach. What would you recommend instead? Write your recommendations citing each principle.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">4</span><h3>CI Model and Key Metrics</h3></div>
+          <p>Six months after launch, CSAT for the AI HR Assistant is 3.1/5. 35% of queries result in "I don't know" responses. The system is available 98.2% of the time (SLA: 99.5%).</p>
+          <p><strong>Your task:</strong> Run a Continual Improvement Model cycle. Complete steps 1-6 for this service. Set specific, measurable targets for step 3.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">5</span><h3>Exam Readiness Self-Assessment</h3></div>
+          <p><strong>Your final task:</strong> Rate your confidence (1-5) on each topic area and identify the two you most need to review before the exam:</p>
+          <ul style="margin:0.5rem 0 0 1.5rem;line-height:2.5;">
+            <li>ITIL history and purpose: ___/5</li>
+            <li>Key concepts (utility/warranty, value, outcomes): ___/5</li>
+            <li>Four Dimensions and PESTLE: ___/5</li>
+            <li>7 Guiding Principles: ___/5</li>
+            <li>SVS and SVC activities: ___/5</li>
+            <li>CI Model (7 steps): ___/5</li>
+            <li>Incident and Problem Management: ___/5</li>
+            <li>Change Control (types): ___/5</li>
+            <li>Service Desk and SLM: ___/5</li>
+            <li>All 34 practices overview: ___/5</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="quiz" style="display:none">
+      <div id="quiz-container"></div>
+    </div>
+
+    <div class="session-nav-buttons">
+      <a href="/ITIL-Mastery/sessions/advanced/17-practices-deep-dive.html" class="session-nav-btn" id="prev-session"><span class="nav-label">← Previous</span><span class="nav-title">Practices Deep Dive</span></a>
+      <a href="/ITIL-Mastery/certificate.html" class="session-nav-btn next" id="next-session"><span class="nav-label">Congratulations!</span><span class="nav-title">Get Your Certificate 🎓</span></a>
+    </div>
+  </main>
+  <aside id="toc-sidebar"><p style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:#57534e;margin-bottom:0.75rem;font-weight:600;">On This Page</p><nav id="toc"></nav></aside>
+</div>
+<div id="footer-placeholder"></div>
+<script src="/ITIL-Mastery/assets/js/progress.js"></script>
+<script src="/ITIL-Mastery/assets/js/quiz.js"></script>
+<script src="/ITIL-Mastery/assets/js/session.js"></script>
+<script src="/ITIL-Mastery/assets/js/main.js"></script>
+<script>
+window.SESSION_META = {
+  id: 'itil-18',
+  title: 'Exam Prep & Capstone',
+  section: 'advanced',
+  sessionNum: 18,
+  totalSessions: 18,
+  prevPath: '/ITIL-Mastery/sessions/advanced/17-practices-deep-dive.html',
+  nextPath: '/ITIL-Mastery/certificate.html',
+  quizData: [
+    {
+      id: 'q1',
+      type: 'mcq',
+      question: 'How many questions are on the ITIL 4 Foundation exam, and what is the pass mark?',
+      options: [
+        { text: '50 questions, 70% to pass', correct: false },
+        { text: '40 questions, 65% to pass (26/40)', correct: true },
+        { text: '40 questions, 70% to pass (28/40)', correct: false },
+        { text: '60 questions, 65% to pass', correct: false }
+      ],
+      explanation: 'The ITIL 4 Foundation exam has 40 multiple-choice questions, 60 minutes, and requires 26/40 (65%) to pass. It is closed book.'
+    },
+    {
+      id: 'q2',
+      type: 'mcq',
+      question: 'An organization\'s CRM system goes down at 9am. The service desk logs it as a major incident. While diagnosing, they find a workaround that restores partial functionality. They apply the workaround and close the incident. A problem record is raised separately. Which ITIL 4 principles are demonstrated?',
+      options: [
+        { text: 'Focus on Value and Start Where You Are', correct: false },
+        { text: 'The correct separation of incident management (restore service) and problem management (find root cause)', correct: true },
+        { text: 'The guiding principle of Progress Iteratively with Feedback', correct: false },
+        { text: 'Change control and release management integration', correct: false }
+      ],
+      explanation: 'This scenario demonstrates the correct ITIL 4 approach: incident management restores service quickly (via workaround), then problem management finds the root cause separately. Two different practices with different goals.'
+    },
+    {
+      id: 'q3',
+      type: 'mcq',
+      question: 'Which SVS component provides guidance to the organization through universal recommendations that apply in all circumstances?',
+      options: [
+        { text: 'Governance', correct: false },
+        { text: 'Practices', correct: false },
+        { text: 'Guiding Principles', correct: true },
+        { text: 'Service Value Chain', correct: false }
+      ],
+      explanation: 'Guiding Principles are universal recommendations in the SVS that guide the organization in all circumstances, regardless of strategy or objectives.'
+    },
+    {
+      id: 'q4',
+      type: 'mcq',
+      question: 'A service needs BOTH utility and warranty to deliver value. Which scenario represents a service WITH utility but WITHOUT adequate warranty?',
+      options: [
+        { text: 'An app that crashes whenever more than 10 users log in simultaneously but performs perfectly for single users', correct: true },
+        { text: 'An app that is always available but cannot perform its core function', correct: false },
+        { text: 'An app that is available 24/7 and performs all required functions', correct: false },
+        { text: 'An app that has been decommissioned', correct: false }
+      ],
+      explanation: 'The app that crashes under concurrent load has utility (it works for single users — fit for purpose) but poor warranty (it fails under load — not fit for use). A service needs both to deliver value.'
+    },
+    {
+      id: 'q5',
+      type: 'mcq',
+      question: 'The PESTLE model in ITIL 4 is used to describe:',
+      options: [
+        { text: 'The six activities of the Service Value Chain', correct: false },
+        { text: 'External factors that influence all four dimensions of service management', correct: true },
+        { text: 'The seven guiding principles', correct: false },
+        { text: 'The five components of the Service Value System', correct: false }
+      ],
+      explanation: 'PESTLE (Political, Economic, Social, Technological, Legal, Environmental) describes external factors that affect all four dimensions of service management and constrain how organizations operate.'
+    },
+    {
+      id: 'q6',
+      type: 'mcq',
+      question: 'Which statement about the ITIL 4 Service Value Chain (SVC) is CORRECT?',
+      options: [
+        { text: 'SVC activities must always be performed in the sequence: Plan → Engage → Design & Transition → Obtain/Build → Deliver & Support → Improve', correct: false },
+        { text: 'SVC activities can be combined in different ways to create value streams for specific use cases', correct: true },
+        { text: 'The SVC replaces the concept of processes entirely in ITIL 4', correct: false },
+        { text: 'The SVC has 7 activities including continual improvement', correct: false }
+      ],
+      explanation: 'The SVC activities are NOT a linear sequence. They can be combined in different ways (value streams) optimized for specific scenarios — like "incident resolution" or "new service deployment."'
+    },
+    {
+      id: 'q7',
+      type: 'mcq',
+      question: 'A colleague says "Our organization does continual improvement — we run a CI project every year to improve the service desk." What is WRONG with this statement?',
+      options: [
+        { text: 'Continual improvement should only be applied to critical services', correct: false },
+        { text: 'Continual improvement is not just a periodic project — it is an ongoing activity at all organizational levels', correct: true },
+        { text: 'The service desk is not covered by continual improvement', correct: false },
+        { text: 'Nothing — this is a correct understanding of continual improvement', correct: false }
+      ],
+      explanation: 'Continual improvement is NOT a once-a-year project. It is an ongoing, embedded activity at all levels (strategic, tactical, operational). The 7-step CI Model can be applied continuously, not just annually.'
+    },
+    {
+      id: 'q8',
+      type: 'mcq',
+      question: 'Which guiding principle is MOST relevant when an organization is about to replace its entire ITSM toolset and wants to start from scratch with all-new processes?',
+      options: [
+        { text: 'Focus on Value', correct: false },
+        { text: 'Start Where You Are', correct: true },
+        { text: 'Keep It Simple and Practical', correct: false },
+        { text: 'Think and Work Holistically', correct: false }
+      ],
+      explanation: '"Start Where You Are" advises organizations to assess what exists before starting from scratch. Don\'t throw away working processes and tools without understanding what value they provide — build on strengths.'
+    },
+    {
+      id: 'q9',
+      type: 'mcq',
+      question: 'TechNova\'s IT team makes a production change without authorization because "it was urgent." What does ITIL 4 say about this?',
+      options: [
+        { text: 'This is acceptable if it was truly urgent — emergency changes can be made without authorization', correct: false },
+        { text: 'This is incorrect — even emergency changes require authorization (through an expedited Emergency Change Authority)', correct: true },
+        { text: 'This is acceptable if the change worked and caused no incidents', correct: false },
+        { text: 'This is a standard change and requires no approval', correct: false }
+      ],
+      explanation: 'ALL changes require authorization in ITIL 4 — including emergency changes. The Emergency Change Authority (ECA) provides expedited authorization. Making unauthorized changes is a risk management failure.'
+    },
+    {
+      id: 'q10',
+      type: 'mcq',
+      question: 'The ITIL 4 Four Dimensions model requires organizations to consider which four perspectives when managing services?',
+      options: [
+        { text: 'People, Process, Technology, Partners', correct: false },
+        { text: 'Organizations and People; Information and Technology; Partners and Suppliers; Value Streams and Processes', correct: true },
+        { text: 'Strategy, Design, Transition, Operation', correct: false },
+        { text: 'Utility, Warranty, Value, Outcome', correct: false }
+      ],
+      explanation: 'The Four Dimensions are: (1) Organizations and People, (2) Information and Technology, (3) Partners and Suppliers, and (4) Value Streams and Processes. All four must be considered holistically for every service.'
+    }
+  ]
+};
+</script>
+</body>
+</html>

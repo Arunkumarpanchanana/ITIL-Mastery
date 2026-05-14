@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IT Asset &amp; Configuration Management — ITIL 4 Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/main.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/session.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/quiz.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+<div class="session-page-wrapper">
+  <aside id="session-sidebar"></aside>
+  <main>
+    <header class="session-header">
+      <div class="session-breadcrumb"><a href="/ITIL-Mastery/">Home</a><span class="sep">›</span><a href="/ITIL-Mastery/sections/intermediate.html">Intermediate</a><span class="sep">›</span><span>Session 12</span></div>
+      <h1 class="session-title">IT Asset &amp; Configuration Management</h1>
+      <p class="session-tagline">Understand IT assets, the ITAM lifecycle, Configuration Items, CMDBs, and the critical difference between an asset register and a Configuration Management System.</p>
+      <div class="session-meta">
+        <span><i class="fas fa-clock"></i> 35 min</span>
+        <span><span class="badge badge-intermediate"><i class="fas fa-cog"></i> Intermediate</span></span>
+        <span><i class="fas fa-flask"></i> Scenario Lab</span>
+        <span><i class="fas fa-check-circle"></i> 5 Quiz Questions</span>
+      </div>
+    </header>
+    <div class="tab-nav">
+      <button class="tab-btn active" data-tab="learn"><i class="fas fa-book-open"></i> Learn</button>
+      <button class="tab-btn" data-tab="lab"><i class="fas fa-flask"></i> Lab</button>
+      <button class="tab-btn" data-tab="quiz"><i class="fas fa-check-circle"></i> Quiz</button>
+    </div>
+
+    <div class="tab-panel learn-content" data-panel="learn">
+
+      <h2>IT Asset Management (ITAM)</h2>
+      <p>An <strong>IT asset</strong> is any financially valuable component that can contribute to the delivery of an IT product or service. ITAM's purpose is to plan and manage the full lifecycle of all IT assets, to help the organization maximize value, control costs, manage risks, and support decision-making.</p>
+
+      <h2>The IT Asset Lifecycle</h2>
+      <div class="steps">
+        <div class="step"><div class="step-number">1</div><div class="step-content"><h4>Plan</h4><p>Determine what assets are needed. Plan for procurement, refresh cycles, and disposal.</p></div></div>
+        <div class="step"><div class="step-number">2</div><div class="step-content"><h4>Acquire</h4><p>Purchase or lease assets. Record in asset register. License verification for software.</p></div></div>
+        <div class="step"><div class="step-number">3</div><div class="step-content"><h4>Deploy</h4><p>Issue asset to user or system. Record location, assigned user, configuration.</p></div></div>
+        <div class="step"><div class="step-number">4</div><div class="step-content"><h4>Operate</h4><p>Day-to-day use. Track changes, maintenance, incidents related to asset.</p></div></div>
+        <div class="step"><div class="step-number">5</div><div class="step-content"><h4>Maintain</h4><p>Perform upgrades, patches, repairs. Record changes to asset configuration.</p></div></div>
+        <div class="step"><div class="step-number">6</div><div class="step-content"><h4>Retire</h4><p>Decommission, wipe data, dispose responsibly. Remove from asset register and CMDB.</p></div></div>
+      </div>
+
+      <h2>Software Asset Management (SAM)</h2>
+      <p>SAM is a sub-discipline of ITAM focused on software assets and license compliance. SAM prevents:</p>
+      <ul style="margin:0.75rem 0 0.75rem 1.5rem;line-height:2;">
+        <li><strong>Over-licensing</strong>: Paying for unused licenses (financial waste)</li>
+        <li><strong>Under-licensing</strong>: Using software without proper licenses (legal/audit risk)</li>
+        <li><strong>License drift</strong>: Uncontrolled installation of software</li>
+      </ul>
+
+      <h2>Configuration Management</h2>
+      <p>A <strong>Configuration Item (CI)</strong> is any component that needs to be managed in order to deliver an IT service. CIs can be hardware, software, documentation, people, or even physical locations. Not everything is a CI — only items that need formal tracking and management.</p>
+
+      <div class="compare-grid">
+        <div class="compare-card">
+          <h4><i class="fas fa-server"></i> Examples of CIs</h4>
+          <ul>
+            <li>Servers, network devices, laptops</li>
+            <li>Application software and versions</li>
+            <li>Virtual machines and containers</li>
+            <li>Documentation (SLAs, architecture diagrams)</li>
+            <li>Services themselves</li>
+          </ul>
+        </div>
+        <div class="compare-card">
+          <h4><i class="fas fa-ban"></i> NOT typically CIs</h4>
+          <ul>
+            <li>Individual user files and emails</li>
+            <li>General office supplies</li>
+            <li>Non-IT equipment</li>
+            <li>Items with no management significance for IT</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>CMDB and CMS</h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Term</th><th>Full Name</th><th>Purpose</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>CMDB</strong></td>
+              <td>Configuration Management Database</td>
+              <td>Stores information about CIs and their relationships. The "map" of the IT environment.</td>
+            </tr>
+            <tr>
+              <td><strong>CMS</strong></td>
+              <td>Configuration Management System</td>
+              <td>The broader toolset — includes CMDBs, discovery tools, asset registers, and reporting. CMDB is a component of the CMS.</td>
+            </tr>
+            <tr>
+              <td><strong>Asset Register</strong></td>
+              <td>—</td>
+              <td>Financial record of assets — focuses on value, cost, and ownership. Less technical than CMDB.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout-info">
+        <i class="fas fa-lightbulb"></i>
+        <div><strong>Asset Register vs CMDB:</strong> The asset register tracks what you OWN and its VALUE (financial focus). The CMDB tracks what you MANAGE and how components RELATE to each other (operational focus). A laptop might be in both — in the asset register for financial tracking and in the CMDB with its configuration details, installed software, and relationships to services.</div>
+      </div>
+
+      <h2>Service Model / Service Map</h2>
+      <p>A <strong>service model</strong> (or service map) shows the configuration items that make up a service and their relationships. This is critical for:</p>
+      <ul style="margin:0.75rem 0 0.75rem 1.5rem;line-height:2;">
+        <li>Impact analysis: "If this server fails, which services are affected?"</li>
+        <li>Change assessment: "What else will be affected by this change?"</li>
+        <li>Incident diagnosis: "What CIs are involved in this failure?"</li>
+      </ul>
+
+    </div>
+
+    <div class="tab-panel" data-panel="lab" style="display:none">
+      <div class="lab-intro">
+        <h2><i class="fas fa-flask"></i> Lab: Building a Configuration Model at TechNova</h2>
+        <p>TechNova has no CMDB. An auditor has flagged this as a significant risk — during a recent incident, the team couldn't quickly identify which systems were affected. You are tasked with establishing basic asset and configuration management.</p>
+      </div>
+      <div class="lab-steps">
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">1</span><h3>Define the Scope</h3></div>
+          <p>TechNova has: 800 laptops, 50 servers, 10 network devices, 30 software licenses, 5 critical business applications, and a cloud-based CRM. Not everything needs to be in the CMDB.</p>
+          <p><strong>Your task:</strong> Define which CIs to include in the initial CMDB scope. Use the principle "Keep It Simple and Practical" — you cannot manage everything. List 10 CIs with their CI type (hardware/software/service/document).</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">2</span><h3>Build a Simple Service Map</h3></div>
+          <p>TechNova's HR application depends on: an application server (AppSrv01), a database server (DBSrv01), a load balancer (LB01), and the network switch (SW01). DBSrv01 is also used by the Finance application.</p>
+          <p><strong>Your task:</strong> Draw (describe in text) the service map for the HR application, showing CI relationships. Now identify the impact: if DBSrv01 fails, which services are affected?</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">3</span><h3>Asset Register vs CMDB</h3></div>
+          <p>TechNova's Finance Director wants to know the total value of IT assets. The IT manager wants to know which components are involved in the HR service.</p>
+          <p><strong>Your task:</strong> Which tool answers each question — the Asset Register or the CMDB? What information would each tool contain for a server (AppSrv01)?</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">4</span><h3>SAM Audit</h3></div>
+          <p>An audit reveals: TechNova has licenses for 600 Microsoft Office installs but it's installed on 800 laptops. They also have licenses for 200 Adobe Acrobat installs but only 50 users use it.</p>
+          <p><strong>Your task:</strong> What are the two risks (one for each situation)? What actions should TechNova take immediately?</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">5</span><h3>CMDB and Change Control Integration</h3></div>
+          <p>A change request comes in to upgrade AppSrv01 from Windows Server 2019 to Windows Server 2022.</p>
+          <p><strong>Your task:</strong> How does the CMDB support the change assessment? What information would the change manager look up in the CMDB before approving this change? What must be updated in the CMDB AFTER the change is implemented?</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="quiz" style="display:none">
+      <div id="quiz-container"></div>
+    </div>
+
+    <div class="session-nav-buttons">
+      <a href="/ITIL-Mastery/sessions/intermediate/11-monitoring-release.html" class="session-nav-btn" id="prev-session"><span class="nav-label">← Previous</span><span class="nav-title">Monitoring &amp; Release</span></a>
+      <a href="/ITIL-Mastery/sessions/advanced/13-service-design-continuity.html" class="session-nav-btn next" id="next-session"><span class="nav-label">Next →</span><span class="nav-title">Service Design &amp; Continuity</span></a>
+    </div>
+  </main>
+  <aside id="toc-sidebar"><p style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:#57534e;margin-bottom:0.75rem;font-weight:600;">On This Page</p><nav id="toc"></nav></aside>
+</div>
+<div id="footer-placeholder"></div>
+<script src="/ITIL-Mastery/assets/js/progress.js"></script>
+<script src="/ITIL-Mastery/assets/js/quiz.js"></script>
+<script src="/ITIL-Mastery/assets/js/session.js"></script>
+<script src="/ITIL-Mastery/assets/js/main.js"></script>
+<script>
+window.SESSION_META = {
+  id: 'itil-12',
+  title: 'IT Asset & Configuration Management',
+  section: 'intermediate',
+  sessionNum: 12,
+  totalSessions: 18,
+  prevPath: '/ITIL-Mastery/sessions/intermediate/11-monitoring-release.html',
+  nextPath: '/ITIL-Mastery/sessions/advanced/13-service-design-continuity.html',
+  quizData: [
+    {
+      id: 'q1',
+      type: 'mcq',
+      question: 'What is the primary financial focus of an IT Asset Register?',
+      options: [
+        { text: 'Tracking the relationships between configuration items', correct: false },
+        { text: 'Recording the value, ownership, and lifecycle status of IT assets', correct: true },
+        { text: 'Documenting software versions and patch levels', correct: false },
+        { text: 'Mapping which assets support which services', correct: false }
+      ],
+      explanation: 'The Asset Register has a financial focus — it tracks the value, cost, depreciation, and ownership of IT assets. The CMDB has an operational focus — tracking CI relationships and service dependencies.'
+    },
+    {
+      id: 'q2',
+      type: 'mcq',
+      question: 'A Configuration Item (CI) in ITIL 4 is BEST described as:',
+      options: [
+        { text: 'Any physical hardware component owned by the organization', correct: false },
+        { text: 'Any component that needs to be managed to deliver an IT service', correct: true },
+        { text: 'Only IT assets with a value exceeding £1,000', correct: false },
+        { text: 'Software installations that require license tracking', correct: false }
+      ],
+      explanation: 'A CI is any component that needs to be MANAGED to deliver an IT service. This includes hardware, software, documentation, services, and even processes — not just physical items.'
+    },
+    {
+      id: 'q3',
+      type: 'mcq',
+      question: 'What does the CMS (Configuration Management System) include?',
+      options: [
+        { text: 'Only the CMDB', correct: false },
+        { text: 'The CMDB plus discovery tools, asset registers, and related tooling', correct: true },
+        { text: 'Only software asset management tools', correct: false },
+        { text: 'The change schedule and change records', correct: false }
+      ],
+      explanation: 'The CMS is broader than the CMDB — it includes the CMDB(s), discovery tools, automated scanning, asset registers, and reporting tools. The CMDB is one component of the CMS.'
+    },
+    {
+      id: 'q4',
+      type: 'mcq',
+      question: 'TechNova discovers they have 100 more Microsoft Office installs than they have licenses for. What risk does this represent?',
+      options: [
+        { text: 'Over-licensing risk — they are paying too much', correct: false },
+        { text: 'Under-licensing risk — legal and audit non-compliance', correct: true },
+        { text: 'Capacity management risk', correct: false },
+        { text: 'Information security risk only', correct: false }
+      ],
+      explanation: 'Having more installs than licenses is under-licensing — it creates legal risk (software license violation) and audit risk. Organizations can face significant fines for unlicensed software use.'
+    },
+    {
+      id: 'q5',
+      type: 'truefalse',
+      question: 'Every piece of hardware and software in an organization should be recorded as a Configuration Item in the CMDB.',
+      correctAnswer: false,
+      explanation: 'False. ITIL 4 recommends keeping the CMDB practical and manageable. Only CIs that need to be MANAGED to deliver services should be included. Including everything creates overhead without value. Apply "Keep It Simple and Practical."'
+    }
+  ]
+};
+</script>
+</body>
+</html>

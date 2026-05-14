@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>What is ITIL 4? — ITIL 4 Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/main.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/session.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/quiz.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+<div class="session-page-wrapper">
+  <aside id="session-sidebar"></aside>
+  <main>
+    <header class="session-header">
+      <div class="session-breadcrumb"><a href="/ITIL-Mastery/">Home</a><span class="sep">›</span><a href="/ITIL-Mastery/sections/beginner.html">Beginner</a><span class="sep">›</span><span>Session 01</span></div>
+      <h1 class="session-title">What is ITIL 4?</h1>
+      <p class="session-tagline">Understand what ITIL 4 is, its evolution from earlier versions, and why it integrates Agile, DevOps, and Lean into modern IT service management.</p>
+      <div class="session-meta">
+        <span><i class="fas fa-clock"></i> 25 min</span>
+        <span><span class="badge badge-beginner"><i class="fas fa-seedling"></i> Beginner</span></span>
+        <span><i class="fas fa-flask"></i> Scenario Lab</span>
+        <span><i class="fas fa-check-circle"></i> 5 Quiz Questions</span>
+      </div>
+    </header>
+    <div class="tab-nav">
+      <button class="tab-btn active" data-tab="learn"><i class="fas fa-book-open"></i> Learn</button>
+      <button class="tab-btn" data-tab="lab"><i class="fas fa-flask"></i> Lab</button>
+      <button class="tab-btn" data-tab="quiz"><i class="fas fa-check-circle"></i> Quiz</button>
+    </div>
+
+    <!-- LEARN TAB -->
+    <div class="tab-panel learn-content" data-panel="learn">
+
+      <h2>What is ITIL?</h2>
+      <p><strong>ITIL</strong> stands for <strong>IT Infrastructure Library</strong>. It is a globally recognized framework of best practices for IT Service Management (ITSM). ITIL provides a set of detailed practices for managing IT services that align with the needs of businesses. It is owned and maintained by <strong>AXELOS</strong>, a joint venture between the UK Government and Capita.</p>
+
+      <div class="callout callout-info">
+        <i class="fas fa-lightbulb"></i>
+        <div><strong>Exam tip:</strong> ITIL does NOT stand for "IT Information Library" or "Integrated Technology Infrastructure Library." The full name is IT Infrastructure Library. This is a common exam distractor.</div>
+      </div>
+
+      <h2>The Evolution of ITIL</h2>
+      <p>ITIL has evolved significantly since it was first created. Understanding the history helps you appreciate why ITIL 4 is structured the way it is.</p>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Version</th><th>Year</th><th>Key Focus</th></tr></thead>
+          <tbody>
+            <tr><td><strong>ITIL v1</strong></td><td>1989</td><td>Original library of 31 books covering IT operations for the UK government</td></tr>
+            <tr><td><strong>ITIL v2</strong></td><td>2001</td><td>Condensed to 9 books; introduced Service Support and Service Delivery</td></tr>
+            <tr><td><strong>ITIL v3</strong></td><td>2007</td><td>Service Lifecycle approach with 5 books: Strategy, Design, Transition, Operation, CSI</td></tr>
+            <tr><td><strong>ITIL 2011</strong></td><td>2011</td><td>Update to v3; clarified ambiguities, no structural changes</td></tr>
+            <tr><td><strong>ITIL 4</strong></td><td>2019</td><td>Holistic SVS framework; integrates Agile, DevOps, Lean, and modern practices</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Why ITIL 4? The Modern Context</h2>
+      <p>ITIL 4 was a major redesign because the world of IT had fundamentally changed by 2019. Organizations were embracing <strong>Agile development</strong>, <strong>DevOps culture</strong>, <strong>Lean thinking</strong>, and <strong>cloud-native architectures</strong>. ITIL v3 was seen as too process-heavy and not agile enough.</p>
+
+      <div class="compare-grid">
+        <div class="compare-card">
+          <h4><i class="fas fa-history"></i> ITIL v3 Approach</h4>
+          <ul>
+            <li>5 lifecycle phases (Strategy → CSI)</li>
+            <li>26 defined processes</li>
+            <li>Primarily waterfall-compatible</li>
+            <li>Process-centric thinking</li>
+            <li>Limited integration with Agile/DevOps</li>
+          </ul>
+        </div>
+        <div class="compare-card highlight-card">
+          <h4><i class="fas fa-rocket"></i> ITIL 4 Approach</h4>
+          <ul>
+            <li>Service Value System (holistic)</li>
+            <li>34 practices (not just processes)</li>
+            <li>Integrates Agile, DevOps, Lean</li>
+            <li>Value co-creation focus</li>
+            <li>Flexible, adaptable to any context</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>The Two Key ITIL 4 Models</h2>
+      <p>ITIL 4 introduces two powerful models that structure everything else in the framework. You must know both for the exam.</p>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h4>The Service Value System (SVS)</h4>
+            <p>The <strong>SVS</strong> represents how all components and activities of an organization work together to enable value creation. It takes demand and opportunities as inputs and converts them into value for stakeholders. The SVS contains: Guiding Principles, Governance, Service Value Chain, Practices, and Continual Improvement. We'll cover this fully in Session 5.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h4>The Four Dimensions Model</h4>
+            <p>The <strong>Four Dimensions</strong> represent four perspectives that must be considered to ensure a holistic approach to service management: Organizations and People; Information and Technology; Partners and Suppliers; and Value Streams and Processes. All four must be balanced. We'll cover these in Session 3.</p>
+          </div>
+        </div>
+      </div>
+
+      <h2>ITIL 4's Core Philosophy: Value Co-Creation</h2>
+      <p>A fundamental shift in ITIL 4 is the move from "IT delivers services to the business" to <strong>"value is co-created between service providers and consumers."</strong> This means:</p>
+      <ul style="margin:1rem 0 1rem 1.5rem;line-height:2;">
+        <li>Customers are not passive recipients — they actively participate in creating value</li>
+        <li>The service provider cannot create value alone; the consumer must use the service appropriately</li>
+        <li>Relationships matter — service relationship management is a core activity</li>
+        <li>Outcomes (results for the customer) matter more than outputs (deliverables from IT)</li>
+      </ul>
+
+      <div class="callout callout-success">
+        <i class="fas fa-star"></i>
+        <div><strong>Real-world example (Axle Car Hire):</strong> AXELOS uses "Axle Car Hire" as a case study throughout the ITIL 4 books. Axle is a car hire company whose IT department provides digital booking platforms, fleet management systems, and customer apps. The IT team co-creates value with the business by ensuring these digital services are reliable, fast, and continuously improved — not just by "keeping the lights on."</div>
+      </div>
+
+      <h2>The ITIL Certification Pathway</h2>
+      <p>ITIL 4 has a structured certification scheme. The Foundation exam is the entry point — and what this course prepares you for:</p>
+      <ul style="margin:1rem 0 1rem 1.5rem;line-height:2;">
+        <li><strong>ITIL 4 Foundation</strong> — Entry level, 40 questions, 65% to pass</li>
+        <li><strong>ITIL 4 Specialist (CDS, DSV, HVIT, DPI)</strong> — Module-level certifications</li>
+        <li><strong>ITIL 4 Strategist (DITS)</strong> — Strategic level</li>
+        <li><strong>ITIL 4 Leader</strong> — Leadership focus</li>
+        <li><strong>ITIL 4 Master</strong> — Highest level</li>
+      </ul>
+
+    </div>
+
+    <!-- LAB TAB -->
+    <div class="tab-panel" data-panel="lab" style="display:none">
+      <div class="lab-intro">
+        <h2><i class="fas fa-flask"></i> Lab: Mapping ITIL 4 at TechNova Solutions</h2>
+        <p>In this lab, you will role-play as a new ITSM analyst at <strong>TechNova Solutions</strong>, a mid-sized technology company. Your manager has asked you to assess whether TechNova should adopt ITIL 4 and prepare a brief summary of what it is.</p>
+      </div>
+
+      <div class="lab-steps">
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">1</span><h3>Understand the Business Context</h3></div>
+          <p>TechNova Solutions provides cloud-based HR software to 200+ enterprise clients. Their IT team has 80 people split across development, operations, and support. They currently have no formal ITSM framework — incidents are tracked in spreadsheets and changes are made ad-hoc.</p>
+          <p><strong>Your task:</strong> List three specific problems TechNova likely experiences without a framework like ITIL 4. Think about communication breakdowns, repeated incidents, risky changes, and unclear ownership.</p>
+          <p><em>Expected output: 3 bullet points describing pain points (e.g., "No formal change process means changes break production systems regularly")</em></p>
+        </div>
+
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">2</span><h3>Identify Which ITIL Version Applies</h3></div>
+          <p>TechNova's development team uses Scrum (Agile). Their ops team is starting a DevOps transformation with CI/CD pipelines. Their CISO wants formal risk management. Their CFO wants IT cost tracking.</p>
+          <p><strong>Your task:</strong> Based on what you've learned, explain why ITIL 4 (rather than ITIL v3) is the right choice for TechNova. Write 2–3 sentences covering the Agile/DevOps integration point.</p>
+          <p><em>Expected output: A short paragraph explaining ITIL 4's flexibility and integration with modern practices.</em></p>
+        </div>
+
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">3</span><h3>Describe the SVS in Plain Language</h3></div>
+          <p>Your manager is non-technical. She wants to know: "What is this 'Service Value System' thing?"</p>
+          <p><strong>Your task:</strong> Write a 2-sentence explanation of the SVS that a non-IT manager would understand. Avoid jargon. Focus on inputs (demand) → transformation → outputs (value).</p>
+          <p><em>Example starter: "The Service Value System is the overall framework that shows how TechNova's IT team takes customer needs and..."</em></p>
+        </div>
+
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">4</span><h3>Identify Value Co-Creation Opportunities</h3></div>
+          <p>TechNova's IT team currently builds features based on what developers think users need, without involving customers. Support tickets are handled reactively.</p>
+          <p><strong>Your task:</strong> Suggest two ways TechNova could apply ITIL 4's "value co-creation" philosophy in practice. Think about feedback loops, customer involvement in design, or joint service reviews.</p>
+          <p><em>Expected output: 2 concrete suggestions, each 1–2 sentences.</em></p>
+        </div>
+
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">5</span><h3>Reflection Questions</h3></div>
+          <p>Consider these questions before moving on:</p>
+          <ul style="margin:0.5rem 0 0 1.5rem;line-height:2.2;">
+            <li>What's the difference between a "process" (ITIL v3 focus) and a "practice" (ITIL 4 focus)?</li>
+            <li>Why would ITIL 4 suit a DevOps team better than ITIL v3?</li>
+            <li>In your own organization (or a company you know), what ITIL-style problems exist?</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUIZ TAB -->
+    <div class="tab-panel" data-panel="quiz" style="display:none">
+      <div id="quiz-container"></div>
+    </div>
+
+    <div class="session-nav-buttons">
+      <a href="#" class="session-nav-btn" id="prev-session" style="visibility:hidden"><span class="nav-label">← Previous</span><span class="nav-title">Course Home</span></a>
+      <a href="/ITIL-Mastery/sessions/beginner/02-key-concepts.html" class="session-nav-btn next" id="next-session"><span class="nav-label">Next →</span><span class="nav-title">Key Concepts</span></a>
+    </div>
+  </main>
+  <aside id="toc-sidebar"><p style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:#57534e;margin-bottom:0.75rem;font-weight:600;">On This Page</p><nav id="toc"></nav></aside>
+</div>
+<div id="footer-placeholder"></div>
+<script src="/ITIL-Mastery/assets/js/progress.js"></script>
+<script src="/ITIL-Mastery/assets/js/quiz.js"></script>
+<script src="/ITIL-Mastery/assets/js/session.js"></script>
+<script src="/ITIL-Mastery/assets/js/main.js"></script>
+<script>
+window.SESSION_META = {
+  id: 'itil-01',
+  title: 'What is ITIL 4?',
+  section: 'beginner',
+  sessionNum: 1,
+  totalSessions: 18,
+  prevPath: null,
+  nextPath: '/ITIL-Mastery/sessions/beginner/02-key-concepts.html',
+  quizData: [
+    {
+      id: 'q1',
+      type: 'mcq',
+      question: 'What does ITIL stand for?',
+      options: [
+        { text: 'IT Infrastructure Library', correct: true },
+        { text: 'Integrated Technology Implementation Language', correct: false },
+        { text: 'Information Technology Integration Layer', correct: false },
+        { text: 'IT Improvement and Learning', correct: false }
+      ],
+      explanation: 'ITIL stands for IT Infrastructure Library — a framework of best practices for IT service management owned and maintained by AXELOS.'
+    },
+    {
+      id: 'q2',
+      type: 'mcq',
+      question: 'Which organization owns and maintains ITIL?',
+      options: [
+        { text: 'The UK Government', correct: false },
+        { text: 'AXELOS', correct: true },
+        { text: 'ISO', correct: false },
+        { text: 'PeopleCert', correct: false }
+      ],
+      explanation: 'AXELOS, a joint venture between the UK Government and Capita, owns and maintains ITIL. PeopleCert manages the certification examinations.'
+    },
+    {
+      id: 'q3',
+      type: 'mcq',
+      question: 'ITIL 4 was published in which year?',
+      options: [
+        { text: '2011', correct: false },
+        { text: '2015', correct: false },
+        { text: '2019', correct: true },
+        { text: '2021', correct: false }
+      ],
+      explanation: 'ITIL 4 was published in February 2019. It replaced ITIL v3/2011 and introduced the Service Value System and Four Dimensions Model.'
+    },
+    {
+      id: 'q4',
+      type: 'mcq',
+      question: 'Which of the following BEST describes a key improvement ITIL 4 made over ITIL v3?',
+      options: [
+        { text: 'ITIL 4 added more defined processes for IT operations', correct: false },
+        { text: 'ITIL 4 integrated Agile, DevOps, and Lean into the ITSM framework', correct: true },
+        { text: 'ITIL 4 reduced the number of lifecycle phases to two', correct: false },
+        { text: 'ITIL 4 removed the concept of service delivery', correct: false }
+      ],
+      explanation: 'ITIL 4\'s biggest advancement was integrating modern ways of working including Agile, DevOps, and Lean, making it suitable for contemporary IT environments.'
+    },
+    {
+      id: 'q5',
+      type: 'truefalse',
+      question: 'In ITIL 4, value is created solely by the service provider and then delivered to customers.',
+      correctAnswer: false,
+      explanation: 'False. ITIL 4 explicitly states that value is CO-CREATED between service providers and service consumers. Customers actively participate in value creation — they are not passive recipients.'
+    }
+  ]
+};
+</script>
+</body>
+</html>

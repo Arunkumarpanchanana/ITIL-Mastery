@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Service Level Management — ITIL 4 Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/main.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/session.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/quiz.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+<div class="session-page-wrapper">
+  <aside id="session-sidebar"></aside>
+  <main>
+    <header class="session-header">
+      <div class="session-breadcrumb"><a href="/ITIL-Mastery/">Home</a><span class="sep">›</span><a href="/ITIL-Mastery/sections/intermediate.html">Intermediate</a><span class="sep">›</span><span>Session 10</span></div>
+      <h1 class="session-title">Service Level Management</h1>
+      <p class="session-tagline">Master SLAs, OLAs, underpinning contracts, and the activities of service level management — setting targets, monitoring, reporting, and reviewing service performance.</p>
+      <div class="session-meta">
+        <span><i class="fas fa-clock"></i> 30 min</span>
+        <span><span class="badge badge-intermediate"><i class="fas fa-cog"></i> Intermediate</span></span>
+        <span><i class="fas fa-flask"></i> Scenario Lab</span>
+        <span><i class="fas fa-check-circle"></i> 5 Quiz Questions</span>
+      </div>
+    </header>
+    <div class="tab-nav">
+      <button class="tab-btn active" data-tab="learn"><i class="fas fa-book-open"></i> Learn</button>
+      <button class="tab-btn" data-tab="lab"><i class="fas fa-flask"></i> Lab</button>
+      <button class="tab-btn" data-tab="quiz"><i class="fas fa-check-circle"></i> Quiz</button>
+    </div>
+
+    <div class="tab-panel learn-content" data-panel="learn">
+
+      <h2>Purpose of Service Level Management</h2>
+      <p>The <strong>purpose</strong> of service level management (SLM) is to set clear business-based targets for service levels, and to ensure that delivery of services can be properly assessed, monitored, and managed against these targets. SLM ensures that customer expectations and IT capabilities are aligned.</p>
+
+      <h2>Service Level Agreements (SLAs)</h2>
+      <p>A <strong>Service Level Agreement (SLA)</strong> is a documented agreement between a service provider and a customer that identifies both services required and the expected level of service. Key characteristics:</p>
+      <ul style="margin:0.75rem 0 0.75rem 1.5rem;line-height:2;">
+        <li>Between: <strong>service provider and customer</strong> (external or internal)</li>
+        <li>Defines: what service is provided, performance targets, reporting</li>
+        <li>Includes: availability targets, response times, resolution times</li>
+        <li>Should be: simple, measurable, achievable, and based on business outcomes — not just technical metrics</li>
+      </ul>
+
+      <div class="callout callout-warning">
+        <i class="fas fa-triangle-exclamation"></i>
+        <div><strong>ITIL 4 SLA philosophy:</strong> SLAs should focus on business outcomes — not just technical metrics. "99.9% uptime" means little to a business. "Finance system available during business hours so payroll runs on time" is more meaningful. SLAs written purely in technical terms are less effective.</div>
+      </div>
+
+      <h2>The Three-Layer Agreement Structure</h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Agreement</th><th>Full Name</th><th>Between</th><th>Purpose</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>SLA</strong></td>
+              <td>Service Level Agreement</td>
+              <td>Service provider ↔ Customer</td>
+              <td>Formal agreement on service levels</td>
+            </tr>
+            <tr>
+              <td><strong>OLA</strong></td>
+              <td>Operational Level Agreement</td>
+              <td>Internal teams within the service provider</td>
+              <td>Internal support commitments that underpin the SLA</td>
+            </tr>
+            <tr>
+              <td><strong>UC</strong></td>
+              <td>Underpinning Contract</td>
+              <td>Service provider ↔ External supplier/vendor</td>
+              <td>Supplier commitments that support SLA delivery</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout-info">
+        <i class="fas fa-lightbulb"></i>
+        <div><strong>Example hierarchy:</strong> TechNova promises customers 99.9% uptime (SLA). Internally, the network team promises 99.95% uptime to the service team (OLA). TechNova's cloud provider AWS promises 99.99% uptime in their contract (UC). The OLAs and UC underpin the SLA.</div>
+      </div>
+
+      <h2>Service Level Requirements (SLRs)</h2>
+      <p><strong>Service Level Requirements (SLRs)</strong> are documented requirements from the customer about the expected level of service — gathered BEFORE the SLA is agreed. SLRs feed into SLA design. The SLM practice bridges customer requirements with IT capabilities.</p>
+
+      <h2>SLM Activities</h2>
+      <div class="steps">
+        <div class="step"><div class="step-number">1</div><div class="step-content"><h4>Negotiate</h4><p>Discuss service requirements with customers. Understand business needs and constraints. Balance expectations with IT capabilities.</p></div></div>
+        <div class="step"><div class="step-number">2</div><div class="step-content"><h4>Agree</h4><p>Document agreed service levels in the SLA. Both parties sign. SLA is reviewed periodically.</p></div></div>
+        <div class="step"><div class="step-number">3</div><div class="step-content"><h4>Monitor</h4><p>Continuously measure service performance against SLA targets. Use monitoring tools, dashboards, and service reports.</p></div></div>
+        <div class="step"><div class="step-number">4</div><div class="step-content"><h4>Report</h4><p>Produce regular service performance reports. Show actual vs target. Highlight breaches and trends. Share with customers and internal stakeholders.</p></div></div>
+        <div class="step"><div class="step-number">5</div><div class="step-content"><h4>Review</h4><p>Regular service review meetings with customers. Discuss performance, incidents, improvements. Update SLAs if business needs change.</p></div></div>
+      </div>
+
+      <h2>Common SLA Metrics</h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Metric</th><th>Definition</th><th>Example Target</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Availability</strong></td><td>% of agreed service time the service is available</td><td>99.9% (8.76 hours downtime/year)</td></tr>
+            <tr><td><strong>Response Time</strong></td><td>Time from incident reported to first response</td><td>P1: 15 min; P2: 1 hour; P3: 4 hours</td></tr>
+            <tr><td><strong>Resolution Time</strong></td><td>Time from incident reported to resolution</td><td>P1: 4 hours; P2: 8 hours; P3: 3 days</td></tr>
+            <tr><td><strong>Throughput</strong></td><td>Volume of work completed in a time period</td><td>1,000 service requests per month</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+
+    <div class="tab-panel" data-panel="lab" style="display:none">
+      <div class="lab-intro">
+        <h2><i class="fas fa-flask"></i> Lab: Writing SLAs at TechNova</h2>
+        <p>TechNova's HR Director has complained that IT never commits to clear service targets. You have been asked to establish a proper SLM framework starting with the HR system.</p>
+      </div>
+      <div class="lab-steps">
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">1</span><h3>Gather Service Level Requirements</h3></div>
+          <p>The HR Director says: "Our payroll runs on the last Friday of every month. The system needs to be available from 8am to 6pm on those days. For normal days, we just need it working during business hours. We can't have it down for more than 2 hours on payroll day."</p>
+          <p><strong>Your task:</strong> Write 3 Service Level Requirements (SLRs) based on the HR Director's statements. Make them specific and measurable.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">2</span><h3>Draft the SLA</h3></div>
+          <p><strong>Your task:</strong> Write a simple SLA for TechNova's HR system. Include: service name, availability target, incident response/resolution targets by priority, reporting frequency, and review schedule. Keep it to one page.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">3</span><h3>Define OLAs</h3></div>
+          <p>TechNova's SLA promises 99.5% availability for the HR system. The HR system depends on: network infrastructure, database servers, application servers, and a third-party payroll API (external).</p>
+          <p><strong>Your task:</strong> Write two OLA targets (for internal teams) and identify what the Underpinning Contract with the payroll API provider should specify.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">4</span><h3>Identify an SLA Breach</h3></div>
+          <p>Last month: HR system was unavailable for 6 hours on payroll Friday (due to a database incident). SLA target: no more than 2 hours downtime on payroll days. CSAT from HR team: 2.1/5.</p>
+          <p><strong>Your task:</strong> This is an SLA breach. Write a service performance report summary including: breach details, impact on business, root cause (use what you learned from incident/problem management), and improvement actions.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">5</span><h3>Conduct a Service Review Meeting</h3></div>
+          <p><strong>Your task:</strong> Prepare a 5-point agenda for the monthly service review meeting with TechNova's HR Director. What topics will you cover? What data will you present? What actions will you propose?</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="quiz" style="display:none">
+      <div id="quiz-container"></div>
+    </div>
+
+    <div class="session-nav-buttons">
+      <a href="/ITIL-Mastery/sessions/intermediate/09-service-desk.html" class="session-nav-btn" id="prev-session"><span class="nav-label">← Previous</span><span class="nav-title">Service Desk</span></a>
+      <a href="/ITIL-Mastery/sessions/intermediate/11-monitoring-release.html" class="session-nav-btn next" id="next-session"><span class="nav-label">Next →</span><span class="nav-title">Monitoring &amp; Release</span></a>
+    </div>
+  </main>
+  <aside id="toc-sidebar"><p style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:#57534e;margin-bottom:0.75rem;font-weight:600;">On This Page</p><nav id="toc"></nav></aside>
+</div>
+<div id="footer-placeholder"></div>
+<script src="/ITIL-Mastery/assets/js/progress.js"></script>
+<script src="/ITIL-Mastery/assets/js/quiz.js"></script>
+<script src="/ITIL-Mastery/assets/js/session.js"></script>
+<script src="/ITIL-Mastery/assets/js/main.js"></script>
+<script>
+window.SESSION_META = {
+  id: 'itil-10',
+  title: 'Service Level Management',
+  section: 'intermediate',
+  sessionNum: 10,
+  totalSessions: 18,
+  prevPath: '/ITIL-Mastery/sessions/intermediate/09-service-desk.html',
+  nextPath: '/ITIL-Mastery/sessions/intermediate/11-monitoring-release.html',
+  quizData: [
+    {
+      id: 'q1',
+      type: 'mcq',
+      question: 'An SLA is an agreement between a service provider and which other party?',
+      options: [
+        { text: 'An internal support team', correct: false },
+        { text: 'A third-party supplier', correct: false },
+        { text: 'A customer', correct: true },
+        { text: 'The governing body', correct: false }
+      ],
+      explanation: 'An SLA (Service Level Agreement) is between the service provider and the CUSTOMER. OLAs are between internal teams. Underpinning Contracts are with external suppliers.'
+    },
+    {
+      id: 'q2',
+      type: 'mcq',
+      question: 'What is an OLA (Operational Level Agreement)?',
+      options: [
+        { text: 'An agreement between a service provider and an external supplier', correct: false },
+        { text: 'An agreement between internal teams within the service provider organization', correct: true },
+        { text: 'An agreement between a service provider and their customer', correct: false },
+        { text: 'A legal contract with regulatory bodies', correct: false }
+      ],
+      explanation: 'An OLA is an agreement between INTERNAL teams within the service provider — for example, between the service desk and the network team. OLAs underpin the SLA commitments.'
+    },
+    {
+      id: 'q3',
+      type: 'mcq',
+      question: 'ITIL 4 recommends that SLA metrics should primarily focus on:',
+      options: [
+        { text: 'Technical metrics such as server CPU utilization', correct: false },
+        { text: 'Business outcomes and what matters to customers', correct: true },
+        { text: 'The number of incidents resolved per month', correct: false },
+        { text: 'IT team productivity measurements', correct: false }
+      ],
+      explanation: 'ITIL 4 advocates for SLAs focused on business outcomes — what actually matters to customers. Technical metrics alone are less meaningful. An SLA should reflect the business impact of service performance.'
+    },
+    {
+      id: 'q4',
+      type: 'mcq',
+      question: 'In the SLM lifecycle, which activity involves discussing and agreeing service targets with customers before the SLA is finalized?',
+      options: [
+        { text: 'Monitor', correct: false },
+        { text: 'Report', correct: false },
+        { text: 'Negotiate', correct: true },
+        { text: 'Review', correct: false }
+      ],
+      explanation: 'Negotiation is where service requirements and achievable targets are discussed with customers before being formally agreed. This ensures both sides understand and accept the targets.'
+    },
+    {
+      id: 'q5',
+      type: 'truefalse',
+      question: 'Service Level Requirements (SLRs) are gathered AFTER the SLA has been signed, to validate that the agreed targets were correct.',
+      correctAnswer: false,
+      explanation: 'False. SLRs are gathered BEFORE the SLA is agreed. They represent what the customer needs — and they feed INTO SLA design and negotiation. The SLA is then drafted based on the SLRs.'
+    }
+  ]
+};
+</script>
+</body>
+</html>

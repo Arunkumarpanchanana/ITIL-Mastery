@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Service Desk — ITIL 4 Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/main.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/session.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/quiz.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+<div class="session-page-wrapper">
+  <aside id="session-sidebar"></aside>
+  <main>
+    <header class="session-header">
+      <div class="session-breadcrumb"><a href="/ITIL-Mastery/">Home</a><span class="sep">›</span><a href="/ITIL-Mastery/sections/intermediate.html">Intermediate</a><span class="sep">›</span><span>Session 09</span></div>
+      <h1 class="session-title">Service Desk</h1>
+      <p class="session-tagline">Understand the service desk as a strategic ITIL 4 practice — its channels, structures, the shift-left approach, and key performance indicators.</p>
+      <div class="session-meta">
+        <span><i class="fas fa-clock"></i> 30 min</span>
+        <span><span class="badge badge-intermediate"><i class="fas fa-cog"></i> Intermediate</span></span>
+        <span><i class="fas fa-flask"></i> Scenario Lab</span>
+        <span><i class="fas fa-check-circle"></i> 5 Quiz Questions</span>
+      </div>
+    </header>
+    <div class="tab-nav">
+      <button class="tab-btn active" data-tab="learn"><i class="fas fa-book-open"></i> Learn</button>
+      <button class="tab-btn" data-tab="lab"><i class="fas fa-flask"></i> Lab</button>
+      <button class="tab-btn" data-tab="quiz"><i class="fas fa-check-circle"></i> Quiz</button>
+    </div>
+
+    <div class="tab-panel learn-content" data-panel="learn">
+
+      <h2>The Service Desk as a Practice</h2>
+      <p>The <strong>service desk practice</strong> purpose is to <em>capture demand for incident resolution and service requests, and to be the entry point and single point of contact for the service provider with all of its users</em>. In ITIL 4, the service desk is a <strong>practice</strong> — not just a team or a function.</p>
+
+      <div class="callout callout-info">
+        <i class="fas fa-lightbulb"></i>
+        <div><strong>Key shift:</strong> In ITIL v3, the service desk was a "function." In ITIL 4, it is a "practice" — meaning it encompasses people, processes, technology, and information. This reflects a broader, more holistic view of what the service desk does.</div>
+      </div>
+
+      <h2>What the Service Desk Captures</h2>
+      <ul style="margin:0.75rem 0 0.75rem 1.5rem;line-height:2;">
+        <li><strong>Incidents</strong>: Unplanned service interruptions</li>
+        <li><strong>Service requests</strong>: Standard requests from users (e.g., new software, password reset)</li>
+        <li><strong>Queries</strong>: Questions or requests for information</li>
+        <li><strong>Feedback and complaints</strong>: User satisfaction signals</li>
+      </ul>
+
+      <h2>Service Desk Channels</h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Channel</th><th>Best For</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Phone</strong></td><td>Complex, urgent, or emotionally charged issues</td><td>Human empathy; good for P1/P2</td></tr>
+            <tr><td><strong>Email</strong></td><td>Non-urgent requests with detail needed</td><td>Creates audit trail; asynchronous</td></tr>
+            <tr><td><strong>Chat/IM</strong></td><td>Quick questions, real-time support</td><td>Growing preference for younger users</td></tr>
+            <tr><td><strong>Self-service portal</strong></td><td>Standard requests, status checking</td><td>Enables shift-left; 24/7 availability</td></tr>
+            <tr><td><strong>Walk-in</strong></td><td>VIP users, physical device issues</td><td>Less scalable; relationship-building</td></tr>
+            <tr><td><strong>Social media/messaging apps</strong></td><td>Modern workforce preferences</td><td>Increasing in consumer-style environments</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Service Desk Types</h2>
+      <div class="compare-grid">
+        <div class="compare-card">
+          <h4><i class="fas fa-map-marker-alt"></i> Local</h4>
+          <p>Co-located with users. High relationship value but expensive. Suited for VIP users or complex technical environments requiring on-site presence.</p>
+        </div>
+        <div class="compare-card">
+          <h4><i class="fas fa-building"></i> Centralized</h4>
+          <p>Single location serving multiple sites. More cost-effective. Easier to manage and staff. Most common model for medium/large organizations.</p>
+        </div>
+        <div class="compare-card">
+          <h4><i class="fas fa-cloud"></i> Virtual</h4>
+          <p>Staff distributed globally, working remotely as a single logical unit. High flexibility, enables follow-the-sun coverage without dedicated offices.</p>
+        </div>
+        <div class="compare-card">
+          <h4><i class="fas fa-globe"></i> Follow-the-Sun</h4>
+          <p>Handoff between geographically distributed teams to provide 24/7 coverage without night shifts. Common for global organizations.</p>
+        </div>
+      </div>
+
+      <h2>Shift-Left: The Strategic Imperative</h2>
+      <p><strong>Shift-left</strong> means moving resolution capability to lower tiers — closer to the user — rather than escalating everything to expensive senior engineers. This includes:</p>
+      <div class="steps">
+        <div class="step"><div class="step-number">1</div><div class="step-content"><h4>Tier 0: Self-service</h4><p>Users resolve their own issues via knowledge base articles, FAQs, automated tools (e.g., self-service password reset). No agent involvement.</p></div></div>
+        <div class="step"><div class="step-number">2</div><div class="step-content"><h4>Tier 1: Service Desk</h4><p>First-line agents handle common issues using knowledge base. High FCR (first contact resolution) is the target.</p></div></div>
+        <div class="step"><div class="step-number">3</div><div class="step-content"><h4>Tier 2: Technical Support</h4><p>Specialist teams handle complex or escalated issues requiring deeper technical knowledge.</p></div></div>
+        <div class="step"><div class="step-number">4</div><div class="step-content"><h4>Tier 3: Expert Support</h4><p>Senior engineers, architects, or third-party vendors for the most complex issues.</p></div></div>
+      </div>
+
+      <h2>Key KPIs for Service Desk</h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>KPI</th><th>Definition</th><th>Target (typical)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>FCR (First Contact Resolution)</strong></td><td>% of tickets resolved at first contact without escalation</td><td>70–80%</td></tr>
+            <tr><td><strong>CSAT (Customer Satisfaction)</strong></td><td>User satisfaction score post-ticket</td><td>4.0+/5.0</td></tr>
+            <tr><td><strong>Average Handle Time</strong></td><td>Average time to resolve a ticket</td><td>Varies by type</td></tr>
+            <tr><td><strong>Abandonment Rate</strong></td><td>% of callers who hang up before being answered</td><td>&lt;5%</td></tr>
+            <tr><td><strong>SLA Compliance</strong></td><td>% of tickets resolved within SLA response/resolution targets</td><td>&gt;95%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+
+    <div class="tab-panel" data-panel="lab" style="display:none">
+      <div class="lab-intro">
+        <h2><i class="fas fa-flask"></i> Lab: Redesigning TechNova's Service Desk</h2>
+        <p>TechNova's service desk handles 500 tickets per week. 60% are password resets. CSAT is 2.9/5. Average resolution time is 6 hours. You have been asked to redesign the service desk.</p>
+      </div>
+      <div class="lab-steps">
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">1</span><h3>Analyze the Current State</h3></div>
+          <p>Given: 500 tickets/week. 60% password resets (300 tickets). 20% software access requests. 15% hardware issues. 5% complex application problems. Current FCR: 45%. CSAT: 2.9/5.</p>
+          <p><strong>Your task:</strong> Identify the top two problems with TechNova's service desk. What are the root causes of the low CSAT and FCR?</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">2</span><h3>Design the Shift-Left Strategy</h3></div>
+          <p><strong>Your task:</strong> Design a shift-left approach for TechNova. For each of the top three ticket types (password resets, software access, hardware issues), recommend whether it should be: Tier 0 (self-service), Tier 1 (service desk), Tier 2 (technical), or Tier 3 (expert). Explain your reasoning.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">3</span><h3>Select the Right Channels</h3></div>
+          <p>TechNova has 800 employees across 3 offices (London, Delhi, Sydney). They operate 8am–8pm in each time zone. Some employees are remote.</p>
+          <p><strong>Your task:</strong> Recommend a service desk model (local, centralized, virtual, or follow-the-sun) and at least 3 support channels. Justify each recommendation.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">4</span><h3>Set KPI Targets</h3></div>
+          <p><strong>Your task:</strong> After the redesign, what KPI targets would you set for TechNova's service desk? Set targets for: FCR, CSAT, average resolution time, and SLA compliance. Justify each target as achievable within 6 months.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">5</span><h3>Service Desk Contribution to SVC</h3></div>
+          <p>The service desk doesn't just handle incidents. In ITIL 4, it contributes to multiple SVC activities.</p>
+          <p><strong>Your task:</strong> Name one way TechNova's service desk contributes to each of these SVC activities: Engage, Deliver &amp; Support, Improve, Plan.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="quiz" style="display:none">
+      <div id="quiz-container"></div>
+    </div>
+
+    <div class="session-nav-buttons">
+      <a href="/ITIL-Mastery/sessions/intermediate/08-change-control.html" class="session-nav-btn" id="prev-session"><span class="nav-label">← Previous</span><span class="nav-title">Change Control</span></a>
+      <a href="/ITIL-Mastery/sessions/intermediate/10-service-level-mgmt.html" class="session-nav-btn next" id="next-session"><span class="nav-label">Next →</span><span class="nav-title">Service Level Mgmt</span></a>
+    </div>
+  </main>
+  <aside id="toc-sidebar"><p style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:#57534e;margin-bottom:0.75rem;font-weight:600;">On This Page</p><nav id="toc"></nav></aside>
+</div>
+<div id="footer-placeholder"></div>
+<script src="/ITIL-Mastery/assets/js/progress.js"></script>
+<script src="/ITIL-Mastery/assets/js/quiz.js"></script>
+<script src="/ITIL-Mastery/assets/js/session.js"></script>
+<script src="/ITIL-Mastery/assets/js/main.js"></script>
+<script>
+window.SESSION_META = {
+  id: 'itil-09',
+  title: 'Service Desk',
+  section: 'intermediate',
+  sessionNum: 9,
+  totalSessions: 18,
+  prevPath: '/ITIL-Mastery/sessions/intermediate/08-change-control.html',
+  nextPath: '/ITIL-Mastery/sessions/intermediate/10-service-level-mgmt.html',
+  quizData: [
+    {
+      id: 'q1',
+      type: 'mcq',
+      question: 'In ITIL 4, the service desk is BEST described as:',
+      options: [
+        { text: 'A function within the IT organization responsible for answering phones', correct: false },
+        { text: 'A practice that captures demand and serves as a single point of contact for users', correct: true },
+        { text: 'A team of technical experts who resolve all incidents', correct: false },
+        { text: 'A process for managing service level agreements', correct: false }
+      ],
+      explanation: 'In ITIL 4, the service desk is a PRACTICE — it is the single point of contact for users and captures demand for incident resolution and service requests. This is broader than just a team or function.'
+    },
+    {
+      id: 'q2',
+      type: 'mcq',
+      question: 'A global organization wants to provide 24/7 IT support by handing work between teams in different time zones at the end of each regional business day. Which service desk type is this?',
+      options: [
+        { text: 'Virtual service desk', correct: false },
+        { text: 'Centralized service desk', correct: false },
+        { text: 'Follow-the-sun service desk', correct: true },
+        { text: 'Local service desk', correct: false }
+      ],
+      explanation: '"Follow-the-sun" describes a model where support work is handed off between geographically distributed teams across time zones, providing 24/7 coverage without requiring any team to work night shifts.'
+    },
+    {
+      id: 'q3',
+      type: 'mcq',
+      question: 'What does "shift-left" mean in the context of service desk management?',
+      options: [
+        { text: 'Moving the service desk to a different physical location', correct: false },
+        { text: 'Moving resolution capability to lower support tiers, closer to the user', correct: true },
+        { text: 'Escalating all incidents to senior engineers first', correct: false },
+        { text: 'Shifting the service desk to a 24/7 operational model', correct: false }
+      ],
+      explanation: 'Shift-left means moving resolution closer to the user — enabling Tier 0 self-service and Tier 1 first-contact resolution for more issues, reducing expensive escalations to higher tiers.'
+    },
+    {
+      id: 'q4',
+      type: 'mcq',
+      question: 'Which KPI measures the percentage of tickets resolved at the first interaction without escalation to a higher support tier?',
+      options: [
+        { text: 'CSAT (Customer Satisfaction)', correct: false },
+        { text: 'SLA Compliance', correct: false },
+        { text: 'FCR (First Contact Resolution)', correct: true },
+        { text: 'Average Handle Time', correct: false }
+      ],
+      explanation: 'FCR (First Contact Resolution) measures the percentage of incidents and requests resolved at first contact — without requiring escalation. It is a key indicator of service desk effectiveness.'
+    },
+    {
+      id: 'q5',
+      type: 'truefalse',
+      question: 'The service desk in ITIL 4 only contributes to the "Deliver and Support" activity of the Service Value Chain.',
+      correctAnswer: false,
+      explanation: 'False. The service desk contributes to MULTIPLE SVC activities — including Engage (understanding user needs), Deliver and Support (resolving incidents), Improve (feeding improvement ideas), and others. It is not limited to just one SVC activity.'
+    }
+  ]
+};
+</script>
+</body>
+</html>

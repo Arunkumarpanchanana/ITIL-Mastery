@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The ITIL Service Value System — ITIL 4 Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/main.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/session.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/quiz.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+<div class="session-page-wrapper">
+  <aside id="session-sidebar"></aside>
+  <main>
+    <header class="session-header">
+      <div class="session-breadcrumb"><a href="/ITIL-Mastery/">Home</a><span class="sep">›</span><a href="/ITIL-Mastery/sections/beginner.html">Beginner</a><span class="sep">›</span><span>Session 05</span></div>
+      <h1 class="session-title">The ITIL Service Value System (SVS)</h1>
+      <p class="session-tagline">Understand how the SVS ties everything together — converting demand and opportunities into value through guiding principles, governance, the service value chain, practices, and continual improvement.</p>
+      <div class="session-meta">
+        <span><i class="fas fa-clock"></i> 35 min</span>
+        <span><span class="badge badge-beginner"><i class="fas fa-seedling"></i> Beginner</span></span>
+        <span><i class="fas fa-flask"></i> Scenario Lab</span>
+        <span><i class="fas fa-check-circle"></i> 5 Quiz Questions</span>
+      </div>
+    </header>
+    <div class="tab-nav">
+      <button class="tab-btn active" data-tab="learn"><i class="fas fa-book-open"></i> Learn</button>
+      <button class="tab-btn" data-tab="lab"><i class="fas fa-flask"></i> Lab</button>
+      <button class="tab-btn" data-tab="quiz"><i class="fas fa-check-circle"></i> Quiz</button>
+    </div>
+
+    <div class="tab-panel learn-content" data-panel="learn">
+
+      <h2>The SVS: The Big Picture</h2>
+      <p>The <strong>Service Value System (SVS)</strong> is ITIL 4's overarching model that shows how all components and activities of an organization work together to enable value creation. It describes how an organization converts <strong>demand and opportunities</strong> (inputs) into <strong>value</strong> (outputs) for stakeholders.</p>
+      <p>Think of the SVS as the engine of an organization. Fuel in (demand/opportunity) → engine working (SVS components) → output (value for customers and stakeholders).</p>
+
+      <h2>The 5 SVS Components</h2>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h4>Guiding Principles</h4>
+            <p>The seven guiding principles (covered in Session 4) provide universal recommendations that influence all SVS activities. They underpin everything — you apply them to every decision within the SVS.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h4>Governance</h4>
+            <p>The means by which an organization is directed and controlled. The governing body (e.g., Board of Directors, IT steering committee) is responsible for evaluating, directing, and monitoring the organization. Governance ensures accountability — someone is always answerable for outcomes.</p>
+            <p><em>Key activities: Evaluate (assess what is needed), Direct (set direction), Monitor (check performance)</em></p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h4>Service Value Chain (SVC)</h4>
+            <p>The core of the SVS — the set of interconnected activities that an organization performs to deliver value. Six activities: Plan, Improve, Engage, Design &amp; Transition, Obtain/Build, Deliver &amp; Support.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h4>Practices</h4>
+            <p>ITIL 4 defines 34 practices — sets of organizational resources designed for performing work or accomplishing an objective. Practices replace what ITIL v3 called "processes." They are more holistic — including people, technology, and information, not just procedures.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">5</div>
+          <div class="step-content">
+            <h4>Continual Improvement</h4>
+            <p>A recurring organizational activity performed at all levels to ensure services and the SVS itself are aligned with changing needs. This is both a guiding principle (applied universally) and a specific practice within the SVS. Covered fully in Session 6.</p>
+          </div>
+        </div>
+      </div>
+
+      <h2>The Service Value Chain (SVC) in Detail</h2>
+      <p>The SVC is the heart of the SVS. It has <strong>six interconnected activities</strong> — not a linear sequence, but a flexible web where activities can combine in different ways to create value streams:</p>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>SVC Activity</th><th>Purpose</th><th>Example Output</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Plan</strong></td><td>Ensure shared understanding of vision, current status, and direction</td><td>Service roadmap, improvement plans</td></tr>
+            <tr><td><strong>Improve</strong></td><td>Ensure continual improvement of products, services, and practices</td><td>Improvement register, post-incident reviews</td></tr>
+            <tr><td><strong>Engage</strong></td><td>Provide understanding of stakeholder needs and transparency</td><td>Customer requirements, service feedback</td></tr>
+            <tr><td><strong>Design &amp; Transition</strong></td><td>Ensure products/services meet stakeholder expectations for quality, costs, time</td><td>Designs, test results, deployable components</td></tr>
+            <tr><td><strong>Obtain/Build</strong></td><td>Ensure service components are available as needed</td><td>Service components, procured services/products</td></tr>
+            <tr><td><strong>Deliver &amp; Support</strong></td><td>Ensure services are delivered and supported according to agreed specs</td><td>Resolved incidents, fulfilled requests, service delivery</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout-info">
+        <i class="fas fa-lightbulb"></i>
+        <div><strong>Value streams:</strong> A <strong>value stream</strong> is a specific combination of SVC activities optimized for a particular scenario. For example, "new service deployment" is a value stream that uses Plan → Design &amp; Transition → Obtain/Build → Deliver &amp; Support activities. "Incident resolution" is another value stream using Engage → Deliver &amp; Support → Improve.</div>
+      </div>
+
+      <h2>Inputs and Outputs of the SVS</h2>
+      <div class="compare-grid">
+        <div class="compare-card">
+          <h4><i class="fas fa-arrow-right"></i> Inputs</h4>
+          <ul>
+            <li><strong>Opportunity:</strong> Options or possibilities to add value or improve</li>
+            <li><strong>Demand:</strong> Need or desire for products and services from consumers</li>
+          </ul>
+        </div>
+        <div class="compare-card highlight-card">
+          <h4><i class="fas fa-arrow-right"></i> Output</h4>
+          <ul>
+            <li><strong>Value:</strong> The perceived benefits, usefulness, and importance of something to stakeholders</li>
+            <li>Can be financial, experiential, social, or strategic</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout callout-success">
+        <i class="fas fa-star"></i>
+        <div><strong>The SVS is NOT a process:</strong> It's a system. All five components (guiding principles, governance, SVC, practices, continual improvement) work together simultaneously. An organization running an incident management practice is simultaneously applying guiding principles, operating under governance, executing value chain activities, and continually improving.</div>
+      </div>
+
+    </div>
+
+    <div class="tab-panel" data-panel="lab" style="display:none">
+      <div class="lab-intro">
+        <h2><i class="fas fa-flask"></i> Lab: Mapping the SVS at TechNova</h2>
+        <p>TechNova is responding to a new business demand: "We need a mobile app for employees to log IT support requests." Map this demand through the SVS to understand how value will be created.</p>
+      </div>
+      <div class="lab-steps">
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">1</span><h3>Identify the Demand and Opportunity</h3></div>
+          <p>The IT director receives this request: "70% of our employees work remotely. They need a way to log support tickets from their phones."</p>
+          <p><strong>Your task:</strong> Write one "demand" statement and one "opportunity" statement in ITIL 4 terms for this scenario. (Demand = stated need. Opportunity = potential to add additional value.)</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">2</span><h3>Apply Governance</h3></div>
+          <p>TechNova's IT Steering Committee needs to evaluate, direct, and monitor this initiative.</p>
+          <p><strong>Your task:</strong> For each governance activity (Evaluate, Direct, Monitor), write one specific question the steering committee should ask about the mobile app project.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">3</span><h3>Map the Value Stream</h3></div>
+          <p><strong>Your task:</strong> Map the "new service deployment" value stream for the mobile app. For each SVC activity below, write one specific thing TechNova's team would do:</p>
+          <ul style="margin:0.5rem 0 0 1.5rem;line-height:2.2;">
+            <li>Plan: ___</li>
+            <li>Engage: ___</li>
+            <li>Design &amp; Transition: ___</li>
+            <li>Obtain/Build: ___</li>
+            <li>Deliver &amp; Support: ___</li>
+          </ul>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">4</span><h3>Identify Relevant Practices</h3></div>
+          <p><strong>Your task:</strong> Which ITIL 4 practices would be involved in building and running this mobile app? Suggest at least 4 practices from your ITIL knowledge so far (e.g., change control, service desk, incident management, etc.).</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">5</span><h3>Define the Value Output</h3></div>
+          <p><strong>Your task:</strong> What is the VALUE that TechNova creates by launching this mobile app? Write both a direct outcome (for employees) and a business outcome (for TechNova as a whole). Apply the utility/warranty lens: does the app have both?</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="quiz" style="display:none">
+      <div id="quiz-container"></div>
+    </div>
+
+    <div class="session-nav-buttons">
+      <a href="/ITIL-Mastery/sessions/beginner/04-guiding-principles.html" class="session-nav-btn" id="prev-session"><span class="nav-label">← Previous</span><span class="nav-title">Guiding Principles</span></a>
+      <a href="/ITIL-Mastery/sessions/beginner/06-continual-improvement.html" class="session-nav-btn next" id="next-session"><span class="nav-label">Next →</span><span class="nav-title">Continual Improvement</span></a>
+    </div>
+  </main>
+  <aside id="toc-sidebar"><p style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:#57534e;margin-bottom:0.75rem;font-weight:600;">On This Page</p><nav id="toc"></nav></aside>
+</div>
+<div id="footer-placeholder"></div>
+<script src="/ITIL-Mastery/assets/js/progress.js"></script>
+<script src="/ITIL-Mastery/assets/js/quiz.js"></script>
+<script src="/ITIL-Mastery/assets/js/session.js"></script>
+<script src="/ITIL-Mastery/assets/js/main.js"></script>
+<script>
+window.SESSION_META = {
+  id: 'itil-05',
+  title: 'The ITIL Service Value System (SVS)',
+  section: 'beginner',
+  sessionNum: 5,
+  totalSessions: 18,
+  prevPath: '/ITIL-Mastery/sessions/beginner/04-guiding-principles.html',
+  nextPath: '/ITIL-Mastery/sessions/beginner/06-continual-improvement.html',
+  quizData: [
+    {
+      id: 'q1',
+      type: 'mcq',
+      question: 'What are the INPUTS to the ITIL 4 Service Value System?',
+      options: [
+        { text: 'Products and services', correct: false },
+        { text: 'Demand and Opportunity', correct: true },
+        { text: 'Practices and processes', correct: false },
+        { text: 'Governance and continual improvement', correct: false }
+      ],
+      explanation: 'The SVS converts two inputs — Demand (needs from consumers) and Opportunity (options to add value) — into the output of Value for stakeholders.'
+    },
+    {
+      id: 'q2',
+      type: 'mcq',
+      question: 'Which SVC activity is responsible for ensuring that products and services meet stakeholder expectations for quality, costs, and time to market?',
+      options: [
+        { text: 'Deliver and Support', correct: false },
+        { text: 'Obtain/Build', correct: false },
+        { text: 'Design and Transition', correct: true },
+        { text: 'Engage', correct: false }
+      ],
+      explanation: '"Design and Transition" ensures that products and services continually meet stakeholder expectations for quality, costs, and time to market before being deployed.'
+    },
+    {
+      id: 'q3',
+      type: 'mcq',
+      question: 'How many components make up the ITIL 4 Service Value System?',
+      options: [
+        { text: '3', correct: false },
+        { text: '4', correct: false },
+        { text: '5', correct: true },
+        { text: '6', correct: false }
+      ],
+      explanation: 'The SVS has 5 components: Guiding Principles, Governance, Service Value Chain, Practices, and Continual Improvement. (Note: The SVC itself has 6 activities, but the SVS has 5 components.)'
+    },
+    {
+      id: 'q4',
+      type: 'mcq',
+      question: 'In the context of the SVS, what is a "value stream"?',
+      options: [
+        { text: 'A financial report showing IT service costs', correct: false },
+        { text: 'A specific combination of SVC activities for a particular scenario', correct: true },
+        { text: 'The flow of money from customer to service provider', correct: false },
+        { text: 'A list of all 34 ITIL 4 practices', correct: false }
+      ],
+      explanation: 'A value stream is a specific combination of SVC activities optimized for a particular scenario or use case — such as "incident to resolution" or "new service deployment."'
+    },
+    {
+      id: 'q5',
+      type: 'mcq',
+      question: 'The governance activity "Monitor" in the SVS refers to:',
+      options: [
+        { text: 'Monitoring server uptime and availability', correct: false },
+        { text: 'Checking whether the organization is following the governing body\'s direction', correct: true },
+        { text: 'The monitoring practice within ITIL 4', correct: false },
+        { text: 'Monitoring customer satisfaction scores', correct: false }
+      ],
+      explanation: 'In SVS governance, "Monitor" means the governing body checks that policies and strategy are actually being followed — ensuring accountability at the organizational level.'
+    }
+  ]
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Incident &amp; Problem Management — ITIL 4 Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/main.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/session.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/quiz.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+<div class="session-page-wrapper">
+  <aside id="session-sidebar"></aside>
+  <main>
+    <header class="session-header">
+      <div class="session-breadcrumb"><a href="/ITIL-Mastery/">Home</a><span class="sep">›</span><a href="/ITIL-Mastery/sections/intermediate.html">Intermediate</a><span class="sep">›</span><span>Session 07</span></div>
+      <h1 class="session-title">Incident &amp; Problem Management</h1>
+      <p class="session-tagline">Learn how ITIL 4 distinguishes between incidents (restore service) and problems (find root cause), and master the lifecycle for each.</p>
+      <div class="session-meta">
+        <span><i class="fas fa-clock"></i> 35 min</span>
+        <span><span class="badge badge-intermediate"><i class="fas fa-cog"></i> Intermediate</span></span>
+        <span><i class="fas fa-flask"></i> Scenario Lab</span>
+        <span><i class="fas fa-check-circle"></i> 5 Quiz Questions</span>
+      </div>
+    </header>
+    <div class="tab-nav">
+      <button class="tab-btn active" data-tab="learn"><i class="fas fa-book-open"></i> Learn</button>
+      <button class="tab-btn" data-tab="lab"><i class="fas fa-flask"></i> Lab</button>
+      <button class="tab-btn" data-tab="quiz"><i class="fas fa-check-circle"></i> Quiz</button>
+    </div>
+
+    <div class="tab-panel learn-content" data-panel="learn">
+
+      <h2>Incident Management</h2>
+      <p>An <strong>incident</strong> is an <em>unplanned interruption to a service or reduction in the quality of a service</em>. Incidents range from a single user's laptop not connecting to WiFi, to a full production outage affecting thousands of customers.</p>
+      <p>The <strong>purpose</strong> of incident management is to minimize the negative impact of incidents by restoring normal service operation as quickly as possible. The focus is on SPEED — not on finding the root cause (that's problem management's job).</p>
+
+      <div class="callout callout-warning">
+        <i class="fas fa-triangle-exclamation"></i>
+        <div><strong>Critical exam distinction:</strong> Incident management restores service. Problem management finds causes. These are TWO SEPARATE practices with different goals. An incident can be resolved with a workaround even if the underlying cause is unknown.</div>
+      </div>
+
+      <h2>Incident Prioritization: Impact × Urgency</h2>
+      <p>Not all incidents are equal. ITIL 4 uses <strong>Impact</strong> and <strong>Urgency</strong> to determine priority:</p>
+      <div class="compare-grid">
+        <div class="compare-card">
+          <h4><i class="fas fa-expand-arrows-alt"></i> Impact</h4>
+          <p>The effect of the incident on the business. How many users/services are affected? What processes are disrupted?</p>
+        </div>
+        <div class="compare-card">
+          <h4><i class="fas fa-bolt"></i> Urgency</h4>
+          <p>How quickly does the incident need to be resolved? Can the business wait, or does it need immediate action?</p>
+        </div>
+      </div>
+      <p style="margin-top:1rem;"><strong>Priority = Impact × Urgency.</strong> A high-impact, high-urgency incident = P1 (Critical). P1 and P2 incidents are treated as "major incidents" with special procedures.</p>
+
+      <h2>Major Incidents: Swarming Approach</h2>
+      <p>For P1/P2 major incidents, ITIL 4 advocates a <strong>swarming approach</strong>:</p>
+      <ul style="margin:0.75rem 0 0.75rem 1.5rem;line-height:2;">
+        <li>All relevant experts join immediately (war room / bridge call)</li>
+        <li>No waiting for linear escalation chains</li>
+        <li>A Major Incident Manager coordinates the response</li>
+        <li>Communication is continuous — stakeholders are updated every 15-30 minutes</li>
+        <li>Post-incident review is mandatory after resolution</li>
+      </ul>
+
+      <h2>Incident Lifecycle</h2>
+      <div class="steps">
+        <div class="step"><div class="step-number">1</div><div class="step-content"><h4>Log</h4><p>Record all details: user, time, description, affected service. Every incident must be logged.</p></div></div>
+        <div class="step"><div class="step-number">2</div><div class="step-content"><h4>Categorize</h4><p>Assign to the correct category (e.g., network, application, hardware). Determines routing.</p></div></div>
+        <div class="step"><div class="step-number">3</div><div class="step-content"><h4>Prioritize</h4><p>Assign priority (P1–P4) based on impact and urgency.</p></div></div>
+        <div class="step"><div class="step-number">4</div><div class="step-content"><h4>Diagnose</h4><p>Investigate the cause. Check knowledge base for known errors or workarounds.</p></div></div>
+        <div class="step"><div class="step-number">5</div><div class="step-content"><h4>Escalate</h4><p>Functional escalation (to technical experts) or hierarchical escalation (to management) if needed.</p></div></div>
+        <div class="step"><div class="step-number">6</div><div class="step-content"><h4>Resolve</h4><p>Apply fix or workaround. Confirm service is restored with the user.</p></div></div>
+        <div class="step"><div class="step-number">7</div><div class="step-content"><h4>Close</h4><p>User confirms resolution. Document the fix. Log lessons learned.</p></div></div>
+      </div>
+
+      <h2>Problem Management</h2>
+      <p>A <strong>problem</strong> is a cause, or potential cause, of one or more incidents. Problem management's purpose is to reduce the likelihood and impact of incidents by identifying root causes and managing known errors.</p>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Term</th><th>Definition</th><th>Example</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Problem</strong></td><td>Cause (or potential cause) of one or more incidents — root cause not yet identified</td><td>"Why does the payment system crash every Friday evening?"</td></tr>
+            <tr><td><strong>Known Error</strong></td><td>A problem with a documented root cause and (possibly) a workaround — not yet permanently fixed</td><td>"Payment system crashes due to memory leak in v2.3 — workaround: restart service manually"</td></tr>
+            <tr><td><strong>Workaround</strong></td><td>A solution that reduces or eliminates the impact of an incident or problem — NOT a permanent fix</td><td>"Restart the service manually when it crashes"</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Problem Control and Error Control</h2>
+      <div class="compare-grid">
+        <div class="compare-card">
+          <h4><i class="fas fa-search"></i> Problem Control</h4>
+          <p>Activities that analyze problems and develop workarounds/solutions. Includes root cause analysis (RCA) techniques like 5 Whys, fishbone diagrams, and fault tree analysis.</p>
+        </div>
+        <div class="compare-card">
+          <h4><i class="fas fa-tools"></i> Error Control</h4>
+          <p>Activities that manage known errors through to permanent resolution. Includes assessing when to implement permanent fixes (risk vs cost), and raising change requests to resolve known errors.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="tab-panel" data-panel="lab" style="display:none">
+      <div class="lab-intro">
+        <h2><i class="fas fa-flask"></i> Lab: Incident &amp; Problem Triage at TechNova</h2>
+        <p>TechNova's service desk receives five different reports. Your job is to classify, prioritize, and apply the correct ITIL 4 practice to each.</p>
+      </div>
+      <div class="lab-steps">
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">1</span><h3>Classify: Incident or Problem?</h3></div>
+          <p>Classify each of the following as an Incident, a Problem, or a Known Error:</p>
+          <ul style="margin:0.5rem 0 0 1.5rem;line-height:2.5;">
+            <li>A: "The CRM system is down for all 300 sales staff right now" → ___</li>
+            <li>B: "We've noticed the database crashes every time a batch job runs — root cause unknown" → ___</li>
+            <li>C: "The VPN disconnects after 30 min; workaround is to reconnect — root cause: session timeout bug in v4.1" → ___</li>
+            <li>D: "One user cannot print from their laptop" → ___</li>
+            <li>E: "Investigating why 15 password reset incidents happened in the past week" → ___</li>
+          </ul>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">2</span><h3>Prioritize the Incidents</h3></div>
+          <p>Using impact × urgency, assign a priority (P1–P4) to each incident:</p>
+          <ul style="margin:0.5rem 0 0 1.5rem;line-height:2.5;">
+            <li>A: CRM down for 300 sales staff during peak hours → Priority: ___</li>
+            <li>B: One user can't print (non-urgent, work continues via email) → Priority: ___</li>
+            <li>C: Finance system unavailable but month-end is 2 weeks away → Priority: ___</li>
+          </ul>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">3</span><h3>Run a Major Incident Response</h3></div>
+          <p>The CRM outage (from Step 1A) is a P1. Write a 5-step response plan for the first 60 minutes using the swarming approach. Include: who you call, what communication you send, how often you update stakeholders.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">4</span><h3>Root Cause Analysis</h3></div>
+          <p>After the CRM incident, problem management kicks in. The CRM system has crashed 5 times in 3 months, always on Monday mornings. Use the "5 Whys" technique to hypothesize a root cause.</p>
+          <p>Start with: "Why did the CRM crash?" Answer, then ask "Why?" four more times.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">5</span><h3>Workaround vs Permanent Fix</h3></div>
+          <p>The root cause is identified as: the database connection pool is exhausted by batch jobs that run on Sunday night, leaving no connections for Monday morning users.</p>
+          <p><strong>Your task:</strong> Write one workaround (immediate, temporary relief) and one permanent fix (long-term resolution). What ITIL 4 practice would you use to implement the permanent fix?</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="quiz" style="display:none">
+      <div id="quiz-container"></div>
+    </div>
+
+    <div class="session-nav-buttons">
+      <a href="/ITIL-Mastery/sessions/beginner/06-continual-improvement.html" class="session-nav-btn" id="prev-session"><span class="nav-label">← Previous</span><span class="nav-title">Continual Improvement</span></a>
+      <a href="/ITIL-Mastery/sessions/intermediate/08-change-control.html" class="session-nav-btn next" id="next-session"><span class="nav-label">Next →</span><span class="nav-title">Change Control</span></a>
+    </div>
+  </main>
+  <aside id="toc-sidebar"><p style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:#57534e;margin-bottom:0.75rem;font-weight:600;">On This Page</p><nav id="toc"></nav></aside>
+</div>
+<div id="footer-placeholder"></div>
+<script src="/ITIL-Mastery/assets/js/progress.js"></script>
+<script src="/ITIL-Mastery/assets/js/quiz.js"></script>
+<script src="/ITIL-Mastery/assets/js/session.js"></script>
+<script src="/ITIL-Mastery/assets/js/main.js"></script>
+<script>
+window.SESSION_META = {
+  id: 'itil-07',
+  title: 'Incident & Problem Management',
+  section: 'intermediate',
+  sessionNum: 7,
+  totalSessions: 18,
+  prevPath: '/ITIL-Mastery/sessions/beginner/06-continual-improvement.html',
+  nextPath: '/ITIL-Mastery/sessions/intermediate/08-change-control.html',
+  quizData: [
+    {
+      id: 'q1',
+      type: 'mcq',
+      question: 'What is the PRIMARY purpose of incident management in ITIL 4?',
+      options: [
+        { text: 'To identify root causes of recurring failures', correct: false },
+        { text: 'To minimize negative impact and restore normal service as quickly as possible', correct: true },
+        { text: 'To implement permanent fixes for service failures', correct: false },
+        { text: 'To document all known errors in a register', correct: false }
+      ],
+      explanation: 'Incident management\'s primary purpose is to minimize negative impact and restore normal service operation as quickly as possible. Root cause analysis is the job of problem management.'
+    },
+    {
+      id: 'q2',
+      type: 'mcq',
+      question: 'What is a "known error" in ITIL 4?',
+      options: [
+        { text: 'An incident that has been resolved but might recur', correct: false },
+        { text: 'A problem with a documented root cause and an available workaround', correct: true },
+        { text: 'Any error found during software testing', correct: false },
+        { text: 'An incident that is currently unresolved', correct: false }
+      ],
+      explanation: 'A known error is a problem that has been analyzed and has a documented root cause, and may have a workaround — but has NOT yet been permanently resolved.'
+    },
+    {
+      id: 'q3',
+      type: 'mcq',
+      question: 'Incident priority is determined by combining which two factors?',
+      options: [
+        { text: 'Severity and frequency', correct: false },
+        { text: 'Impact and urgency', correct: true },
+        { text: 'Cost and duration', correct: false },
+        { text: 'Scope and complexity', correct: false }
+      ],
+      explanation: 'ITIL 4 determines incident priority using Impact (effect on business) × Urgency (how quickly it must be resolved). High impact + high urgency = highest priority (P1).'
+    },
+    {
+      id: 'q4',
+      type: 'mcq',
+      question: 'Problem management\'s "error control" activity is responsible for:',
+      options: [
+        { text: 'Logging and categorizing incidents as they occur', correct: false },
+        { text: 'Managing known errors through to permanent resolution, including raising change requests', correct: true },
+        { text: 'Identifying root causes through techniques like 5 Whys', correct: false },
+        { text: 'Monitoring service performance against SLA targets', correct: false }
+      ],
+      explanation: 'Error control manages known errors — assessing the risk and cost of fixes, managing them through their lifecycle, and raising change requests for permanent resolution. Root cause analysis is done in "problem control."'
+    },
+    {
+      id: 'q5',
+      type: 'truefalse',
+      question: 'An incident can be closed using a workaround even if the underlying root cause has not been identified.',
+      correctAnswer: true,
+      explanation: 'True. Incident management focuses on restoring service quickly. If a workaround restores normal service, the incident can be closed. A separate problem record is raised to find the root cause — these are two different practices.'
+    }
+  ]
+};
+</script>
+</body>
+</html>

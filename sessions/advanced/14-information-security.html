@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Information Security &amp; Risk Management — ITIL 4 Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/main.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/session.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/quiz.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+<div class="session-page-wrapper">
+  <aside id="session-sidebar"></aside>
+  <main>
+    <header class="session-header">
+      <div class="session-breadcrumb"><a href="/ITIL-Mastery/">Home</a><span class="sep">›</span><a href="/ITIL-Mastery/sections/advanced.html">Advanced</a><span class="sep">›</span><span>Session 14</span></div>
+      <h1 class="session-title">Information Security &amp; Risk Management</h1>
+      <p class="session-tagline">Master the CIA triad, security control types, risk management treatment options, and how information security integrates across all four ITIL 4 dimensions.</p>
+      <div class="session-meta">
+        <span><i class="fas fa-clock"></i> 35 min</span>
+        <span><span class="badge badge-advanced"><i class="fas fa-trophy"></i> Advanced</span></span>
+        <span><i class="fas fa-flask"></i> Scenario Lab</span>
+        <span><i class="fas fa-check-circle"></i> 5 Quiz Questions</span>
+      </div>
+    </header>
+    <div class="tab-nav">
+      <button class="tab-btn active" data-tab="learn"><i class="fas fa-book-open"></i> Learn</button>
+      <button class="tab-btn" data-tab="lab"><i class="fas fa-flask"></i> Lab</button>
+      <button class="tab-btn" data-tab="quiz"><i class="fas fa-check-circle"></i> Quiz</button>
+    </div>
+
+    <div class="tab-panel learn-content" data-panel="learn">
+
+      <h2>Information Security Management Purpose</h2>
+      <p>The purpose of <strong>information security management</strong> is to protect the information needed by the organization to conduct its business. This includes protecting from unauthorized access, misuse, damage, or loss. In ITIL 4, security is embedded across all four dimensions and all SVS activities — not just an IT concern.</p>
+
+      <h2>The CIA Triad</h2>
+      <p>Information security is built on three core properties — the CIA triad:</p>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">C</div>
+          <div class="step-content">
+            <h4>Confidentiality</h4>
+            <p>Information is only accessible to those authorized to access it. Prevents unauthorized disclosure.</p>
+            <p><em>Example: Only HR staff can view employee salary data. Encryption protects data in transit.</em></p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">I</div>
+          <div class="step-content">
+            <h4>Integrity</h4>
+            <p>Information is complete, accurate, and protected from unauthorized modification.</p>
+            <p><em>Example: Financial records cannot be altered without authorization. Checksums verify data hasn't been tampered with.</em></p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">A</div>
+          <div class="step-content">
+            <h4>Availability</h4>
+            <p>Information and systems are accessible to authorized users when needed.</p>
+            <p><em>Example: The payroll system must be available on payroll day. DDoS protection ensures availability under attack.</em></p>
+          </div>
+        </div>
+      </div>
+
+      <h2>Security Control Types</h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Control Type</th><th>Purpose</th><th>Examples</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Preventive</strong></td><td>Stop security incidents from occurring</td><td>Firewalls, access controls, encryption, MFA</td></tr>
+            <tr><td><strong>Detective</strong></td><td>Identify security incidents when they occur</td><td>SIEM, intrusion detection systems, audit logs, monitoring</td></tr>
+            <tr><td><strong>Corrective</strong></td><td>Minimize damage and restore service after a security incident</td><td>Incident response plan, backups, patch management</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout-info">
+        <i class="fas fa-lightbulb"></i>
+        <div><strong>All three types are needed:</strong> Defense in depth means layering all three types. Preventive controls reduce incidents. Detective controls catch what prevention misses. Corrective controls minimize damage when both fail.</div>
+      </div>
+
+      <h2>Authentication, Authorization, and Auditing (AAA)</h2>
+      <ul style="margin:0.75rem 0 0.75rem 1.5rem;line-height:2;">
+        <li><strong>Authentication</strong>: Verifying who someone is (identity). "Prove you are who you say you are." Methods: passwords, MFA, biometrics, certificates.</li>
+        <li><strong>Authorization</strong>: Determining what an authenticated user can access. "What are you allowed to do?" Methods: role-based access control (RBAC), policies.</li>
+        <li><strong>Auditing (Accountability)</strong>: Recording what users do with their access. "What did you do?" Methods: access logs, change logs, audit trails.</li>
+      </ul>
+
+      <h2>Risk Management</h2>
+      <p>The <strong>risk management practice</strong> identifies, assesses, and treats risks. A <strong>risk</strong> is a possible event that could cause harm or loss, or affect the ability to achieve objectives.</p>
+
+      <h3>Risk Treatment Options (ITIL 4)</h3>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Option</th><th>Description</th><th>When to Use</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Avoid</strong></td><td>Stop doing the activity that creates the risk</td><td>Risk is too high, activity not worth pursuing</td></tr>
+            <tr><td><strong>Reduce (Mitigate)</strong></td><td>Implement controls to lower likelihood or impact</td><td>Risk can be reduced to acceptable level at reasonable cost</td></tr>
+            <tr><td><strong>Transfer (Share)</strong></td><td>Pass risk to a third party (e.g., insurance, outsourcing)</td><td>Third party better placed to manage risk</td></tr>
+            <tr><td><strong>Accept</strong></td><td>Acknowledge risk and proceed — monitor it</td><td>Risk is low, cost of treatment exceeds benefit</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>The Risk Register</h2>
+      <p>A <strong>risk register</strong> is a documented record of identified risks and their assessment. For each risk it includes: risk description, likelihood, impact, risk owner, treatment option, and mitigation actions. It is reviewed regularly and updated as risks change.</p>
+
+      <div class="callout callout-success">
+        <i class="fas fa-star"></i>
+        <div><strong>Security in all four dimensions:</strong> Security isn't just about technology (Dimension 2). It also involves: training people on security awareness (Dimension 1), ensuring supplier contracts include security requirements (Dimension 3), and embedding security into processes (Dimension 4). ITIL 4 requires a holistic approach to security.</div>
+      </div>
+
+    </div>
+
+    <div class="tab-panel" data-panel="lab" style="display:none">
+      <div class="lab-intro">
+        <h2><i class="fas fa-flask"></i> Lab: Security Assessment at TechNova</h2>
+        <p>TechNova has been the target of a phishing attack. Several employees clicked a malicious link and their credentials were stolen. The attacker accessed the CRM and exported customer data. Help TechNova respond and improve their security posture.</p>
+      </div>
+      <div class="lab-steps">
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">1</span><h3>CIA Triad Analysis</h3></div>
+          <p>The attacker accessed and exported customer contact data (names, emails, phone numbers) from the CRM. They did NOT modify any data. The CRM remained available throughout.</p>
+          <p><strong>Your task:</strong> Which CIA property was violated? Which were NOT violated? Explain each.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">2</span><h3>Control Gap Analysis</h3></div>
+          <p>Root cause analysis shows: employees used weak passwords (no MFA), the intrusion went undetected for 72 hours (no SIEM), and the incident response was slow because there was no formal plan.</p>
+          <p><strong>Your task:</strong> For each gap, classify the missing control type (Preventive, Detective, or Corrective) and suggest a specific control to close the gap.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">3</span><h3>Risk Register Entry</h3></div>
+          <p><strong>Your task:</strong> Create a risk register entry for the "phishing attack" risk. Include: risk description, likelihood (High/Medium/Low), impact (High/Medium/Low), risk owner, treatment option, and two specific mitigation actions.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">4</span><h3>Supplier Security Requirements</h3></div>
+          <p>TechNova's CRM is hosted by a third-party SaaS provider. The breach partly occurred because the provider had weak API security controls.</p>
+          <p><strong>Your task:</strong> What security requirements should TechNova include in their contract (underpinning contract) with the CRM provider? List 4 specific requirements.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">5</span><h3>Security Across Four Dimensions</h3></div>
+          <p><strong>Your task:</strong> For each of the four ITIL 4 dimensions, identify one security improvement TechNova should make following this incident. No repeats from previous steps.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="quiz" style="display:none">
+      <div id="quiz-container"></div>
+    </div>
+
+    <div class="session-nav-buttons">
+      <a href="/ITIL-Mastery/sessions/advanced/13-service-design-continuity.html" class="session-nav-btn" id="prev-session"><span class="nav-label">← Previous</span><span class="nav-title">Service Design &amp; Continuity</span></a>
+      <a href="/ITIL-Mastery/sessions/advanced/15-relationship-supplier-mgmt.html" class="session-nav-btn next" id="next-session"><span class="nav-label">Next →</span><span class="nav-title">Relationship &amp; Supplier Mgmt</span></a>
+    </div>
+  </main>
+  <aside id="toc-sidebar"><p style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:#57534e;margin-bottom:0.75rem;font-weight:600;">On This Page</p><nav id="toc"></nav></aside>
+</div>
+<div id="footer-placeholder"></div>
+<script src="/ITIL-Mastery/assets/js/progress.js"></script>
+<script src="/ITIL-Mastery/assets/js/quiz.js"></script>
+<script src="/ITIL-Mastery/assets/js/session.js"></script>
+<script src="/ITIL-Mastery/assets/js/main.js"></script>
+<script>
+window.SESSION_META = {
+  id: 'itil-14',
+  title: 'Information Security & Risk Management',
+  section: 'advanced',
+  sessionNum: 14,
+  totalSessions: 18,
+  prevPath: '/ITIL-Mastery/sessions/advanced/13-service-design-continuity.html',
+  nextPath: '/ITIL-Mastery/sessions/advanced/15-relationship-supplier-mgmt.html',
+  quizData: [
+    {
+      id: 'q1',
+      type: 'mcq',
+      question: 'Which CIA property is violated when an attacker accesses confidential patient records they are not authorized to view?',
+      options: [
+        { text: 'Integrity', correct: false },
+        { text: 'Availability', correct: false },
+        { text: 'Confidentiality', correct: true },
+        { text: 'Accountability', correct: false }
+      ],
+      explanation: 'Confidentiality is violated when unauthorized parties gain access to information. The attacker viewed records they should not have — this is a confidentiality breach.'
+    },
+    {
+      id: 'q2',
+      type: 'mcq',
+      question: 'A SIEM (Security Information and Event Management) system that alerts the security team when multiple failed login attempts are detected is an example of which type of control?',
+      options: [
+        { text: 'Preventive control', correct: false },
+        { text: 'Detective control', correct: true },
+        { text: 'Corrective control', correct: false },
+        { text: 'Compensating control', correct: false }
+      ],
+      explanation: 'Detective controls identify security incidents when they occur. A SIEM that detects and alerts on suspicious activity (multiple failed logins) is a detective control.'
+    },
+    {
+      id: 'q3',
+      type: 'mcq',
+      question: 'TechNova decides to buy cyber insurance to cover the financial losses from potential data breaches. Which risk treatment option is this?',
+      options: [
+        { text: 'Avoid', correct: false },
+        { text: 'Reduce', correct: false },
+        { text: 'Transfer', correct: true },
+        { text: 'Accept', correct: false }
+      ],
+      explanation: 'Transferring (or sharing) risk means passing it to a third party — such as an insurance company or an outsourcing partner. The risk still exists, but the financial impact is shifted.'
+    },
+    {
+      id: 'q4',
+      type: 'mcq',
+      question: 'Which ITIL 4 concept requires verifying WHO a user is before granting them access to a system?',
+      options: [
+        { text: 'Authorization', correct: false },
+        { text: 'Authentication', correct: true },
+        { text: 'Auditing', correct: false },
+        { text: 'Accountability', correct: false }
+      ],
+      explanation: 'Authentication verifies identity — proving who you are. Authorization determines what you are allowed to do once your identity is verified. Auditing records what you did.'
+    },
+    {
+      id: 'q5',
+      type: 'truefalse',
+      question: 'Information security management in ITIL 4 is primarily the responsibility of the IT department and the CISO — other business functions do not need to be involved.',
+      correctAnswer: false,
+      explanation: 'False. ITIL 4 takes a holistic view — information security spans all four dimensions and involves the whole organization. HR (awareness training), procurement (supplier contracts), business (data classification) all play roles.'
+    }
+  ]
+};
+</script>
+</body>
+</html>

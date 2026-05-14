@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Change Control — ITIL 4 Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/main.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/session.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/quiz.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+<div class="session-page-wrapper">
+  <aside id="session-sidebar"></aside>
+  <main>
+    <header class="session-header">
+      <div class="session-breadcrumb"><a href="/ITIL-Mastery/">Home</a><span class="sep">›</span><a href="/ITIL-Mastery/sections/intermediate.html">Intermediate</a><span class="sep">›</span><span>Session 08</span></div>
+      <h1 class="session-title">Change Control</h1>
+      <p class="session-tagline">Master the three types of changes, understand change authority, change schedules, and how ITIL 4 balances speed with risk management.</p>
+      <div class="session-meta">
+        <span><i class="fas fa-clock"></i> 30 min</span>
+        <span><span class="badge badge-intermediate"><i class="fas fa-cog"></i> Intermediate</span></span>
+        <span><i class="fas fa-flask"></i> Scenario Lab</span>
+        <span><i class="fas fa-check-circle"></i> 5 Quiz Questions</span>
+      </div>
+    </header>
+    <div class="tab-nav">
+      <button class="tab-btn active" data-tab="learn"><i class="fas fa-book-open"></i> Learn</button>
+      <button class="tab-btn" data-tab="lab"><i class="fas fa-flask"></i> Lab</button>
+      <button class="tab-btn" data-tab="quiz"><i class="fas fa-check-circle"></i> Quiz</button>
+    </div>
+
+    <div class="tab-panel learn-content" data-panel="learn">
+
+      <h2>What is Change Control?</h2>
+      <p>The <strong>purpose</strong> of change control is to maximize the number of successful IT changes by ensuring risks have been properly assessed, authorizing changes to proceed, and managing the change schedule. A <strong>change</strong> is the addition, modification, or removal of anything that could have a direct or indirect effect on services.</p>
+
+      <div class="callout callout-info">
+        <i class="fas fa-lightbulb"></i>
+        <div><strong>Note on naming:</strong> ITIL 4 uses "change control" (not "change management") to distinguish it from organizational change management — the practice of managing the human side of change. Know the difference for the exam.</div>
+      </div>
+
+      <h2>The Three Types of Changes</h2>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Type</th><th>Description</th><th>Authorization</th><th>Example</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>Standard</strong></td>
+              <td>Pre-approved, low risk, well-understood, follows a procedure</td>
+              <td>Pre-authorized — no individual approval needed each time</td>
+              <td>Password reset, adding a user to a group, monthly patching</td>
+            </tr>
+            <tr>
+              <td><strong>Normal</strong></td>
+              <td>Must be assessed and authorized before implementation</td>
+              <td>Change authority reviews risk, benefit, impact — then approves or rejects</td>
+              <td>New application deployment, infrastructure upgrade</td>
+            </tr>
+            <tr>
+              <td><strong>Emergency</strong></td>
+              <td>Must be implemented ASAP; expedited assessment and authorization</td>
+              <td>Emergency Change Authority (ECA) — smaller group, faster process</td>
+              <td>Critical security patch, emergency fix for P1 incident</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout-warning">
+        <i class="fas fa-triangle-exclamation"></i>
+        <div><strong>Common exam trap:</strong> Emergency changes still need authorization — they just go through an expedited process with a smaller emergency change authority. They are NOT unauthorized changes. Documentation happens after implementation if necessary.</div>
+      </div>
+
+      <h2>Change Authority</h2>
+      <p>The <strong>change authority</strong> is the person or group responsible for authorizing a change. Change authority varies by change type and risk level:</p>
+      <ul style="margin:0.75rem 0 0.75rem 1.5rem;line-height:2;">
+        <li>Low-risk normal changes → Team lead or service owner may authorize</li>
+        <li>Medium-risk changes → Change Advisory Board (CAB) — weekly or bi-weekly meeting</li>
+        <li>High-risk changes → Senior management or IT steering committee</li>
+        <li>Emergency changes → Emergency Change Authority (ECA) — available 24/7</li>
+      </ul>
+
+      <h2>The Change Schedule</h2>
+      <p>The <strong>change schedule</strong> (previously called "forward schedule of changes") is a calendar of planned changes, including their expected implementation windows and owners. It helps:</p>
+      <ul style="margin:0.75rem 0 0.75rem 1.5rem;line-height:2;">
+        <li>Coordinate changes to avoid conflicts</li>
+        <li>Plan maintenance windows</li>
+        <li>Communicate upcoming changes to service desk (so they expect calls)</li>
+        <li>Support release planning and deployment coordination</li>
+      </ul>
+
+      <h2>Change Models</h2>
+      <p>A <strong>change model</strong> is a repeatable approach to a specific type of change — predefined steps, roles, and authorizations. Change models reduce assessment time for common change types and ensure consistency. Standard changes use change models. Normal and emergency changes may also follow defined models.</p>
+
+      <h2>Balancing Speed and Risk: ITIL 4 and DevOps</h2>
+      <p>Modern organizations use <strong>CI/CD pipelines</strong> that deploy changes many times per day. ITIL 4 embraces this by:</p>
+      <ul style="margin:0.75rem 0 0.75rem 1.5rem;line-height:2;">
+        <li>Treating well-tested automated deployments as <strong>standard changes</strong> (pre-authorized)</li>
+        <li>Using <strong>peer review</strong> and automated testing as change authorization mechanisms</li>
+        <li>Integrating change scheduling into release management and CI/CD pipelines</li>
+        <li>Applying the guiding principle "Optimize and Automate" to change assessment</li>
+      </ul>
+
+      <div class="callout callout-success">
+        <i class="fas fa-star"></i>
+        <div><strong>Key insight:</strong> ITIL 4 change control is not about slowing down changes with bureaucracy. It is about ensuring the RIGHT level of oversight for the RIGHT level of risk. Low-risk, well-tested automated changes need minimal oversight. High-risk changes to critical systems need careful human review.</div>
+      </div>
+
+    </div>
+
+    <div class="tab-panel" data-panel="lab" style="display:none">
+      <div class="lab-intro">
+        <h2><i class="fas fa-flask"></i> Lab: Change Classification at TechNova</h2>
+        <p>TechNova's change manager has received a batch of change requests. Your job is to classify them, define authorization paths, and design a simple change model.</p>
+      </div>
+      <div class="lab-steps">
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">1</span><h3>Classify the Change Requests</h3></div>
+          <p>Classify each as Standard, Normal, or Emergency and explain why:</p>
+          <ul style="margin:0.5rem 0 0 1.5rem;line-height:2.5;">
+            <li>A: Applying a critical zero-day security patch immediately → ___</li>
+            <li>B: Monthly scheduled server patching (pre-defined procedure) → ___</li>
+            <li>C: Migrating all data from on-prem to AWS (first time, high risk) → ___</li>
+            <li>D: Resetting a user's Active Directory password → ___</li>
+            <li>E: Deploying a new customer-facing feature to production → ___</li>
+          </ul>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">2</span><h3>Define Authorization Paths</h3></div>
+          <p>For the AWS migration (Change C from Step 1): who should be the change authority? Write a simple authorization chain showing who reviews the change at each level, from initial assessment to final approval.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">3</span><h3>Build a Change Model</h3></div>
+          <p><strong>Your task:</strong> Create a simple change model for "monthly server patching." Include: steps, roles, authorization, testing requirements, rollback procedure, and documentation requirements.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">4</span><h3>Update the Change Schedule</h3></div>
+          <p>TechNova's change schedule shows a major database upgrade on Saturday 2am. The DevOps team wants to deploy a new application feature on Saturday 3am. The database supports this application.</p>
+          <p><strong>Your task:</strong> Should these changes proceed as scheduled? What risk exists? What action should the change manager take?</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">5</span><h3>DevOps and Change Control</h3></div>
+          <p>TechNova's dev team deploys to production 10 times per day via automated CI/CD pipelines. All deployments are automatically tested (unit, integration, regression). The change manager wants each deployment to go through CAB review — which meets weekly.</p>
+          <p><strong>Your task:</strong> Is the change manager right? What would ITIL 4 recommend? Which guiding principles apply?</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="quiz" style="display:none">
+      <div id="quiz-container"></div>
+    </div>
+
+    <div class="session-nav-buttons">
+      <a href="/ITIL-Mastery/sessions/intermediate/07-incident-problem-mgmt.html" class="session-nav-btn" id="prev-session"><span class="nav-label">← Previous</span><span class="nav-title">Incident &amp; Problem</span></a>
+      <a href="/ITIL-Mastery/sessions/intermediate/09-service-desk.html" class="session-nav-btn next" id="next-session"><span class="nav-label">Next →</span><span class="nav-title">Service Desk</span></a>
+    </div>
+  </main>
+  <aside id="toc-sidebar"><p style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:#57534e;margin-bottom:0.75rem;font-weight:600;">On This Page</p><nav id="toc"></nav></aside>
+</div>
+<div id="footer-placeholder"></div>
+<script src="/ITIL-Mastery/assets/js/progress.js"></script>
+<script src="/ITIL-Mastery/assets/js/quiz.js"></script>
+<script src="/ITIL-Mastery/assets/js/session.js"></script>
+<script src="/ITIL-Mastery/assets/js/main.js"></script>
+<script>
+window.SESSION_META = {
+  id: 'itil-08',
+  title: 'Change Control',
+  section: 'intermediate',
+  sessionNum: 8,
+  totalSessions: 18,
+  prevPath: '/ITIL-Mastery/sessions/intermediate/07-incident-problem-mgmt.html',
+  nextPath: '/ITIL-Mastery/sessions/intermediate/09-service-desk.html',
+  quizData: [
+    {
+      id: 'q1',
+      type: 'mcq',
+      question: 'A security team identifies a zero-day vulnerability that is being actively exploited. They need to patch 500 servers immediately. What type of change is this?',
+      options: [
+        { text: 'Standard change', correct: false },
+        { text: 'Normal change', correct: false },
+        { text: 'Emergency change', correct: true },
+        { text: 'Unauthorized change', correct: false }
+      ],
+      explanation: 'An emergency change is one that must be implemented as soon as possible due to urgent risk. It still requires authorization — just through an expedited process with the Emergency Change Authority.'
+    },
+    {
+      id: 'q2',
+      type: 'mcq',
+      question: 'Which type of change is PRE-AUTHORIZED and follows a defined procedure with no individual approval needed each time?',
+      options: [
+        { text: 'Emergency change', correct: false },
+        { text: 'Normal change', correct: false },
+        { text: 'Standard change', correct: true },
+        { text: 'Expedited change', correct: false }
+      ],
+      explanation: 'Standard changes are pre-authorized because they are low risk and well-understood. They follow an established procedure and don\'t require individual approval for each instance.'
+    },
+    {
+      id: 'q3',
+      type: 'mcq',
+      question: 'What is the purpose of a "change schedule" in ITIL 4?',
+      options: [
+        { text: 'A list of all employees authorized to approve changes', correct: false },
+        { text: 'A calendar of planned changes used to coordinate timing and communicate plans', correct: true },
+        { text: 'A record of all failed changes', correct: false },
+        { text: 'A training schedule for change management staff', correct: false }
+      ],
+      explanation: 'The change schedule is a calendar of planned changes — it helps avoid conflicts, coordinate maintenance windows, and communicate upcoming changes to the service desk and stakeholders.'
+    },
+    {
+      id: 'q4',
+      type: 'mcq',
+      question: 'In a DevOps environment where code is deployed to production 20 times per day via automated CI/CD pipelines with full test coverage, ITIL 4 would MOST likely classify these deployments as:',
+      options: [
+        { text: 'Emergency changes requiring expedited approval', correct: false },
+        { text: 'Normal changes requiring CAB review', correct: false },
+        { text: 'Standard changes — pre-authorized based on test results', correct: true },
+        { text: 'Unauthorized changes that violate ITIL policy', correct: false }
+      ],
+      explanation: 'Automated, well-tested CI/CD deployments meet the criteria for standard changes — they are low risk, follow a defined procedure (the pipeline), and can be pre-authorized. ITIL 4 embraces this approach.'
+    },
+    {
+      id: 'q5',
+      type: 'truefalse',
+      question: 'Emergency changes in ITIL 4 do not require any authorization — they can be implemented immediately without approval.',
+      correctAnswer: false,
+      explanation: 'False. Emergency changes ALWAYS require authorization — just through an expedited process using the Emergency Change Authority (ECA). If documentation cannot happen before implementation, it must happen immediately afterward.'
+    }
+  ]
+};
+</script>
+</body>
+</html>

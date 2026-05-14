@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Key Concepts of Service Management — ITIL 4 Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/main.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/session.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/quiz.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+<div class="session-page-wrapper">
+  <aside id="session-sidebar"></aside>
+  <main>
+    <header class="session-header">
+      <div class="session-breadcrumb"><a href="/ITIL-Mastery/">Home</a><span class="sep">›</span><a href="/ITIL-Mastery/sections/beginner.html">Beginner</a><span class="sep">›</span><span>Session 02</span></div>
+      <h1 class="session-title">Key Concepts of Service Management</h1>
+      <p class="session-tagline">Master the foundational vocabulary of ITIL 4 — value, services, utility, warranty, outcomes, and the different roles in service relationships.</p>
+      <div class="session-meta">
+        <span><i class="fas fa-clock"></i> 30 min</span>
+        <span><span class="badge badge-beginner"><i class="fas fa-seedling"></i> Beginner</span></span>
+        <span><i class="fas fa-flask"></i> Scenario Lab</span>
+        <span><i class="fas fa-check-circle"></i> 5 Quiz Questions</span>
+      </div>
+    </header>
+    <div class="tab-nav">
+      <button class="tab-btn active" data-tab="learn"><i class="fas fa-book-open"></i> Learn</button>
+      <button class="tab-btn" data-tab="lab"><i class="fas fa-flask"></i> Lab</button>
+      <button class="tab-btn" data-tab="quiz"><i class="fas fa-check-circle"></i> Quiz</button>
+    </div>
+
+    <div class="tab-panel learn-content" data-panel="learn">
+
+      <h2>Value and Value Co-Creation</h2>
+      <p>In ITIL 4, <strong>value</strong> is defined as the perceived benefits, usefulness, and importance of something. Crucially, value is <strong>subjective</strong> — it is defined by the stakeholder, not by the service provider. What one customer finds valuable, another might not.</p>
+      <p>ITIL 4 emphasizes that <strong>value is co-created</strong> through an active collaboration between service providers and service consumers. The provider cannot create value alone — the consumer must engage with and use the service appropriately.</p>
+
+      <div class="callout callout-info">
+        <i class="fas fa-lightbulb"></i>
+        <div><strong>Example:</strong> Axle Car Hire provides an online booking app. The app itself doesn't create value until a customer uses it to book a car, shows up on time, and completes a journey. Both parties contribute to the value outcome.</div>
+      </div>
+
+      <h2>Organizations and Stakeholders</h2>
+      <p>ITIL 4 distinguishes between different types of stakeholders involved in service management:</p>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Stakeholder</th><th>Definition</th><th>Example</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Service Provider</strong></td><td>An organization that provides services to consumers</td><td>TechNova's IT department providing HR software</td></tr>
+            <tr><td><strong>Customer</strong></td><td>Person/org who defines service requirements and takes responsibility for outcomes</td><td>TechNova's HR Director who signs the service contract</td></tr>
+            <tr><td><strong>User</strong></td><td>Person who uses the service day-to-day</td><td>HR staff members logging into the system</td></tr>
+            <tr><td><strong>Sponsor</strong></td><td>Person who authorizes budget for service consumption</td><td>TechNova's CFO who approves the IT budget</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout-warning">
+        <i class="fas fa-triangle-exclamation"></i>
+        <div><strong>Exam trap:</strong> The customer, user, and sponsor CAN be the same person — but they often are not. In an enterprise, the sponsor (who pays) and the user (who uses the service daily) are usually different people. Know all three roles distinctly.</div>
+      </div>
+
+      <h2>Products vs Services</h2>
+      <p>ITIL 4 makes an important distinction between products and services:</p>
+      <div class="compare-grid">
+        <div class="compare-card">
+          <h4><i class="fas fa-box"></i> Product</h4>
+          <ul>
+            <li>A <strong>configuration of resources</strong> created by the organization</li>
+            <li>Offers value to customers</li>
+            <li>Can be tangible or intangible</li>
+            <li>Example: A software application, a server</li>
+          </ul>
+        </div>
+        <div class="compare-card highlight-card">
+          <h4><i class="fas fa-concierge-bell"></i> Service</h4>
+          <ul>
+            <li>Means of delivering value by <strong>facilitating outcomes</strong></li>
+            <li>Customers don't manage costs/risks</li>
+            <li>Always intangible in nature</li>
+            <li>Example: "Managed cloud hosting" service</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>Service Offerings</h2>
+      <p>A <strong>service offering</strong> is a formal description of one or more services designed to address the needs of a target consumer group. Service offerings can include three types of items:</p>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h4>Goods</h4>
+            <p>Physical items transferred to the consumer. Ownership is transferred. Example: A laptop provided to an employee.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h4>Access to Resources</h4>
+            <p>Granting the consumer the right to use a resource. Ownership stays with the provider. Example: Access to a cloud storage system.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h4>Service Actions</h4>
+            <p>Actions performed by the provider for the consumer. Example: Resetting a user's password, running a backup.</p>
+          </div>
+        </div>
+      </div>
+
+      <h2>Outcomes vs Outputs</h2>
+      <p>This distinction is critically important for the exam:</p>
+      <div class="compare-grid">
+        <div class="compare-card">
+          <h4><i class="fas fa-cog"></i> Output</h4>
+          <p>A <strong>tangible or intangible deliverable</strong> of an activity. Something you can point to.</p>
+          <p><em>Example: A software update, a report, a fixed incident ticket</em></p>
+        </div>
+        <div class="compare-card highlight-card">
+          <h4><i class="fas fa-bullseye"></i> Outcome</h4>
+          <p>A <strong>result for a stakeholder</strong> enabled by one or more outputs. The "so what?" behind the output.</p>
+          <p><em>Example: Users can work faster because the software bug was fixed</em></p>
+        </div>
+      </div>
+
+      <h2>Costs and Risks in Services</h2>
+      <p>Services affect costs and risks for consumers in two ways:</p>
+      <div class="compare-grid">
+        <div class="compare-card">
+          <h4><i class="fas fa-minus-circle"></i> Removed from Consumer</h4>
+          <p>The provider takes on costs/risks the consumer would otherwise carry. This is the VALUE of the service.</p>
+          <p><em>Example: Consumer doesn't need to hire DBAs — provider manages the database.</em></p>
+        </div>
+        <div class="compare-card warning-card">
+          <h4><i class="fas fa-plus-circle"></i> Imposed on Consumer</h4>
+          <p>New costs/risks that come with consuming the service. These must be acceptable.</p>
+          <p><em>Example: Subscription fee, dependency on provider uptime, data privacy concerns.</em></p>
+        </div>
+      </div>
+
+      <h2>Utility and Warranty</h2>
+      <p>For a service to create value, it must satisfy BOTH utility AND warranty:</p>
+      <div class="compare-grid">
+        <div class="compare-card highlight-card">
+          <h4><i class="fas fa-wrench"></i> Utility — "Fit for Purpose"</h4>
+          <p>The functionality offered by a product or service to meet a particular need. Does it do what it's supposed to do?</p>
+          <p><em>A car hire app that lets you book, modify, and cancel reservations has utility.</em></p>
+        </div>
+        <div class="compare-card highlight-card">
+          <h4><i class="fas fa-shield-alt"></i> Warranty — "Fit for Use"</h4>
+          <p>Assurance that a product or service meets agreed requirements. Is it available, reliable, and secure enough?</p>
+          <p><em>The app is available 24/7, loads fast, and doesn't lose booking data.</em></p>
+        </div>
+      </div>
+
+      <div class="callout callout-info">
+        <i class="fas fa-lightbulb"></i>
+        <div><strong>Key rule:</strong> You need BOTH. A perfectly functional app (utility) that crashes every hour (poor warranty) doesn't create value. An always-available app (warranty) that can't actually book a car (poor utility) is equally useless. Value = Utility AND Warranty.</div>
+      </div>
+
+    </div>
+
+    <div class="tab-panel" data-panel="lab" style="display:none">
+      <div class="lab-intro">
+        <h2><i class="fas fa-flask"></i> Lab: Classifying Service Concepts at TechNova</h2>
+        <p>You are an ITSM analyst at TechNova Solutions. Your team provides several services to internal departments. Apply the key ITIL 4 concepts to classify and evaluate these services.</p>
+      </div>
+      <div class="lab-steps">
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">1</span><h3>Identify Stakeholders</h3></div>
+          <p>TechNova's IT department provides a "Managed Laptop Service" to all employees. The Finance Director approves the IT budget. The Finance team uses the laptops daily. The CFO signed off on the service contract last year.</p>
+          <p><strong>Your task:</strong> Identify who is the customer, who is the user, and who is the sponsor for the Managed Laptop Service. Explain your reasoning for each.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">2</span><h3>Classify Service Offering Components</h3></div>
+          <p>The Managed Laptop Service includes: (a) a physical laptop, (b) access to Microsoft 365 cloud apps, (c) quarterly laptop health checks by IT staff.</p>
+          <p><strong>Your task:</strong> Classify each component as a Good, Access to Resources, or Service Action. Justify each classification.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">3</span><h3>Distinguish Outputs from Outcomes</h3></div>
+          <p>IT resolves a network outage affecting TechNova's sales team. The output is "network restored." Consider what the actual outcome is for the business.</p>
+          <p><strong>Your task:</strong> Write one output and one outcome for each scenario: (a) IT deploys a software update, (b) Service desk resolves 50 tickets in a day, (c) IT sets up a new employee's system.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">4</span><h3>Evaluate Utility vs Warranty</h3></div>
+          <p>TechNova's HR system has these characteristics: It can process payroll for 500 employees ✓. It crashes every month-end when payroll runs ✗. It has role-based access controls ✓. It takes 10 minutes to load reports ✗.</p>
+          <p><strong>Your task:</strong> Which characteristics relate to utility? Which relate to warranty? Does this system deliver value? Why or why not?</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">5</span><h3>Costs and Risks Analysis</h3></div>
+          <p>TechNova is considering outsourcing its email service to a cloud provider (e.g., Microsoft 365).</p>
+          <p><strong>Your task:</strong> List two costs/risks that would be REMOVED from TechNova by outsourcing, and two new costs/risks that would be IMPOSED. Do the benefits outweigh the new risks?</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="quiz" style="display:none">
+      <div id="quiz-container"></div>
+    </div>
+
+    <div class="session-nav-buttons">
+      <a href="/ITIL-Mastery/sessions/beginner/01-what-is-itil.html" class="session-nav-btn" id="prev-session"><span class="nav-label">← Previous</span><span class="nav-title">What is ITIL 4?</span></a>
+      <a href="/ITIL-Mastery/sessions/beginner/03-four-dimensions.html" class="session-nav-btn next" id="next-session"><span class="nav-label">Next →</span><span class="nav-title">Four Dimensions</span></a>
+    </div>
+  </main>
+  <aside id="toc-sidebar"><p style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:#57534e;margin-bottom:0.75rem;font-weight:600;">On This Page</p><nav id="toc"></nav></aside>
+</div>
+<div id="footer-placeholder"></div>
+<script src="/ITIL-Mastery/assets/js/progress.js"></script>
+<script src="/ITIL-Mastery/assets/js/quiz.js"></script>
+<script src="/ITIL-Mastery/assets/js/session.js"></script>
+<script src="/ITIL-Mastery/assets/js/main.js"></script>
+<script>
+window.SESSION_META = {
+  id: 'itil-02',
+  title: 'Key Concepts of Service Management',
+  section: 'beginner',
+  sessionNum: 2,
+  totalSessions: 18,
+  prevPath: '/ITIL-Mastery/sessions/beginner/01-what-is-itil.html',
+  nextPath: '/ITIL-Mastery/sessions/beginner/03-four-dimensions.html',
+  quizData: [
+    {
+      id: 'q1',
+      type: 'mcq',
+      question: 'Which term describes the perceived benefits, usefulness, and importance of something to a stakeholder?',
+      options: [
+        { text: 'Utility', correct: false },
+        { text: 'Warranty', correct: false },
+        { text: 'Value', correct: true },
+        { text: 'Outcome', correct: false }
+      ],
+      explanation: 'Value is defined as the perceived benefits, usefulness, and importance of something. It is subjective — defined by the stakeholder, not the service provider.'
+    },
+    {
+      id: 'q2',
+      type: 'mcq',
+      question: 'A service is described as "fit for purpose." Which ITIL 4 concept does this refer to?',
+      options: [
+        { text: 'Warranty', correct: false },
+        { text: 'Utility', correct: true },
+        { text: 'Outcome', correct: false },
+        { text: 'Value stream', correct: false }
+      ],
+      explanation: 'Utility is "fit for purpose" — it describes the functionality of a service that meets a specific need. Warranty is "fit for use" (availability, reliability, security).'
+    },
+    {
+      id: 'q3',
+      type: 'mcq',
+      question: 'In ITIL 4, who defines the requirements for a service and is accountable for the outcomes of service consumption?',
+      options: [
+        { text: 'User', correct: false },
+        { text: 'Sponsor', correct: false },
+        { text: 'Customer', correct: true },
+        { text: 'Service provider', correct: false }
+      ],
+      explanation: 'The customer defines service requirements and takes responsibility for outcomes. The user consumes the service. The sponsor authorizes the budget.'
+    },
+    {
+      id: 'q4',
+      type: 'mcq',
+      question: 'An IT team deploys a new reporting feature. The output is "the report is available." What is an example of an OUTCOME from this output?',
+      options: [
+        { text: 'The deployment took 4 hours', correct: false },
+        { text: 'Finance managers can make faster budget decisions using the new report', correct: true },
+        { text: 'The report has 10 data fields', correct: false },
+        { text: 'IT closed 1 change ticket', correct: false }
+      ],
+      explanation: 'An outcome is the result for a stakeholder enabled by outputs. The business benefit (faster decisions) is the outcome. The report itself and its technical details are outputs.'
+    },
+    {
+      id: 'q5',
+      type: 'truefalse',
+      question: 'A service that has excellent utility (it performs all required functions) but poor warranty (it is frequently unavailable) still delivers full value to customers.',
+      correctAnswer: false,
+      explanation: 'False. Value requires BOTH utility (fit for purpose) AND warranty (fit for use). Poor warranty — even with perfect utility — means the service does NOT deliver full value. Both conditions must be met.'
+    }
+  ]
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ITIL 4 Mastery — Master ITIL 4 &amp; Pass the Foundation Exam</title>
+  <meta name="description" content="The complete hands-on course to master ITIL 4 and pass the Foundation exam. 18 sessions. 3 levels. Real scenarios." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/main.css" />
+  <style>
+    :root {
+      --brand: #d97706;
+      --brand-light: #fef3c7;
+      --brand-dark: #b45309;
+      --brand-50: #fffbeb;
+      --green: #16a34a;
+      --green-light: #dcfce7;
+      --blue: #2563eb;
+      --blue-light: #dbeafe;
+      --text: #1c1917;
+      --text-muted: #78716c;
+      --border: #e7e5e4;
+      --bg: #ffffff;
+      --bg-subtle: #fafaf9;
+      --radius: 12px;
+      --shadow: 0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.06);
+      --shadow-md: 0 4px 12px rgba(0,0,0,.08), 0 2px 6px rgba(0,0,0,.05);
+      --shadow-lg: 0 10px 30px rgba(0,0,0,.10), 0 4px 12px rgba(0,0,0,.06);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--bg); line-height: 1.6; }
+    a { color: inherit; text-decoration: none; }
+
+    .hero-gradient {
+      background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 40%, #fde68a 70%, #fbbf24 100%);
+      padding: 100px 24px 80px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-gradient::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(217,119,6,.15) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-inner { max-width: 800px; margin: 0 auto; position: relative; }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(217,119,6,.12);
+      border: 1px solid rgba(217,119,6,.3);
+      border-radius: 100px;
+      padding: 6px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--brand-dark);
+      margin-bottom: 28px;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      margin-bottom: 20px;
+    }
+    .hero h1 span { color: var(--brand-dark); }
+    .hero-sub {
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      color: #57534e;
+      max-width: 620px;
+      margin: 0 auto 36px;
+      line-height: 1.7;
+    }
+    .hero-stats {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+    .hero-stat { text-align: center; }
+    .hero-stat strong { display: block; font-size: 1.6rem; font-weight: 800; color: var(--brand-dark); }
+    .hero-stat span { font-size: 0.8rem; color: var(--text-muted); font-weight: 500; text-transform: uppercase; letter-spacing: 0.05em; }
+    .hero-stat-divider { width: 1px; height: 36px; background: rgba(217,119,6,.25); }
+    .cta-group { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      transition: all .2s;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-primary { background: var(--brand-dark); color: #fff; box-shadow: 0 4px 14px rgba(180,83,9,.35); }
+    .btn-primary:hover { background: #92400e; transform: translateY(-1px); }
+    .btn-outline { background: #fff; color: var(--brand-dark); border: 2px solid var(--brand-dark); }
+    .btn-outline:hover { background: var(--brand-50); transform: translateY(-1px); }
+
+    .progress-dashboard {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 32px;
+      max-width: 700px;
+      margin: -30px auto 0;
+      position: relative;
+      z-index: 10;
+      box-shadow: var(--shadow-lg);
+      display: none;
+    }
+    .progress-dashboard.visible { display: block; }
+    .progress-dashboard h3 { font-size: 14px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 16px; }
+    .progress-bar-wrap { background: var(--border); border-radius: 100px; height: 10px; margin-bottom: 12px; overflow: hidden; }
+    .progress-bar-fill { height: 100%; background: linear-gradient(90deg, var(--brand) 0%, var(--brand-dark) 100%); border-radius: 100px; transition: width .5s ease; }
+    .progress-label { font-size: 13px; color: var(--text-muted); }
+    .progress-label strong { color: var(--brand-dark); font-weight: 700; }
+
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+    section { padding: 80px 24px; }
+    .section-label { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--brand-dark); margin-bottom: 12px; }
+    .section-title { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 12px; color: var(--text); }
+    .section-sub { color: var(--text-muted); font-size: 1.05rem; margin-bottom: 48px; max-width: 560px; }
+
+    .tracks { background: var(--bg-subtle); }
+    .tracks-grid { max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+    .track-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      transition: all .25s;
+      box-shadow: var(--shadow);
+      display: block;
+      text-decoration: none;
+      color: inherit;
+    }
+    .track-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: var(--brand); }
+    .track-icon { width: 52px; height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 20px; }
+    .track-icon.green { background: #dcfce7; }
+    .track-icon.blue { background: #dbeafe; }
+    .track-icon.amber { background: #fef3c7; }
+    .track-card h3 { font-size: 1.25rem; font-weight: 700; margin-bottom: 10px; }
+    .track-card p { color: var(--text-muted); font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px; }
+    .track-meta { display: flex; gap: 16px; }
+    .track-meta-item { display: flex; align-items: center; gap: 6px; font-size: 0.8rem; color: var(--text-muted); font-weight: 500; }
+
+    .sessions-section { padding: 80px 24px; }
+    .sessions-grid { max-width: 1160px; margin: 0 auto; }
+    .level-group { margin-bottom: 56px; }
+    .level-header { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+    .level-badge { padding: 4px 14px; border-radius: 100px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
+    .level-badge.beginner { background: #dcfce7; color: #15803d; }
+    .level-badge.intermediate { background: #dbeafe; color: #1d4ed8; }
+    .level-badge.advanced { background: #fef3c7; color: #b45309; }
+    .level-count { font-size: 13px; color: var(--text-muted); }
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+    .session-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      transition: all .2s;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      text-decoration: none;
+      color: inherit;
+    }
+    .session-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--brand); }
+    .session-card-num { font-size: 11px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.07em; }
+    .session-card-title { font-size: 0.95rem; font-weight: 600; line-height: 1.4; color: var(--text); }
+    .session-card-meta { display: flex; align-items: center; gap: 8px; font-size: 0.78rem; color: var(--text-muted); margin-top: auto; }
+
+    .why-section { background: var(--bg-subtle); }
+    .why-grid { max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+    .why-card { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 24px; box-shadow: var(--shadow); }
+    .why-icon { font-size: 1.8rem; margin-bottom: 12px; }
+    .why-card h4 { font-size: 1rem; font-weight: 700; margin-bottom: 8px; }
+    .why-card p { font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; }
+
+    @media (max-width: 640px) {
+      .hero-stats { gap: 16px; }
+      .hero-stat-divider { display: none; }
+    }
+  </style>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<!-- HERO -->
+<section class="hero-gradient" style="padding-top:120px;">
+  <div class="hero-inner hero">
+    <div class="hero-badge">
+      <i class="fas fa-clipboard-check"></i>
+      ITIL 4 Foundation Prep Course — Free
+    </div>
+    <h1>Master ITIL 4.<br/><span>Pass the Foundation Exam.</span></h1>
+    <p class="hero-sub">Go from zero to exam-ready with 18 structured sessions covering every topic in the ITIL 4 Foundation syllabus. Scenario labs. Practice quizzes. No textbook required.</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><strong>18</strong><span>Sessions</span></div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat"><strong>3</strong><span>Levels</span></div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat"><strong>54</strong><span>Quiz Questions</span></div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat"><strong>Free</strong><span>Always</span></div>
+    </div>
+    <div class="cta-group">
+      <a href="/ITIL-Mastery/sessions/beginner/01-what-is-itil.html" class="btn btn-primary"><i class="fas fa-play"></i> Start Learning Free</a>
+      <a href="/ITIL-Mastery/sections/beginner.html" class="btn btn-outline"><i class="fas fa-list"></i> Browse Sessions</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRESS DASHBOARD -->
+<div class="progress-dashboard" id="progress-dashboard" style="margin:0 auto;max-width:700px;position:relative;z-index:10;margin-top:-30px;">
+  <h3>Your Progress</h3>
+  <div class="progress-bar-wrap"><div class="progress-bar-fill" id="prog-bar" style="width:0%"></div></div>
+  <p class="progress-label"><strong id="prog-count">0</strong> of 18 sessions completed &mdash; <strong id="prog-pct">0%</strong></p>
+</div>
+
+<!-- TRACKS -->
+<section class="tracks">
+  <div class="container">
+    <div class="section-label">Learning Path</div>
+    <h2 class="section-title">Three levels. One certification.</h2>
+    <p class="section-sub">Each level builds on the last. Start with foundations, master core practices, then tackle advanced topics and exam technique.</p>
+    <div class="tracks-grid">
+      <a href="/ITIL-Mastery/sections/beginner.html" class="track-card">
+        <div class="track-icon green">📋</div>
+        <h3>Beginner — Foundations</h3>
+        <p>What ITIL is, why it matters, the four dimensions, 7 guiding principles, and the Service Value System. Everything you need before diving into practices.</p>
+        <div class="track-meta">
+          <div class="track-meta-item"><i class="fas fa-layer-group"></i> 6 sessions</div>
+          <div class="track-meta-item"><i class="fas fa-clock"></i> ~3 hours</div>
+        </div>
+      </a>
+      <a href="/ITIL-Mastery/sections/intermediate.html" class="track-card">
+        <div class="track-icon blue">⚙️</div>
+        <h3>Intermediate — Core Practices</h3>
+        <p>Incident &amp; Problem management, Change Control, Service Desk, Service Level Management, Monitoring, and Asset &amp; Configuration management.</p>
+        <div class="track-meta">
+          <div class="track-meta-item"><i class="fas fa-layer-group"></i> 6 sessions</div>
+          <div class="track-meta-item"><i class="fas fa-clock"></i> ~3.5 hours</div>
+        </div>
+      </a>
+      <a href="/ITIL-Mastery/sections/advanced.html" class="track-card">
+        <div class="track-icon amber">🏆</div>
+        <h3>Advanced — Exam Ready</h3>
+        <p>Service continuity, information security, relationship management, portfolio &amp; financial management, practices deep dive, and a full exam prep capstone.</p>
+        <div class="track-meta">
+          <div class="track-meta-item"><i class="fas fa-layer-group"></i> 6 sessions</div>
+          <div class="track-meta-item"><i class="fas fa-clock"></i> ~3.5 hours</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ALL SESSIONS -->
+<section class="sessions-section">
+  <div class="sessions-grid">
+    <div class="section-label">All 18 Sessions</div>
+    <h2 class="section-title">Complete course curriculum</h2>
+    <p class="section-sub">Every session includes a Learn tab with exam-focused content, a Lab tab with hands-on scenarios, and a Quiz tab to test your knowledge.</p>
+
+    <!-- BEGINNER -->
+    <div class="level-group">
+      <div class="level-header">
+        <span class="level-badge beginner">Beginner</span>
+        <span class="level-count">Sessions 1–6 · ITIL Foundations</span>
+      </div>
+      <div class="cards-grid">
+        <a href="/ITIL-Mastery/sessions/beginner/01-what-is-itil.html" class="session-card">
+          <div class="session-card-num">Session 01</div>
+          <div class="session-card-title">What is ITIL 4?</div>
+          <div class="session-card-meta"><i class="fas fa-clock"></i> 25 min <i class="fas fa-check-circle" style="margin-left:4px"></i> 5 questions</div>
+        </a>
+        <a href="/ITIL-Mastery/sessions/beginner/02-key-concepts.html" class="session-card">
+          <div class="session-card-num">Session 02</div>
+          <div class="session-card-title">Key Concepts of Service Management</div>
+          <div class="session-card-meta"><i class="fas fa-clock"></i> 30 min <i class="fas fa-check-circle" style="margin-left:4px"></i> 5 questions</div>
+        </a>
+        <a href="/ITIL-Mastery/sessions/beginner/03-four-dimensions.html" class="session-card">
+          <div class="session-card-num">Session 03</div>
+          <div class="session-card-title">The Four Dimensions of Service Management</div>
+          <div class="session-card-meta"><i class="fas fa-clock"></i> 30 min <i class="fas fa-check-circle" style="margin-left:4px"></i> 5 questions</div>
+        </a>
+        <a href="/ITIL-Mastery/sessions/beginner/04-guiding-principles.html" class="session-card">
+          <div class="session-card-num">Session 04</div>
+          <div class="session-card-title">The 7 ITIL Guiding Principles</div>
+          <div class="session-card-meta"><i class="fas fa-clock"></i> 35 min <i class="fas fa-check-circle" style="margin-left:4px"></i> 5 questions</div>
+        </a>
+        <a href="/ITIL-Mastery/sessions/beginner/05-service-value-system.html" class="session-card">
+          <div class="session-card-num">Session 05</div>
+          <div class="session-card-title">The ITIL Service Value System (SVS)</div>
+          <div class="session-card-meta"><i class="fas fa-clock"></i> 35 min <i class="fas fa-check-circle" style="margin-left:4px"></i> 5 questions</div>
+        </a>
+        <a href="/ITIL-Mastery/sessions/beginner/06-continual-improvement.html" class="session-card">
+          <div class="session-card-num">Session 06</div>
+          <div class="session-card-title">Continual Improvement</div>
+          <div class="session-card-meta"><i class="fas fa-clock"></i> 30 min <i class="fas fa-check-circle" style="margin-left:4px"></i> 5 questions</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- INTERMEDIATE -->
+    <div class="level-group">
+      <div class="level-header">
+        <span class="level-badge intermediate">Intermediate</span>
+        <span class="level-count">Sessions 7–12 · Core ITIL Practices</span>
+      </div>
+      <div class="cards-grid">
+        <a href="/ITIL-Mastery/sessions/intermediate/07-incident-problem-mgmt.html" class="session-card">
+          <div class="session-card-num">Session 07</div>
+          <div class="session-card-title">Incident &amp; Problem Management</div>
+          <div class="session-card-meta"><i class="fas fa-clock"></i> 35 min <i class="fas fa-check-circle" style="margin-left:4px"></i> 5 questions</div>
+        </a>
+        <a href="/ITIL-Mastery/sessions/intermediate/08-change-control.html" class="session-card">
+          <div class="session-card-num">Session 08</div>
+          <div class="session-card-title">Change Control</div>
+          <div class="session-card-meta"><i class="fas fa-clock"></i> 30 min <i class="fas fa-check-circle" style="margin-left:4px"></i> 5 questions</div>
+        </a>
+        <a href="/ITIL-Mastery/sessions/intermediate/09-service-desk.html" class="session-card">
+          <div class="session-card-num">Session 09</div>
+          <div class="session-card-title">Service Desk</div>
+          <div class="session-card-meta"><i class="fas fa-clock"></i> 30 min <i class="fas fa-check-circle" style="margin-left:4px"></i> 5 questions</div>
+        </a>
+        <a href="/ITIL-Mastery/sessions/intermediate/10-service-level-mgmt.html" class="session-card">
+          <div class="session-card-num">Session 10</div>
+          <div class="session-card-title">Service Level Management</div>
+          <div class="session-card-meta"><i class="fas fa-clock"></i> 30 min <i class="fas fa-check-circle" style="margin-left:4px"></i> 5 questions</div>
+        </a>
+        <a href="/ITIL-Mastery/sessions/intermediate/11-monitoring-release.html" class="session-card">
+          <div class="session-card-num">Session 11</div>
+          <div class="session-card-title">Monitoring, Event &amp; Release Management</div>
+          <div class="session-card-meta"><i class="fas fa-clock"></i> 35 min <i class="fas fa-check-circle" style="margin-left:4px"></i> 5 questions</div>
+        </a>
+        <a href="/ITIL-Mastery/sessions/intermediate/12-asset-config-mgmt.html" class="session-card">
+          <div class="session-card-num">Session 12</div>
+          <div class="session-card-title">IT Asset &amp; Configuration Management</div>
+          <div class="session-card-meta"><i class="fas fa-clock"></i> 35 min <i class="fas fa-check-circle" style="margin-left:4px"></i> 5 questions</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- ADVANCED -->
+    <div class="level-group">
+      <div class="level-header">
+        <span class="level-badge advanced">Advanced</span>
+        <span class="level-count">Sessions 13–18 · Advanced Practices &amp; Exam Prep</span>
+      </div>
+      <div class="cards-grid">
+        <a href="/ITIL-Mastery/sessions/advanced/13-service-design-continuity.html" class="session-card">
+          <div class="session-card-num">Session 13</div>
+          <div class="session-card-title">Service Design &amp; Service Continuity</div>
+          <div class="session-card-meta"><i class="fas fa-clock"></i> 35 min <i class="fas fa-check-circle" style="margin-left:4px"></i> 5 questions</div>
+        </a>
+        <a href="/ITIL-Mastery/sessions/advanced/14-information-security.html" class="session-card">
+          <div class="session-card-num">Session 14</div>
+          <div class="session-card-title">Information Security &amp; Risk Management</div>
+          <div class="session-card-meta"><i class="fas fa-clock"></i> 35 min <i class="fas fa-check-circle" style="margin-left:4px"></i> 5 questions</div>
+        </a>
+        <a href="/ITIL-Mastery/sessions/advanced/15-relationship-supplier-mgmt.html" class="session-card">
+          <div class="session-card-num">Session 15</div>
+          <div class="session-card-title">Relationship &amp; Supplier Management</div>
+          <div class="session-card-meta"><i class="fas fa-clock"></i> 30 min <i class="fas fa-check-circle" style="margin-left:4px"></i> 5 questions</div>
+        </a>
+        <a href="/ITIL-Mastery/sessions/advanced/16-portfolio-financial-mgmt.html" class="session-card">
+          <div class="session-card-num">Session 16</div>
+          <div class="session-card-title">Portfolio, Financial &amp; Workforce Management</div>
+          <div class="session-card-meta"><i class="fas fa-clock"></i> 35 min <i class="fas fa-check-circle" style="margin-left:4px"></i> 5 questions</div>
+        </a>
+        <a href="/ITIL-Mastery/sessions/advanced/17-practices-deep-dive.html" class="session-card">
+          <div class="session-card-num">Session 17</div>
+          <div class="session-card-title">Practices Deep Dive</div>
+          <div class="session-card-meta"><i class="fas fa-clock"></i> 40 min <i class="fas fa-check-circle" style="margin-left:4px"></i> 5 questions</div>
+        </a>
+        <a href="/ITIL-Mastery/sessions/advanced/18-exam-prep-capstone.html" class="session-card" style="border-color:#d97706;background:#fffbeb;">
+          <div class="session-card-num">Session 18 ⭐</div>
+          <div class="session-card-title">Exam Prep &amp; Capstone</div>
+          <div class="session-card-meta"><i class="fas fa-clock"></i> 60 min <i class="fas fa-check-circle" style="margin-left:4px"></i> 10 questions</div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY THIS COURSE -->
+<section class="why-section">
+  <div class="container">
+    <div class="section-label">Why This Course</div>
+    <h2 class="section-title">Everything you need to pass ITIL 4 Foundation</h2>
+    <p class="section-sub">Built to match the PeopleCert/AXELOS syllabus — no extras, no gaps.</p>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">🎯</div>
+        <h4>Exam-Mapped Content</h4>
+        <p>Every session maps directly to the ITIL 4 Foundation syllabus. Key terms highlighted. Exam traps called out explicitly.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🏢</div>
+        <h4>Real-World Scenarios</h4>
+        <p>Labs use "TechNova Solutions" — a fictional company — to practice classifying incidents, writing SLAs, and mapping value chains.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">❓</div>
+        <h4>54 Practice Questions</h4>
+        <p>5 questions per session (10 in Session 18). All written in the style of the real Foundation exam with detailed explanations.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">📈</div>
+        <h4>Progress Tracking</h4>
+        <p>Your browser tracks which sessions you've completed and which quizzes you've passed. Get your certificate when done.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+
+<script src="/ITIL-Mastery/assets/js/progress.js"></script>
+<script src="/ITIL-Mastery/assets/js/main.js"></script>
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+  if (!window.Progress) return;
+  const count = Progress.getCompletedCount();
+  const pct = Progress.getCompletionPercent();
+  if (count > 0) {
+    document.getElementById('progress-dashboard').classList.add('visible');
+    document.getElementById('prog-bar').style.width = pct + '%';
+    document.getElementById('prog-count').textContent = count;
+    document.getElementById('prog-pct').textContent = pct + '%';
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Practices Deep Dive — ITIL 4 Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/main.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/session.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/quiz.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+<div class="session-page-wrapper">
+  <aside id="session-sidebar"></aside>
+  <main>
+    <header class="session-header">
+      <div class="session-breadcrumb"><a href="/ITIL-Mastery/">Home</a><span class="sep">›</span><a href="/ITIL-Mastery/sections/advanced.html">Advanced</a><span class="sep">›</span><span>Session 17</span></div>
+      <h1 class="session-title">Practices Deep Dive</h1>
+      <p class="session-tagline">Survey the remaining ITIL 4 practices — architecture, strategy, project management, capacity, business analysis, service catalogue, deployment, and technical management practices.</p>
+      <div class="session-meta">
+        <span><i class="fas fa-clock"></i> 40 min</span>
+        <span><span class="badge badge-advanced"><i class="fas fa-trophy"></i> Advanced</span></span>
+        <span><i class="fas fa-flask"></i> Scenario Lab</span>
+        <span><i class="fas fa-check-circle"></i> 5 Quiz Questions</span>
+      </div>
+    </header>
+    <div class="tab-nav">
+      <button class="tab-btn active" data-tab="learn"><i class="fas fa-book-open"></i> Learn</button>
+      <button class="tab-btn" data-tab="lab"><i class="fas fa-flask"></i> Lab</button>
+      <button class="tab-btn" data-tab="quiz"><i class="fas fa-check-circle"></i> Quiz</button>
+    </div>
+
+    <div class="tab-panel learn-content" data-panel="learn">
+
+      <h2>ITIL 4's 34 Practices Overview</h2>
+      <p>ITIL 4 defines <strong>34 management practices</strong> organized into three groups. You've covered the key ones in depth. This session surveys the remaining important practices for the Foundation exam.</p>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Group</th><th>Count</th><th>Examples</th></tr></thead>
+          <tbody>
+            <tr><td><strong>General Management Practices</strong></td><td>14</td><td>Continual Improvement, Information Security, Knowledge Management, Portfolio Management, Project Management, Relationship Management, Risk Management, Service Financial Management, Strategy Management, Workforce &amp; Talent Management, Organizational Change Management, Supplier Management, Architecture Management, Business Analysis</td></tr>
+            <tr><td><strong>Service Management Practices</strong></td><td>17</td><td>Availability Mgmt, Business Analysis, Capacity &amp; Performance, Change Control, Incident Mgmt, IT Asset Mgmt, Monitoring &amp; Event Mgmt, Problem Mgmt, Release Mgmt, Service Catalogue, Service Configuration Mgmt, Service Continuity, Service Design, Service Desk, Service Level Mgmt, Service Request Mgmt, Service Validation &amp; Testing</td></tr>
+            <tr><td><strong>Technical Management Practices</strong></td><td>3</td><td>Deployment Management, Infrastructure &amp; Platform Management, Software Development &amp; Management</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>General Management Practices Deep Dive</h2>
+
+      <h3>Architecture Management</h3>
+      <p>Provides understanding of all elements of an organization and how they interrelate. Enables the organization to achieve its current and future objectives. Includes enterprise architecture (whole-org view) and solution architecture (specific solution view).</p>
+
+      <h3>Strategy Management</h3>
+      <p>Formulates organizational goals, defines the tactics to achieve them, and allocates resources accordingly. Sets the direction for all other practices. Answers: "Where are we going and how do we get there?"</p>
+
+      <h3>Project Management</h3>
+      <p>Ensures projects are delivered on time, within budget, and to agreed quality. In ITIL 4, project management is used to deliver ITIL improvements, new service implementations, and major changes. Works alongside portfolio management.</p>
+
+      <h3>Business Analysis</h3>
+      <p>Analyzes business requirements and translates them into service requirements. Distinguishes between:</p>
+      <ul style="margin:0.75rem 0 0.75rem 1.5rem;line-height:2;">
+        <li><strong>Utility requirements</strong>: What the service must DO (functional)</li>
+        <li><strong>Warranty requirements</strong>: How well the service must perform (non-functional: availability, security, capacity)</li>
+      </ul>
+
+      <h2>Service Management Practices Deep Dive</h2>
+
+      <h3>Capacity and Performance Management</h3>
+      <p>Ensures services achieve agreed performance levels, current and future. Key concepts:</p>
+      <ul style="margin:0.75rem 0 0.75rem 1.5rem;line-height:2;">
+        <li><strong>Capacity</strong>: Maximum volume a service can handle</li>
+        <li><strong>Performance</strong>: How well a service delivers under load</li>
+        <li><strong>Demand forecasting</strong>: Predict future capacity needs</li>
+        <li><strong>Throughput</strong>: Volume processed per time unit</li>
+      </ul>
+
+      <h3>Service Catalogue Management</h3>
+      <p>Provides a single source of consistent information about all services. The catalogue has two views:</p>
+      <div class="compare-grid">
+        <div class="compare-card">
+          <h4><i class="fas fa-user"></i> Customer-Facing Catalogue</h4>
+          <p>What customers can see and order. Describes services in business language. Shows pricing, request process, SLA targets.</p>
+        </div>
+        <div class="compare-card">
+          <h4><i class="fas fa-cogs"></i> Technical/Supporting Catalogue</h4>
+          <p>Technical view of services and their components. Shows CI dependencies, support teams, technical specifications.</p>
+        </div>
+      </div>
+
+      <h3>Service Request Management</h3>
+      <p>Handles service requests — standard requests from users for things they are entitled to as part of normal service delivery. Distinguished from incidents (unplanned interruptions). Examples: new laptop request, software installation, information query. Should be fast, with clear fulfillment processes.</p>
+
+      <h2>Technical Management Practices Deep Dive</h2>
+
+      <h3>Deployment Management vs Release Management</h3>
+      <div class="callout callout-warning">
+        <i class="fas fa-triangle-exclamation"></i>
+        <div><strong>Critical exam distinction:</strong><br/><strong>Deployment management</strong>: Moves new or changed service components to live environments. Handles the PHYSICAL/TECHNICAL movement of components. "HOW do we get it to production?"<br/><strong>Release management</strong>: Makes new/changed services available for use. Decides WHAT is made available and WHEN. "WHAT do we release and when?"</div>
+      </div>
+
+      <h3>Infrastructure and Platform Management</h3>
+      <p>Manages technology infrastructure — servers, networks, storage, cloud platforms. Ensures infrastructure supports service delivery. In cloud environments, this includes managing cloud resources, IaC (Infrastructure as Code), and platform services.</p>
+
+      <h3>Software Development and Management</h3>
+      <p>Manages application development and maintenance. Ensures software meets functional and non-functional requirements. In ITIL 4, this includes both traditional and Agile/DevOps development approaches.</p>
+
+    </div>
+
+    <div class="tab-panel" data-panel="lab" style="display:none">
+      <div class="lab-intro">
+        <h2><i class="fas fa-flask"></i> Lab: Mapping Practices at TechNova</h2>
+        <p>TechNova is building an ITIL 4 practice catalog. For each scenario, identify the relevant practice(s) and describe what they would do.</p>
+      </div>
+      <div class="lab-steps">
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">1</span><h3>Practice Identification</h3></div>
+          <p>Match each scenario to the MOST relevant ITIL 4 practice:</p>
+          <ul style="margin:0.5rem 0 0 1.5rem;line-height:2.5;">
+            <li>A: TechNova needs to forecast server capacity for next year's growth → ___</li>
+            <li>B: A new employee requests access to the HR system → ___</li>
+            <li>C: TechNova is designing its 3-year IT architecture → ___</li>
+            <li>D: Developers are pushing code to production servers via CI/CD pipeline → ___</li>
+            <li>E: TechNova creates a new project to implement ServiceNow → ___</li>
+          </ul>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">2</span><h3>Service Catalogue Design</h3></div>
+          <p><strong>Your task:</strong> Design a simple service catalogue entry for TechNova's "Managed Laptop Service." Create both a customer-facing view (what the business sees) and a technical view (what IT needs). What fields should each view contain?</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">3</span><h3>Business Analysis in Practice</h3></div>
+          <p>The Finance Director says: "I need a report that shows me which customers are most profitable." The IT team asks deeper questions and discovers: the report must run in &lt;30 seconds, be available 99% of business hours, and handle 50 concurrent users.</p>
+          <p><strong>Your task:</strong> Which of the Finance Director's requirements are utility (functional)? Which are warranty (non-functional)? How does the business analyst's role add value here?</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">4</span><h3>Release vs Deployment</h3></div>
+          <p>TechNova's dev team has built a new feature: a "smart scheduling" algorithm for HR. The feature is code-complete and tested in staging. The question is: when does it go to production, and how?</p>
+          <p><strong>Your task:</strong> Define separately what release management and deployment management would each decide/do for this feature. Which practice decides the "when"? Which handles the "how"?</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">5</span><h3>Capacity Forecasting</h3></div>
+          <p>TechNova's HR application currently handles 500 concurrent users. Business projects 40% user growth over 12 months. Current database CPU runs at 70% at peak with 500 users.</p>
+          <p><strong>Your task:</strong> Use capacity and performance management principles to: (1) calculate expected users in 12 months, (2) estimate database CPU at that load, (3) recommend when and what capacity investment is needed.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="quiz" style="display:none">
+      <div id="quiz-container"></div>
+    </div>
+
+    <div class="session-nav-buttons">
+      <a href="/ITIL-Mastery/sessions/advanced/16-portfolio-financial-mgmt.html" class="session-nav-btn" id="prev-session"><span class="nav-label">← Previous</span><span class="nav-title">Portfolio &amp; Financial Mgmt</span></a>
+      <a href="/ITIL-Mastery/sessions/advanced/18-exam-prep-capstone.html" class="session-nav-btn next" id="next-session"><span class="nav-label">Next →</span><span class="nav-title">Exam Prep &amp; Capstone</span></a>
+    </div>
+  </main>
+  <aside id="toc-sidebar"><p style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:#57534e;margin-bottom:0.75rem;font-weight:600;">On This Page</p><nav id="toc"></nav></aside>
+</div>
+<div id="footer-placeholder"></div>
+<script src="/ITIL-Mastery/assets/js/progress.js"></script>
+<script src="/ITIL-Mastery/assets/js/quiz.js"></script>
+<script src="/ITIL-Mastery/assets/js/session.js"></script>
+<script src="/ITIL-Mastery/assets/js/main.js"></script>
+<script>
+window.SESSION_META = {
+  id: 'itil-17',
+  title: 'Practices Deep Dive',
+  section: 'advanced',
+  sessionNum: 17,
+  totalSessions: 18,
+  prevPath: '/ITIL-Mastery/sessions/advanced/16-portfolio-financial-mgmt.html',
+  nextPath: '/ITIL-Mastery/sessions/advanced/18-exam-prep-capstone.html',
+  quizData: [
+    {
+      id: 'q1',
+      type: 'mcq',
+      question: 'How many total management practices does ITIL 4 define?',
+      options: [
+        { text: '26', correct: false },
+        { text: '34', correct: true },
+        { text: '40', correct: false },
+        { text: '17', correct: false }
+      ],
+      explanation: 'ITIL 4 defines 34 management practices: 14 General Management, 17 Service Management, and 3 Technical Management practices.'
+    },
+    {
+      id: 'q2',
+      type: 'mcq',
+      question: 'Which practice is responsible for the physical movement of new or changed service components into live environments?',
+      options: [
+        { text: 'Release management', correct: false },
+        { text: 'Deployment management', correct: true },
+        { text: 'Change control', correct: false },
+        { text: 'Service transition', correct: false }
+      ],
+      explanation: 'Deployment management handles the physical/technical movement of components to live environments (the HOW). Release management decides WHAT is made available for use and WHEN.'
+    },
+    {
+      id: 'q3',
+      type: 'mcq',
+      question: 'Business analysis in ITIL 4 distinguishes between "utility requirements" and "warranty requirements." A requirement stating "the report must load in under 3 seconds" is:',
+      options: [
+        { text: 'A utility requirement (functional)', correct: false },
+        { text: 'A warranty requirement (non-functional)', correct: true },
+        { text: 'A service level agreement', correct: false },
+        { text: 'An operational level agreement', correct: false }
+      ],
+      explanation: 'Warranty requirements are non-functional — they define HOW WELL the service must perform (performance, availability, security). "Load in under 3 seconds" is a performance (warranty) requirement. Utility requirements define what the service must DO.'
+    },
+    {
+      id: 'q4',
+      type: 'mcq',
+      question: 'Service request management handles which of the following?',
+      options: [
+        { text: 'Unplanned service interruptions reported by users', correct: false },
+        { text: 'Standard requests from users for services they are entitled to', correct: true },
+        { text: 'Emergency changes to production systems', correct: false },
+        { text: 'Root cause analysis of recurring failures', correct: false }
+      ],
+      explanation: 'Service request management handles service requests — standard, pre-defined requests that users are entitled to as part of normal service delivery (e.g., new laptop, software access). Incidents are unplanned interruptions — handled by incident management.'
+    },
+    {
+      id: 'q5',
+      type: 'truefalse',
+      question: 'The ITIL 4 technical management practices group contains more practices than the general management practices group.',
+      correctAnswer: false,
+      explanation: 'False. Technical management has only 3 practices (Deployment, Infrastructure & Platform, Software Development). General management has 14 practices. Service management has 17 practices.'
+    }
+  ]
+};
+</script>
+</body>
+</html>

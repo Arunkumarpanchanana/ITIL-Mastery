@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Service Design &amp; Service Continuity — ITIL 4 Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/main.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/session.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/quiz.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+<div class="session-page-wrapper">
+  <aside id="session-sidebar"></aside>
+  <main>
+    <header class="session-header">
+      <div class="session-breadcrumb"><a href="/ITIL-Mastery/">Home</a><span class="sep">›</span><a href="/ITIL-Mastery/sections/advanced.html">Advanced</a><span class="sep">›</span><span>Session 13</span></div>
+      <h1 class="session-title">Service Design &amp; Service Continuity</h1>
+      <p class="session-tagline">Learn how services are designed for utility AND warranty, understand business continuity planning vs disaster recovery, and master RTO, RPO, and availability metrics.</p>
+      <div class="session-meta">
+        <span><i class="fas fa-clock"></i> 35 min</span>
+        <span><span class="badge badge-advanced"><i class="fas fa-trophy"></i> Advanced</span></span>
+        <span><i class="fas fa-flask"></i> Scenario Lab</span>
+        <span><i class="fas fa-check-circle"></i> 5 Quiz Questions</span>
+      </div>
+    </header>
+    <div class="tab-nav">
+      <button class="tab-btn active" data-tab="learn"><i class="fas fa-book-open"></i> Learn</button>
+      <button class="tab-btn" data-tab="lab"><i class="fas fa-flask"></i> Lab</button>
+      <button class="tab-btn" data-tab="quiz"><i class="fas fa-check-circle"></i> Quiz</button>
+    </div>
+
+    <div class="tab-panel learn-content" data-panel="learn">
+
+      <h2>Service Design Purpose</h2>
+      <p>The purpose of the <strong>service design practice</strong> is to design products and services that are <em>fit for purpose AND fit for use</em>. This means designing for both utility (functionality) and warranty (availability, capacity, security, continuity). Good service design prevents problems that are expensive to fix later.</p>
+
+      <h2>Service Design Coordinates</h2>
+      <p>Service design must address six key dimensions:</p>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Design Coordinate</th><th>Question It Answers</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Utility</strong></td><td>Does the service do what the customer needs?</td></tr>
+            <tr><td><strong>Warranty</strong></td><td>Is the service reliable, available, and secure enough?</td></tr>
+            <tr><td><strong>Availability</strong></td><td>Is the service available when needed?</td></tr>
+            <tr><td><strong>Capacity</strong></td><td>Can the service handle the demand?</td></tr>
+            <tr><td><strong>Security</strong></td><td>Is information and service access protected?</td></tr>
+            <tr><td><strong>Continuity</strong></td><td>Can the service survive disruptions and disasters?</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Service Continuity Management</h2>
+      <p>The purpose of <strong>IT service continuity management</strong> is to ensure that the availability and performance of a service is maintained at sufficient levels in case of a disaster. It answers: "What happens if the data center burns down?"</p>
+
+      <div class="compare-grid">
+        <div class="compare-card">
+          <h4><i class="fas fa-shield-alt"></i> BCP — Business Continuity Plan</h4>
+          <p><strong>Broader scope</strong> — how the entire business continues operating during a disaster. Covers people, premises, communications, IT, supply chain, etc.</p>
+          <p>Owned by: Business (CEO/COO)</p>
+        </div>
+        <div class="compare-card highlight-card">
+          <h4><i class="fas fa-server"></i> DRP — Disaster Recovery Plan</h4>
+          <p><strong>IT-specific scope</strong> — how IT services are restored following a disaster. A component of the BCP. Focuses on technical recovery.</p>
+          <p>Owned by: IT (CIO/CISO)</p>
+        </div>
+      </div>
+
+      <h2>Key Continuity Metrics</h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Metric</th><th>Full Name</th><th>Definition</th><th>Example</th></tr></thead>
+          <tbody>
+            <tr><td><strong>RTO</strong></td><td>Recovery Time Objective</td><td>Maximum acceptable time for service restoration after a failure</td><td>"We must restore the payment system within 4 hours of a disaster"</td></tr>
+            <tr><td><strong>RPO</strong></td><td>Recovery Point Objective</td><td>Maximum acceptable data loss (measured in time)</td><td>"We can lose at most 1 hour of transaction data"</td></tr>
+            <tr><td><strong>MTBF</strong></td><td>Mean Time Between Failures</td><td>Average time a service works without failing</td><td>"Our database server fails on average once every 6 months"</td></tr>
+            <tr><td><strong>MTRS</strong></td><td>Mean Time to Restore Service</td><td>Average time to restore a service after failure</td><td>"It takes an average of 2 hours to restore our database after failure"</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Availability Management</h2>
+      <p>The formula for availability is:</p>
+      <div class="callout callout-info">
+        <i class="fas fa-calculator"></i>
+        <div><strong>Availability = MTBF / (MTBF + MTRS)</strong><br/>If a system fails once every 100 hours (MTBF) and takes 2 hours to restore (MTRS), availability = 100/(100+2) = 98%.</div>
+      </div>
+      <p>Availability management ensures services achieve and maintain agreed availability levels. This involves:</p>
+      <ul style="margin:0.75rem 0 0.75rem 1.5rem;line-height:2;">
+        <li>Designing services for high availability (redundancy, failover)</li>
+        <li>Monitoring actual availability against SLA targets</li>
+        <li>Reporting availability to customers</li>
+        <li>Improving MTBF (prevent failures) and reducing MTRS (recover faster)</li>
+      </ul>
+
+      <div class="callout callout-info">
+        <i class="fas fa-lightbulb"></i>
+        <div><strong>BIA — Business Impact Analysis:</strong> Before designing continuity plans, you must do a BIA to identify which services and functions are vital to the business. The BIA answers: "If this service fails, what is the financial, operational, and reputational impact?" Services with the highest impact get the lowest RTO/RPO requirements.</div>
+      </div>
+
+    </div>
+
+    <div class="tab-panel" data-panel="lab" style="display:none">
+      <div class="lab-intro">
+        <h2><i class="fas fa-flask"></i> Lab: Business Continuity Planning at TechNova</h2>
+        <p>TechNova has just experienced a data center outage lasting 18 hours — far beyond what any SLA allows. The CEO has mandated that a proper continuity plan be developed. You are leading the effort.</p>
+      </div>
+      <div class="lab-steps">
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">1</span><h3>Conduct a BIA</h3></div>
+          <p>TechNova has three critical IT systems: HR application, CRM, Finance/payroll system. For each, consider: how long can the business operate without it? What is the financial impact per hour of downtime?</p>
+          <p><strong>Your task:</strong> Rank the three systems by criticality and assign an appropriate RTO to each (options: 1 hour, 4 hours, 24 hours).</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">2</span><h3>Set RPO Targets</h3></div>
+          <p>The Finance system processes thousands of transactions daily. If restored from backup, you'd lose all transactions since the last backup.</p>
+          <p><strong>Your task:</strong> What RPO would you recommend for the Finance system? What backup strategy achieves this? (Consider: daily backup, hourly backup, near-real-time replication.)</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">3</span><h3>Calculate Availability</h3></div>
+          <p>TechNova's HR application has an MTBF of 720 hours (30 days) and an MTRS of 2 hours.</p>
+          <p><strong>Your task:</strong> Calculate the availability percentage. Does this meet a 99.5% SLA target? What would need to change to meet 99.9%?</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">4</span><h3>Design the DRP</h3></div>
+          <p><strong>Your task:</strong> Outline the key sections of TechNova's Disaster Recovery Plan. Include: trigger criteria (when to invoke the DRP), recovery steps, roles and responsibilities, communication plan, and test schedule.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">5</span><h3>BCP vs DRP</h3></div>
+          <p>During the 18-hour outage, the entire IT team focused on technical recovery, but nobody told customers or staff what was happening. The building facilities team didn't know IT was down. Business leaders were making conflicting decisions.</p>
+          <p><strong>Your task:</strong> What was missing — BCP or DRP? What specifically should BCP cover in this scenario that DRP doesn't?</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="quiz" style="display:none">
+      <div id="quiz-container"></div>
+    </div>
+
+    <div class="session-nav-buttons">
+      <a href="/ITIL-Mastery/sessions/intermediate/12-asset-config-mgmt.html" class="session-nav-btn" id="prev-session"><span class="nav-label">← Previous</span><span class="nav-title">Asset &amp; Config Mgmt</span></a>
+      <a href="/ITIL-Mastery/sessions/advanced/14-information-security.html" class="session-nav-btn next" id="next-session"><span class="nav-label">Next →</span><span class="nav-title">Information Security</span></a>
+    </div>
+  </main>
+  <aside id="toc-sidebar"><p style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:#57534e;margin-bottom:0.75rem;font-weight:600;">On This Page</p><nav id="toc"></nav></aside>
+</div>
+<div id="footer-placeholder"></div>
+<script src="/ITIL-Mastery/assets/js/progress.js"></script>
+<script src="/ITIL-Mastery/assets/js/quiz.js"></script>
+<script src="/ITIL-Mastery/assets/js/session.js"></script>
+<script src="/ITIL-Mastery/assets/js/main.js"></script>
+<script>
+window.SESSION_META = {
+  id: 'itil-13',
+  title: 'Service Design & Service Continuity',
+  section: 'advanced',
+  sessionNum: 13,
+  totalSessions: 18,
+  prevPath: '/ITIL-Mastery/sessions/intermediate/12-asset-config-mgmt.html',
+  nextPath: '/ITIL-Mastery/sessions/advanced/14-information-security.html',
+  quizData: [
+    {
+      id: 'q1',
+      type: 'mcq',
+      question: 'What does RTO (Recovery Time Objective) define?',
+      options: [
+        { text: 'The maximum amount of data loss that is acceptable, measured in time', correct: false },
+        { text: 'The maximum acceptable time to restore a service after a disaster', correct: true },
+        { text: 'The average time between service failures', correct: false },
+        { text: 'The time required to complete a full backup', correct: false }
+      ],
+      explanation: 'RTO is the maximum acceptable downtime — how long the business can tolerate the service being unavailable. RPO measures acceptable data loss. MTBF measures average time between failures.'
+    },
+    {
+      id: 'q2',
+      type: 'mcq',
+      question: 'A BCP (Business Continuity Plan) differs from a DRP (Disaster Recovery Plan) in that:',
+      options: [
+        { text: 'A BCP is created by IT; a DRP is created by the business', correct: false },
+        { text: 'A BCP covers the entire business; a DRP specifically addresses IT recovery', correct: true },
+        { text: 'A BCP focuses on data backup; a DRP focuses on system recovery', correct: false },
+        { text: 'A DRP is mandatory; a BCP is optional', correct: false }
+      ],
+      explanation: 'BCP has broader scope — it covers the entire business response to a disaster (people, communications, premises, supply chain, IT). DRP is IT-specific and is typically a component within the BCP.'
+    },
+    {
+      id: 'q3',
+      type: 'mcq',
+      question: 'TechNova\'s HR system has an MTBF of 500 hours and an MTRS of 5 hours. What is its approximate availability?',
+      options: [
+        { text: '99.0%', correct: true },
+        { text: '99.5%', correct: false },
+        { text: '95.0%', correct: false },
+        { text: '98.0%', correct: false }
+      ],
+      explanation: 'Availability = MTBF / (MTBF + MTRS) = 500 / (500 + 5) = 500 / 505 = 0.9901 = approximately 99.0%.'
+    },
+    {
+      id: 'q4',
+      type: 'mcq',
+      question: 'What is the purpose of a Business Impact Analysis (BIA)?',
+      options: [
+        { text: 'To document the technical steps for recovering IT systems', correct: false },
+        { text: 'To identify vital business functions and assess the impact of disrupting them', correct: true },
+        { text: 'To calculate the cost of new service designs', correct: false },
+        { text: 'To audit compliance with security policies', correct: false }
+      ],
+      explanation: 'A BIA identifies which business functions and services are most critical, and assesses the financial, operational, and reputational impact of their disruption. This drives RTO/RPO priority.'
+    },
+    {
+      id: 'q5',
+      type: 'truefalse',
+      question: 'RPO (Recovery Point Objective) measures how quickly IT services must be restored after a failure.',
+      correctAnswer: false,
+      explanation: 'False. RPO measures maximum acceptable DATA LOSS (measured in time). How quickly services are restored is measured by RTO (Recovery Time Objective). RPO drives backup frequency; RTO drives recovery capability.'
+    }
+  ]
+};
+</script>
+</body>
+</html>

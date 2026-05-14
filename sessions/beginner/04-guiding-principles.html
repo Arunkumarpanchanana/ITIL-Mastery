@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The 7 ITIL Guiding Principles — ITIL 4 Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/main.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/session.css"/>
+  <link rel="stylesheet" href="/ITIL-Mastery/assets/css/quiz.css"/>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+<div class="session-page-wrapper">
+  <aside id="session-sidebar"></aside>
+  <main>
+    <header class="session-header">
+      <div class="session-breadcrumb"><a href="/ITIL-Mastery/">Home</a><span class="sep">›</span><a href="/ITIL-Mastery/sections/beginner.html">Beginner</a><span class="sep">›</span><span>Session 04</span></div>
+      <h1 class="session-title">The 7 ITIL Guiding Principles</h1>
+      <p class="session-tagline">Learn the seven guiding principles that underpin every ITIL 4 decision — recommendations that guide organizations in all circumstances, regardless of objectives or strategy.</p>
+      <div class="session-meta">
+        <span><i class="fas fa-clock"></i> 35 min</span>
+        <span><span class="badge badge-beginner"><i class="fas fa-seedling"></i> Beginner</span></span>
+        <span><i class="fas fa-flask"></i> Scenario Lab</span>
+        <span><i class="fas fa-check-circle"></i> 5 Quiz Questions</span>
+      </div>
+    </header>
+    <div class="tab-nav">
+      <button class="tab-btn active" data-tab="learn"><i class="fas fa-book-open"></i> Learn</button>
+      <button class="tab-btn" data-tab="lab"><i class="fas fa-flask"></i> Lab</button>
+      <button class="tab-btn" data-tab="quiz"><i class="fas fa-check-circle"></i> Quiz</button>
+    </div>
+
+    <div class="tab-panel learn-content" data-panel="learn">
+
+      <h2>What Are Guiding Principles?</h2>
+      <p>The <strong>guiding principles</strong> are <em>recommendations</em> that can guide an organization in all circumstances, regardless of changes in its goals, strategies, type of work, or management structure. They are <strong>universal and enduring</strong> — they apply to any ITIL initiative and to any organization.</p>
+
+      <div class="callout callout-info">
+        <i class="fas fa-lightbulb"></i>
+        <div><strong>Key exam point:</strong> Guiding principles are NOT mandatory rules. They are guidance that organizations should apply and adapt to their own context. They interact with and reinforce each other — no single principle operates in isolation.</div>
+      </div>
+
+      <h2>The 7 Guiding Principles</h2>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h4>Focus on Value</h4>
+            <p>Everything the organization does should link, directly or indirectly, back to value for itself, its customers, or other stakeholders. This principle asks: <em>"How does this activity create value?"</em> If there's no clear answer, question whether the activity is necessary. Understand who the consumers are, what they consider valuable, and how they experience services.</p>
+            <p><em>TechNova example: Before building a new reporting feature, the IT team asks: "Which business decision will this enable?" rather than just building because it's technically interesting.</em></p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h4>Start Where You Are</h4>
+            <p>Don't start from scratch. Assess the current state honestly. Look at what exists — existing services, processes, tools, people — and understand what can be reused or improved. Measure carefully; don't assume. This prevents wasted effort reinventing things that already work.</p>
+            <p><em>TechNova example: Before deploying a new ITSM platform, the team surveys what monitoring tools, knowledge articles, and workflows already exist — and decides to migrate rather than rewrite everything.</em></p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h4>Progress Iteratively with Feedback</h4>
+            <p>Don't attempt everything at once. Organize work into smaller, manageable iterations. After each iteration, gather feedback and improve. This aligns with Agile and Lean thinking — deliver value in increments and adjust based on what you learn.</p>
+            <p><em>TechNova example: Instead of launching the full self-service portal at once, pilot it with 50 users, collect feedback, fix issues, then roll out to all 600 employees.</em></p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h4>Collaborate and Promote Visibility</h4>
+            <p>Work together across boundaries — internally between teams, and externally with customers and suppliers. Make information visible: don't hide decisions, challenges, or plans. Silos and hidden agendas undermine trust and quality. Transparency builds confidence.</p>
+            <p><em>TechNova example: When a P1 incident hits, all teams (dev, ops, network, security) join a shared Slack channel and war room rather than working in silos and blaming each other.</em></p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">5</div>
+          <div class="step-content">
+            <h4>Think and Work Holistically</h4>
+            <p>No service operates in isolation. Everything is part of a larger system — consider how all parts interact. A change in one area (e.g., deploying faster releases) affects others (e.g., monitoring, support capacity). Design and manage services with the whole system in mind.</p>
+            <p><em>TechNova example: When the development team decides to deploy more frequently, the service desk, monitoring team, and change team all need to be aligned — not just the developers.</em></p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">6</div>
+          <div class="step-content">
+            <h4>Keep It Simple and Practical</h4>
+            <p>Use the minimum number of steps to accomplish an objective. If a process, service, or action adds no value, eliminate it. Avoid creating unnecessary complexity. Apply Lean thinking — identify and eliminate waste. If a rule or procedure is never followed, question whether it should exist.</p>
+            <p><em>TechNova example: TechNova's change process has 14 approval stages for standard changes. Applying this principle reduces it to 3 stages, speeding up routine changes.</em></p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">7</div>
+          <div class="step-content">
+            <h4>Optimize and Automate</h4>
+            <p>Maximize the value of human work by automating repetitive, low-value activities. But first OPTIMIZE — don't automate a broken process; fix it first, then automate it. Automation delivers value in CI/CD pipelines, self-service portals, automated monitoring, and AI-powered support.</p>
+            <p><em>TechNova example: Password reset requests make up 30% of service desk calls. After optimizing the reset process, TechNova automates it via self-service — freeing agents for complex incidents.</em></p>
+          </div>
+        </div>
+      </div>
+
+      <h2>How the Principles Interact</h2>
+      <p>The seven principles are interconnected and reinforce each other. For example:</p>
+      <ul style="margin:0.75rem 0 0.75rem 1.5rem;line-height:2;">
+        <li><strong>Focus on Value</strong> and <strong>Start Where You Are</strong> together prevent "big bang" transformations that lose sight of real business needs</li>
+        <li><strong>Progress Iteratively</strong> and <strong>Collaborate and Promote Visibility</strong> together ensure fast feedback loops are transparent</li>
+        <li><strong>Keep It Simple</strong> and <strong>Optimize and Automate</strong> together create streamlined, efficient operations</li>
+        <li><strong>Think Holistically</strong> ties all the others together — always considering the system as a whole</li>
+      </ul>
+
+      <div class="callout callout-success">
+        <i class="fas fa-star"></i>
+        <div><strong>Exam strategy:</strong> For scenario questions asking "which guiding principle is being applied?", read carefully. "Starting with what already exists" = Start Where You Are. "Working across teams" = Collaborate and Promote Visibility. "Automating routine tasks" = Optimize and Automate. "Delivering in small batches" = Progress Iteratively with Feedback.</div>
+      </div>
+
+    </div>
+
+    <div class="tab-panel" data-panel="lab" style="display:none">
+      <div class="lab-intro">
+        <h2><i class="fas fa-flask"></i> Lab: Applying Guiding Principles at TechNova</h2>
+        <p>TechNova's ITSM transformation is underway. In each scenario below, identify which guiding principle(s) apply and explain how you would act on them.</p>
+      </div>
+      <div class="lab-steps">
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">1</span><h3>The Big-Bang Launch Problem</h3></div>
+          <p>TechNova's project manager wants to launch the entire ITSM transformation in one go — new tool, new processes, new org structure — all on Day 1. The project plan spans 18 months with zero customer feedback until launch.</p>
+          <p><strong>Your task:</strong> Which guiding principle(s) directly challenge this approach? Write 2–3 sentences explaining what you would recommend instead, citing the specific principle(s).</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">2</span><h3>The Value-Blind IT Project</h3></div>
+          <p>TechNova's lead architect wants to rebuild the entire CMDB from scratch because "the current one is messy." He estimates 6 months and £200k. The business isn't consulted and nobody has asked what problems the CMDB rebuild solves.</p>
+          <p><strong>Your task:</strong> Apply two guiding principles to this scenario. How would you redirect this project using those principles?</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">3</span><h3>The Automation-First Mistake</h3></div>
+          <p>A TechNova manager says: "Let's just automate our incident process — it'll be faster." The current incident process has 8 manual approval steps, many of which are never actually done, and nobody can explain why they exist.</p>
+          <p><strong>Your task:</strong> Which two principles apply here? What order should they be applied in — and why is order important?</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">4</span><h3>The Siloed Incident Response</h3></div>
+          <p>When a critical incident hits TechNova, the network team, dev team, and service desk all work separately in different chat rooms. Nobody shares updates with others. Customers get different answers from different teams.</p>
+          <p><strong>Your task:</strong> Which guiding principle is most violated? Write a 3-step action plan to fix this, grounded in the principle's guidance.</p>
+        </div>
+        <div class="lab-step">
+          <div class="lab-step-header"><span class="lab-step-num">5</span><h3>The Principle Matchup</h3></div>
+          <p><strong>Your task:</strong> Match each scenario to the primary guiding principle it illustrates:</p>
+          <ul style="margin:0.5rem 0 0 1.5rem;line-height:2.2;">
+            <li>A: "We assessed our existing monitoring tools before buying new ones" → ___</li>
+            <li>B: "We shipped the incident portal to 20 users first, gathered feedback, then scaled" → ___</li>
+            <li>C: "We removed 6 unnecessary approval steps from our change process" → ___</li>
+            <li>D: "Our change, release, and monitoring teams all attend the same weekly sync" → ___</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="quiz" style="display:none">
+      <div id="quiz-container"></div>
+    </div>
+
+    <div class="session-nav-buttons">
+      <a href="/ITIL-Mastery/sessions/beginner/03-four-dimensions.html" class="session-nav-btn" id="prev-session"><span class="nav-label">← Previous</span><span class="nav-title">Four Dimensions</span></a>
+      <a href="/ITIL-Mastery/sessions/beginner/05-service-value-system.html" class="session-nav-btn next" id="next-session"><span class="nav-label">Next →</span><span class="nav-title">Service Value System</span></a>
+    </div>
+  </main>
+  <aside id="toc-sidebar"><p style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:#57534e;margin-bottom:0.75rem;font-weight:600;">On This Page</p><nav id="toc"></nav></aside>
+</div>
+<div id="footer-placeholder"></div>
+<script src="/ITIL-Mastery/assets/js/progress.js"></script>
+<script src="/ITIL-Mastery/assets/js/quiz.js"></script>
+<script src="/ITIL-Mastery/assets/js/session.js"></script>
+<script src="/ITIL-Mastery/assets/js/main.js"></script>
+<script>
+window.SESSION_META = {
+  id: 'itil-04',
+  title: 'The 7 ITIL Guiding Principles',
+  section: 'beginner',
+  sessionNum: 4,
+  totalSessions: 18,
+  prevPath: '/ITIL-Mastery/sessions/beginner/03-four-dimensions.html',
+  nextPath: '/ITIL-Mastery/sessions/beginner/05-service-value-system.html',
+  quizData: [
+    {
+      id: 'q1',
+      type: 'mcq',
+      question: 'A service team decides to pilot a new self-service portal with 30 users before rolling it out organization-wide. Which guiding principle BEST describes this approach?',
+      options: [
+        { text: 'Focus on Value', correct: false },
+        { text: 'Progress Iteratively with Feedback', correct: true },
+        { text: 'Start Where You Are', correct: false },
+        { text: 'Keep It Simple and Practical', correct: false }
+      ],
+      explanation: '"Progress Iteratively with Feedback" means organizing work into smaller iterations and gathering feedback at each step — exactly what a pilot rollout does.'
+    },
+    {
+      id: 'q2',
+      type: 'mcq',
+      question: 'An IT manager says: "Before we automate our incident process, we need to fix all the broken steps first." Which guiding principle is she applying?',
+      options: [
+        { text: 'Think and Work Holistically', correct: false },
+        { text: 'Optimize and Automate', correct: true },
+        { text: 'Keep It Simple and Practical', correct: false },
+        { text: 'Start Where You Are', correct: false }
+      ],
+      explanation: '"Optimize and Automate" explicitly states: optimize FIRST, then automate. Automating a broken process makes it break faster. The manager is correctly applying this principle.'
+    },
+    {
+      id: 'q3',
+      type: 'mcq',
+      question: 'Which guiding principle recommends that organizations consider what is already working well before implementing changes?',
+      options: [
+        { text: 'Focus on Value', correct: false },
+        { text: 'Collaborate and Promote Visibility', correct: false },
+        { text: 'Start Where You Are', correct: true },
+        { text: 'Think and Work Holistically', correct: false }
+      ],
+      explanation: '"Start Where You Are" says: assess existing services, processes, and tools before starting from scratch. Don\'t throw away what works.'
+    },
+    {
+      id: 'q4',
+      type: 'mcq',
+      question: 'An IT team is designing a new change process and wants to remove all approval steps that no one follows and serve no business purpose. Which principle guides this?',
+      options: [
+        { text: 'Progress Iteratively with Feedback', correct: false },
+        { text: 'Focus on Value', correct: false },
+        { text: 'Keep It Simple and Practical', correct: true },
+        { text: 'Optimize and Automate', correct: false }
+      ],
+      explanation: '"Keep It Simple and Practical" means eliminating unnecessary steps, rules, or processes that add no value. Removing unused approval steps is a direct application.'
+    },
+    {
+      id: 'q5',
+      type: 'truefalse',
+      question: 'ITIL 4 guiding principles are mandatory rules that every organization must follow exactly as written.',
+      correctAnswer: false,
+      explanation: 'False. Guiding principles are RECOMMENDATIONS, not mandatory rules. They are guidance that organizations apply and adapt to their own context. They are universal but flexible.'
+    }
+  ]
+};
+</script>
+</body>
+</html>
